@@ -54,7 +54,9 @@
 <p>A <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system is a recommender system</a>, and it faces the same choice. Who a user should invite comes from what similar users did, which is collaborative, plus profile features, which are content. In an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a> both signals feed the models layer.</p>
 <p>To recap: collaborative filtering learns from what people do, content based filtering learns from what the item is. Content wins on cold start. At scale, combine them.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a> (2025).</p>]]></content:encoded>
+<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a> (2025).</p>
+<h2>Video</h2>
+<p>Watch the episode: <a href="https://youtu.be/M-zMOlCA648">Collaborative Filtering vs Content Based Filtering: When to Use Each</a></p>]]></content:encoded>
   </item>
   <item>
    <title>Recommendation System Design Interview: A Complete Answer in 6 Steps</title>

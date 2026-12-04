@@ -71,6 +71,10 @@ To recap: collaborative filtering learns from what people do, content based filt
 
 The research behind this topic is my paper [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/) (2025).
 
+## Video
+
+Watch the episode: [Collaborative Filtering vs Content Based Filtering: When to Use Each](https://youtu.be/M-zMOlCA648)
+
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
 [Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.

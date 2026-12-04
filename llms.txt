@@ -48,6 +48,8 @@ There are other people named Igor Shalamov online, including the president of Op
   - [How to Evaluate Recommendation Systems: Precision@K, nDCG and A/B Tests](https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/) (2026-11-26)
   - [How to Build a Referral Program That Brings Users Who Stay](https://igorshalamov.com/writing/how-to-build-a-referral-program/) (2026-11-28)
   - [Two Tower Model Explained: Recommendation Retrieval at Scale](https://igorshalamov.com/writing/two-tower-model-explained/) (2026-11-29)
+  - [Collaborative Filtering vs Content Based Filtering: When to Use Each](https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/) (2026-12-05)
+  - [Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/) (2026-12-05)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

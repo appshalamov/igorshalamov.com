@@ -9,6 +9,123 @@
   <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Collaborative Filtering vs Content Based Filtering: When to Use Each</title>
+   <link>https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</guid>
+   <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Content based filtering shows a new item from its first minute but repeats itself. Collaborative filtering brings discovery but cannot see new items. Production systems combine both.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A new song is uploaded and nobody has played it yet. One kind of recommender will never show it to anyone. The other can recommend it in the first minute, and then keeps showing you more of the same. These are collaborative filtering and content based filtering, and the choice between them depends on the data your product has.</p>
+<h2>Content based filtering: match the item itself</h2>
+<p>Content based filtering looks at the items. Each song is described by its features: genre, tempo, instruments, even the lyrics. A user's taste is the average of the songs they liked, and the recommendations are the songs nearest to that point.</p>
+<p>The strength is that an item needs no history. A new jazz song with zero plays sits close to a jazz listener's taste and enters the list straight away. The weakness is that the method only finds more of the same, and over time the user ends up in a filter bubble.</p>
+<h2>Collaborative filtering: learn from other users</h2>
+<p>Collaborative filtering ignores what the item is and looks only at who played what. In a small made-up example, Ana played songs A, B and C. Ben played the same three, plus song D. Their histories overlap, so Ben is Ana's nearest neighbour, and song D is recommended to Ana. Nobody described the song. The users did the work.</p>
+<p>Modern systems learn these overlaps with matrix factorisation or neural embeddings. The weakness is cold start: a new song has no plays, so it is invisible, and the same goes for a new user.</p>
+<h2>Head to head</h2>
+<ul>
+<li><strong>Data needed.</strong> Collaborative filtering needs interaction history. Content based filtering needs good item features: text, tags, audio or images.</li>
+<li><strong>Strength.</strong> Collaborative filtering finds things a user would never search for, because other people bridged the gap. Content based filtering works for a brand-new item from its first minute.</li>
+<li><strong>Failure.</strong> Collaborative filtering fails on cold start, for new items and new users. Content based filtering fails by repeating itself.</li>
+</ul>
+<h2>When to use each</h2>
+<p>Four questions settle most cases:</p>
+<ol>
+<li>Little interaction history but rich item data, as in a new marketplace? Start content based.</li>
+<li>Millions of interactions? Collaborative filtering will usually win.</li>
+<li>Should users discover things outside their usual taste? Collaborative again.</li>
+<li>New items every day, as in news or video? You need both.</li>
+</ol>
+<p>The last case describes most production systems.</p>
+<h2>How production systems combine them</h2>
+<p>The common hybrid is a pipeline. Collaborative filtering supplies candidates from interaction history. Content based filtering fills the gap for new items and new users. A ranking model scores all candidates using both kinds of signal, and only the top 20 reach the feed.</p>
+<p>The other option is one model: a <a href="https://igorshalamov.com/writing/two-tower-model-explained/">two tower model</a> with content features in the item tower. Either way, the hybrid gets discovery from users and cold start coverage from content.</p>
+<h2>Measure coverage next to accuracy</h2>
+<p>Accuracy alone will not tell you which approach your product needs. One useful extra number is catalogue coverage, the share of items that get recommended at all:</p>
+<p><code>coverage = items ever recommended / all items</code></p>
+<p>Take a made-up catalogue of 10,000 songs. Collaborative filtering recommends 3,100 of them, a coverage of 0.31. Content based filtering reaches 7,400, or 0.74. The hybrid reaches 8,200, or 0.82. Report coverage next to Recall@K, on a split by time; <a href="https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/">how to evaluate a recommender</a> covers the rest of the metrics.</p>
+<h2>Three common mistakes</h2>
+<ol>
+<li><strong>Popular items take over.</strong> Collaborative filtering keeps pushing the same hits. Penalise popularity and track coverage.</li>
+<li><strong>Thin item features.</strong> A title and a category are not enough for content based filtering. Use learned embeddings of the text, audio or images.</li>
+<li><strong>Testing on a random split.</strong> A random train and test split leaks the future and flatters collaborative filtering. Split by time, the way production works.</li>
+</ol>
+<h2>The same choice in referral systems</h2>
+<p>A <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system is a recommender system</a>, and it faces the same choice. Who a user should invite comes from what similar users did, which is collaborative, plus profile features, which are content. In an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a> both signals feed the models layer.</p>
+<p>To recap: collaborative filtering learns from what people do, content based filtering learns from what the item is. Content wins on cold start. At scale, combine them.</p>
+<h2>Related research</h2>
+<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a> (2025).</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Recommendation System Design Interview: A Complete Answer in 6 Steps</title>
+   <link>https://igorshalamov.com/writing/recommendation-system-design-interview/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/recommendation-system-design-interview/</guid>
+   <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A six-step answer for a 45-minute interview, with a video feed as the example: agree on the goal, put numbers on scale, draw the pipeline, then data, evaluation and trade-offs.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>The interviewer says: design the recommendations for a video app. You have 45 minutes, and most candidates start by drawing a model. That is the mistake that sinks the interview. Strong candidates follow a structure, and this one has six steps, about five to seven minutes each:</p>
+<ol>
+<li><strong>Goal</strong>: the metric and the users.</li>
+<li><strong>Scale</strong>: requests per second and catalogue size.</li>
+<li><strong>Design</strong>: retrieval, ranking and re-ranking.</li>
+<li><strong>Data</strong>: features and labels.</li>
+<li><strong>Evaluation</strong>: offline metrics, then an A/B test.</li>
+<li><strong>Risks</strong>: where the design breaks, and the trade-offs.</li>
+</ol>
+<h2>Step 1: clarify the goal</h2>
+<p>Never start designing before you agree on the goal. Ask three questions.</p>
+<ul>
+<li><strong>What are we optimising?</strong> Clicks are easy to game, so agree on watch time or long-term retention.</li>
+<li><strong>Who are the users?</strong> If new users matter, cold start is part of the design.</li>
+<li><strong>What are the constraints?</strong> For example, 200 milliseconds per request, and new videos every day.</li>
+</ul>
+<h2>Step 2: put numbers on it</h2>
+<p>These are example numbers, so state your assumptions out loud.</p>
+<ul>
+<li>100 million daily users, 10 feed loads each: 1 billion requests a day.</li>
+<li>1 billion divided by 86,400 seconds in a day: about 12,000 requests per second.</li>
+<li>Peak traffic is around 3 times the average: about 35,000 requests per second.</li>
+<li>10 million videos in the catalogue.</li>
+</ul>
+<p>These numbers decide the design: you cannot score 10 million videos 35,000 times a second.</p>
+<h2>Step 3: retrieval, ranking, re-ranking</h2>
+<p>Draw this diagram first. Everything else hangs on it.</p>
+<ol>
+<li><strong>Retrieval</strong> narrows 10 million videos to about 1,000, from several sources, such as a <a href="https://igorshalamov.com/writing/two-tower-model-explained/">two tower model</a> and fresh uploads.</li>
+<li><strong>Ranking</strong> scores those 1,000 with a heavy model that predicts watch time and keeps about 100.</li>
+<li><strong>Re-ranking</strong> applies the rules: diversity, freshness, no repeats.</li>
+</ol>
+<p>The feed shows the top 20. Explain why the stages exist: each stage is cheaper per item than the next, and the next one sees fewer items.</p>
+<h2>Step 4: features and labels</h2>
+<ul>
+<li><strong>User features</strong>: watch history, language, device.</li>
+<li><strong>Video features</strong>: topic, creator, age, and content embeddings.</li>
+<li><strong>Context</strong>: time of day and network quality.</li>
+</ul>
+<p>The label: did the user watch more than half of the video? Clicks alone reward clickbait. Negatives are videos that were shown but skipped. Log features at serving time, so training sees exactly what production saw.</p>
+<h2>Step 5: offline, then online</h2>
+<p>Evaluate in two layers. Offline, measure Recall@K for retrieval and nDCG for ranking, on a split by time; <a href="https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/">how to evaluate recommendation systems</a> explains both. Online, run an A/B test, because offline gains often vanish in production.</p>
+<p>In a made-up test, the control group on the current system watches 41 minutes a day. With the new ranker, it is 43. The two extra minutes are the headline. Also check the guardrails: user reports, creator diversity and latency.</p>
+<h2>Step 6: risks and trade-offs</h2>
+<p>Show that you know where the design breaks.</p>
+<ul>
+<li><strong>Cold start.</strong> New videos have no history. Add content features and a dedicated source for fresh uploads; the trade-off is covered in <a href="https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/">collaborative vs content based filtering</a>.</li>
+<li><strong>Feedback loops.</strong> The model only learns from what it showed, so popular videos get more popular. Reserve a small share of slots for exploration.</li>
+<li><strong>Latency.</strong> The ranker blows the budget at peak. Cache results, precompute user vectors, or distil the ranker into a smaller one.</li>
+</ul>
+<h2>What interviewers score</h2>
+<ul>
+<li>You agreed on the goal before designing.</li>
+<li>You used numbers to justify the architecture.</li>
+<li>You split the problem into stages.</li>
+<li>You knew offline metrics are not enough.</li>
+</ul>
+<h2>Beyond the interview</h2>
+<p>The same six steps work for search, ads and referral systems. In a <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system</a>, the inviter is the query and possible invitees are the items. I use this structure when I design <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth systems</a>.</p>
+<h2>Related research</h2>
+<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Uplift modeling explained: pay the referral bonus only where it changes behaviour</title>
    <link>https://igorshalamov.com/writing/uplift-modeling-explained/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/uplift-modeling-explained/</guid>

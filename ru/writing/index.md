@@ -10,6 +10,14 @@ updated: 2026-11-21
 
 Заметки: Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, об архитектуре ИИ-систем роста: реферальные и рекомендательные системы, ИИ-автоматизация коммуникаций, семантический поиск и классификация. Записи публикуются на английском языке.
 
+[Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/)
+
+5 декабря 2026. Ответ в шесть шагов для 45-минутного собеседования на примере видеоленты: цель и метрика, масштаб, схема конвейера, данные, оценка, риски и компромиссы.
+
+[Collaborative Filtering vs Content Based Filtering: When to Use Each](https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/)
+
+5 декабря 2026. Контентная фильтрация показывает новый объект с первой минуты, но повторяется. Коллаборативная даёт открытия, но не видит новых объектов. Рабочие системы сочетают обе.
+
 [Two Tower Model Explained: Recommendation Retrieval at Scale](https://igorshalamov.com/writing/two-tower-model-explained/)
 
 29 ноября 2026. Двухбашенная модель для отбора кандидатов: башни пользователя и объекта, общее пространство, обучение на кликах, индекс ближайших соседей, Recall@K.

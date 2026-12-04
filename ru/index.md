@@ -42,17 +42,17 @@ updated: 2026-11-21
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/)
+
+5 декабря 2026. Ответ в шесть шагов для 45-минутного собеседования на примере видеоленты: цель и метрика, масштаб, схема конвейера, данные, оценка, риски и компромиссы.
+
+[Collaborative Filtering vs Content Based Filtering: When to Use Each](https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/)
+
+5 декабря 2026. Контентная фильтрация показывает новый объект с первой минуты, но повторяется. Коллаборативная даёт открытия, но не видит новых объектов. Рабочие системы сочетают обе.
+
 [Two Tower Model Explained: Recommendation Retrieval at Scale](https://igorshalamov.com/writing/two-tower-model-explained/)
 
 29 ноября 2026. Двухбашенная модель для отбора кандидатов: башни пользователя и объекта, общее пространство, обучение на кликах, индекс ближайших соседей, Recall@K.
-
-[How to Build a Referral Program That Brings Users Who Stay](https://igorshalamov.com/writing/how-to-build-a-referral-program/)
-
-28 ноября 2026. Реферальная программа как система: атрибуция, награда за удержание, проверка на мошенничество, выбор момента и прирост против контрольной группы.
-
-[How to Evaluate Recommendation Systems: Precision@K, nDCG and A/B Tests](https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/)
-
-26 ноября 2026. Как оценивать рекомендательную систему: метрика на каждый слой, Precision@K, nDCG, разрыв офлайн и онлайн, A/B-тест с ограничителями.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

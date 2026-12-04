@@ -225,6 +225,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/work/ai-systems-architecture/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/content-filtering-is-a-pipeline/</loc>
     <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/content-filtering-is-a-pipeline/"/>
@@ -277,6 +283,12 @@
     <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/real-time-news-classification-speed-vs-accuracy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/real-time-news-classification-speed-vs-accuracy/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/recommendation-system-design-interview/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/recommendation-system-design-interview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/recommendation-system-design-interview/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/referral-system-is-a-recommender-system/</loc>

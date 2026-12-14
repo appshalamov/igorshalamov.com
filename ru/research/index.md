@@ -24,7 +24,6 @@ European Journal of Technical and Natural Sciences, Premier Publishing s.r.o., �
 
 ## Страницы автора в журналах
 
-- [«Актуальные исследования» (АПНИ): страница автора](https://apni.ru/author/15669)
 - [«Интернаука»: страница автора (Шаламов Игорь)](https://www.internauka.org/authors/shalamov-igor)
 - [«Интернаука»: страница автора (Шаламов Игорь Станиславович)](https://www.internauka.org/authors/shalamov-igor-stanislavovich)
 

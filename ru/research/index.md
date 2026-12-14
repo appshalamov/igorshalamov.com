@@ -3,36 +3,18 @@ title: "Игорь Шаламов — научные статьи об ИИ, п�
 url: https://igorshalamov.com/ru/research/
 language: ru
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Публикации и исследования
 
-Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, — автор научных статей о семантическом поиске новостей, нейросетевой классификации новостей в реальном времени, персонализации новостного контента с помощью ИИ и нейросетевых архитектурах реферальных воронок и воронок продаж. Вместе они охватывают основные части [ИИ-систем роста](https://igorshalamov.com/ru/ai-growth-systems/). У каждой статьи — своя страница с выходными данными.
-
-[Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы](https://igorshalamov.com/ru/research/semantic-news-search-ai/)
-
-«Актуальные исследования», № 20 (202). Опубликована: 16 мая 2024. ISSN 2713-1513.
-
-[Статья на сайте журнала](https://apni.ru/article/9323-semanticheskij-poisk-novostej-s-ispolzovaniem-iskusstvennogo-intellekta-tehnologii-vyzovy-i-perspektivy). DOI: [10.5281/zenodo.17215118](https://doi.org/10.5281/zenodo.17215118).
-
-[Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге](https://igorshalamov.com/ru/research/neural-architectures-referral-funnels/)
-
-«Актуальные исследования», № 29 (264), ч. I, с. 29–38. Опубликована: 24 июля 2025. ISSN 2713-1513.
-
-[Статья на сайте журнала](https://apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomatizacii-polzovatelskih-voronok-v-referalnom-marketinge).
+Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, — автор научных статей о персонализации новостного контента с помощью ИИ и об AI-driven воронках продаж. Обе относятся к [ИИ-системам роста](https://igorshalamov.com/ru/ai-growth-systems/): рекомендательные системы и автоматизация воронок. У каждой статьи — своя страница с выходными данными, краткое изложение на английском и ключевые выводы.
 
 [AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах](https://igorshalamov.com/ru/research/ai-driven-sales-funnels/)
 
 «Интернаука», № 25 (389), секция «Информационные технологии». Опубликована: 2025.
 
 [Статья на сайте журнала](https://www.internauka.org/journal/science/internauka/389). [Страница автора в журнале](https://www.internauka.org/authors/shalamov-igor).
-
-[Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы](https://igorshalamov.com/ru/research/neural-news-classification-real-time/)
-
-«Интернаука», № 35 (399), секция «Информационные технологии». Опубликована: 2025.
-
-[Статья на сайте журнала](https://www.internauka.org/journal/science/internauka/399). [Страница автора в журнале](https://www.internauka.org/authors/shalamov-igor-stanislavovich).
 
 [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/ru/research/news-personalization-ai/)
 
@@ -46,7 +28,7 @@ European Journal of Technical and Natural Sciences, Premier Publishing s.r.o., �
 - [«Интернаука»: страница автора (Шаламов Игорь)](https://www.internauka.org/authors/shalamov-igor)
 - [«Интернаука»: страница автора (Шаламов Игорь Станиславович)](https://www.internauka.org/authors/shalamov-igor-stanislavovich)
 
-Четыре статьи на русском языке, одна — на английском.
+Одна статья на английском языке, другая — на русском, с авторским переводом на английский на Zenodo.
 
 ---
 

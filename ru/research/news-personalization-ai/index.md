@@ -3,7 +3,7 @@ title: "Personalization of news content using AI: architecture and efficiency of
 url: https://igorshalamov.com/ru/research/news-personalization-ai/
 language: ru
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Personalization of news content using AI: architecture and efficiency of neural network systems
@@ -20,6 +20,28 @@ updated: 2026-11-21
 - **DOI:** [10.29013/EJTNS-25-4.5-18-29](https://doi.org/10.29013/EJTNS-25-4.5-18-29)
 - **Страница в журнале:** [ppublishing.org/archive/publication/1650-personalization-of-…](https://ppublishing.org/archive/publication/1650-personalization-of-news-content-using-ai-arch)
 - **PDF:** [PDF на сайте издателя](https://ppublishing.org/media/uploads/journals/article/EJT-4.5-25_p18-29.pdf)
+
+## Summary (in English)
+
+**Problem.** News platforms publish far more than any reader can follow, so they must decide which stories each person sees. Matrix factorization, the usual baseline, handles article text and shifting interests poorly. The paper asks which neural architecture personalizes news best and proposes a hybrid that reads the text with BERT and models the reader's recent behaviour with an LSTM.
+
+**Method.** Four models are compared on one task: TextCNN, a bidirectional LSTM, BERT-base and the hybrid, with matrix factorization as the classical baseline. In the hybrid, a BERT encoder turns each article into a vector, an LSTM encoder summarizes the reader's sequence of interactions, and a multilayer perceptron with cross-attention combines the two. Quality is measured with Precision@5, Recall@5, F1 and click-through rate (CTR), using 5-fold cross-validation.
+
+**Data.** The experiments use the MIND news dataset (Microsoft News Dataset), split 80/20 into training and test sets, plus synthetic user profiles that add variety in demographics and interests. The user-satisfaction scores and the comparisons labelled A/B tests were produced in simulation, not with live readers.
+
+**Result.** The hybrid scored best on every metric: Precision@5 0.78, Recall@5 0.75, F1 0.76 and CTR 6.3 percent. Against matrix factorization that is 43 percent more F1 and 66 percent more CTR. BERT-base was the strongest single model. When 10 percent random interactions were added as noise, the hybrid lost 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
+**Limitations.** The data is mostly English, so use on other languages is untested. The hybrid needs more computation than TextCNN (0.12 against 0.08 seconds per recommendation) and more memory. The paper also lists cold start for brand-new articles, drift in reader interests, filter bubbles and privacy as open problems.
+
+**Who it is for.** Engineers and product teams building a news or content feed, and researchers who want a comparison of text-based, sequence-based and hybrid recommenders.
+
+## Key findings
+
+- The BERT and LSTM hybrid beat every baseline on Precision@5, Recall@5, F1 and CTR.
+- Against matrix factorization, F1 rose from 0.53 to 0.76 and CTR from 3.8 to 6.3 percent.
+- BERT-base (F1 0.70) was the strongest single model; TextCNN (F1 0.60) the weakest neural one.
+- Fine-tuning BERT for 10 epochs instead of 3 raised the hybrid's F1 from 0.68 to 0.76.
+- With 10 percent noise added, the hybrid kept most of its precision: a 5 percent drop, against 12 percent for TextCNN and 15 percent for matrix factorization.
 
 ## Аннотация
 
@@ -55,6 +77,13 @@ Shalamov, I. (2025). Personalization of news content using AI: architecture and 
 
 - [Все научные статьи](https://igorshalamov.com/ru/research/)
 - [ИИ-системы роста](https://igorshalamov.com/ru/ai-growth-systems/)
+- [Collaborative filtering vs content based filtering](https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/)
+- [How to evaluate recommendation systems: Precision@K, nDCG and A/B tests](https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/)
+- [How to measure personalization](https://igorshalamov.com/writing/how-to-measure-personalization/)
+
+## Видео
+
+Episode 008 of the AI growth systems channel covers the same split between content-based and collaborative methods that the hybrid model combines. Watch: [Collaborative Filtering vs Content Based Filtering: When to Use Each](https://youtu.be/M-zMOlCA648).
 
 ---
 

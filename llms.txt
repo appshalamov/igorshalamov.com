@@ -8,7 +8,7 @@
 - Founder and platform architect of Shalamov.io, a referral-marketing automation platform (since 2021); founder and instructor of its academy (since 2021); founder of Shalamov Agency, an AI implementation agency (since 2020).
 - AI Software Architect and Head of Referral Marketing at Appvillis UAB, the company behind the Nicegram messenger (since April 2023): AI-driven feedback automation and content filtering.
 - Head of referral marketing and IT development at the Web3 accelerator LaunchHub (since 2022, project-based); lead architect of referral systems at Like Center (2021–2023).
-- Author of five research articles on semantic news search, real-time neural news classification, AI news personalization and neural network architectures for referral and sales funnels (2024–2025).
+- Author of two research articles (2025): AI news personalization with a hybrid BERT and LSTM model, and AI-driven sales funnels. Each page has an English summary and citation data.
 - Featured in B-Mag.ru (interview, 12 October 2023), APNI.ru (interview, 25 January 2024) and Pravda.ru (20 December 2024).
 
 ## Not to be confused with
@@ -18,16 +18,14 @@ There are other people named Igor Shalamov online, including the president of Op
 ## Primary pages
 
 - [About](https://igorshalamov.com/about/): biography, roles and periods
-- [AI growth systems](https://igorshalamov.com/ai-growth-systems/): the field, its architecture, his work and five research articles
+- [AI growth systems](https://igorshalamov.com/ai-growth-systems/): the field, its architecture, his work and two research articles
 - [Press kit](https://igorshalamov.com/press-kit/): name spelling, bios, roles, profiles, media contact
 - [FAQ](https://igorshalamov.com/faq/): short answers with sources
-- [Research](https://igorshalamov.com/research/): five articles, each with its own page and citation data
-  - [Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/)
-  - [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/)
+- [Research](https://igorshalamov.com/research/): two articles, each with its own page, English summary and citation data
   - [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/)
-  - [Neural networks for real-time news classification: computational approaches, applications and open problems](https://igorshalamov.com/research/neural-news-classification-real-time/)
   - [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/)
 - [Press](https://igorshalamov.com/press/): editorial interviews and articles
+  - [APNI interview, summary in English](https://igorshalamov.com/press/apni-interview-ai-referral-marketing/)
 - [Products](https://igorshalamov.com/products/): Shalamov.io platform, academy, agency
 - [AI systems architecture](https://igorshalamov.com/work/ai-systems-architecture/): work with Appvillis (Nicegram)
 - [Writing](https://igorshalamov.com/writing/): notes on the architecture of AI growth systems (RSS: https://igorshalamov.com/writing/feed.xml)
@@ -72,4 +70,4 @@ There are other people named Igor Shalamov online, including the president of Op
 - Internauka (Igor Stanislavovich Shalamov) author page: https://www.internauka.org/authors/shalamov-igor-stanislavovich
 
 Contact for media and partnerships: Telegram https://t.me/shalamovtg, LinkedIn https://www.linkedin.com/in/shalamoov
-Updated: 2026-11-21
+Updated: 2026-12-13

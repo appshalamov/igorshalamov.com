@@ -3,7 +3,7 @@ title: "Igor Shalamov — Frequently Asked Questions"
 url: https://igorshalamov.com/faq/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Igor Shalamov — Facts and Answers
@@ -16,7 +16,7 @@ Source: [Biography](https://igorshalamov.com/about/).
 
 ## What are AI growth systems?
 
-AI growth systems are the field Igor Shalamov works in: referral and recommendation systems, AI-driven communication automation, semantic search and classification. The site has a separate page on how such systems are built, with his work and five research articles.
+AI growth systems are the field Igor Shalamov works in: referral and recommendation systems, AI-driven communication automation, semantic search and classification. The site has a separate page on how such systems are built, with his work and two research articles.
 
 Source: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
@@ -46,7 +46,7 @@ Source: [Roles and periods](https://igorshalamov.com/about/).
 
 ## What research has he published?
 
-Five articles: on semantic news search (Aktualnye issledovaniya, 2024), neural network architectures for referral funnels (Aktualnye issledovaniya, 2025), AI-driven sales funnels (Internauka, 2025), real-time neural news classification (Internauka, 2025) and AI news personalization (European Journal of Technical and Natural Sciences, 2025). Each entry links to the journal page.
+Two articles, both from 2025: AI news personalization with a hybrid BERT and LSTM model (European Journal of Technical and Natural Sciences, in English) and AI-driven sales funnels (Internauka, in Russian, with an English translation on Zenodo). Each has an English summary and links to the journal page.
 
 Source: [Research](https://igorshalamov.com/research/).
 

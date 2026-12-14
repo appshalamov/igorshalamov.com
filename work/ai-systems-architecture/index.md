@@ -3,7 +3,7 @@ title: "AI Systems Architecture — Igor Shalamov"
 url: https://igorshalamov.com/work/ai-systems-architecture/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # AI systems architecture
@@ -42,7 +42,7 @@ An AI feature is judged by measured results, not by the presence of a model. Typ
 
 ## Connection to growth systems
 
-The same principles apply to referral and recommendation systems: clean event intake, attribution that survives retries and duplicates, anti-fraud checks before rewards, and A/B tests before rollout. Igor Shalamov's research on [neural network architectures for referral funnels](https://igorshalamov.com/research/neural-architectures-referral-funnels/) covers this side. The field as a whole: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
+The same principles apply to referral and recommendation systems: clean event intake, attribution that survives retries and duplicates, anti-fraud checks before rewards, and A/B tests before rollout. His paper on [AI-driven sales funnels](https://igorshalamov.com/research/ai-driven-sales-funnels/) covers the marketing side. The field as a whole: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
 ## Related
 

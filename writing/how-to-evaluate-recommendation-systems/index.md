@@ -3,7 +3,7 @@ title: "How to Evaluate Recommendation Systems: Precision@K, nDCG and A/B Tests 
 url: https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # How to Evaluate Recommendation Systems: Precision@K, nDCG and A/B Tests
@@ -46,7 +46,7 @@ Watch the episode: [How to Evaluate Recommendation Systems: Precision@K, nDCG an
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

@@ -1,6 +1,6 @@
 # Igor Shalamov — full site text
 
-> AI systems architect who designs AI growth systems: referral and recommendation systems, Telegram services, AI-driven communication automation. Every English page of https://igorshalamov.com in one file, in reading order. Russian pages: https://igorshalamov.com/ru/. Updated: 2026-11-21.
+> AI systems architect who designs AI growth systems: referral and recommendation systems, Telegram services, AI-driven communication automation. Every English page of https://igorshalamov.com in one file, in reading order. Russian pages: https://igorshalamov.com/ru/. Updated: 2026-12-13.
 
 ![Igor Shalamov, portrait](https://igorshalamov.com/press-kit/igor-shalamov-480.jpg)
 
@@ -18,7 +18,7 @@ Since April 2023 Igor Shalamov has worked with Appvillis, the company behind the
 
 ## [Research](https://igorshalamov.com/research/)
 
-Five articles, 2024–2025: semantic news search, real-time neural news classification, news personalization and neural network architectures for referral and sales funnels.
+Two articles, 2025: news personalization with a hybrid BERT and LSTM model, and AI-driven sales funnels. Each has an English summary.
 
 ## [Shalamov.io](https://igorshalamov.com/products/)
 
@@ -30,7 +30,7 @@ Every AI growth system has three layers connected by a feedback loop. Without th
 
 ## AI growth systems
 
-Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on semantic search and neural news classification.
+Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on news personalization and AI-driven sales funnels.
 
 Referral and recommendation systems for education and Web3 platforms: lead architect of referral systems at Like Center (2021–2023), head of referral marketing and IT development at the Web3 accelerator LaunchHub (since 2022). What this class of systems is and how it is built: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
@@ -52,22 +52,6 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Research](https://igorshalamov.com/research/)
 
-[Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/)
-
-Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы
-
-Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 20 (202). Published 16 May 2024. ISSN 2713-1513.
-
-[Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/)
-
-Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге
-
-Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 29 (264), part I, pp. 29–38. Published 24 July 2025. ISSN 2713-1513.
-
 [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/)
 
 AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах
@@ -75,14 +59,6 @@ AI-driven маркетинг: эволюция воронок продаж в ц
 Article in Russian.
 
 Internauka (electronic scientific journal), No. 25 (389), section “Information technologies”. Published 2025.
-
-[Neural networks for real-time news classification: computational approaches, applications and open problems](https://igorshalamov.com/research/neural-news-classification-real-time/)
-
-Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы
-
-Article in Russian.
-
-Internauka (electronic scientific journal), No. 35 (399), section “Information technologies”. Published 2025.
 
 [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/)
 
@@ -96,7 +72,7 @@ B-Mag.ru, 12 October 2023. Interview, by Igor Sotnikov. In Russian.
 
 [Игорь Шаламов: как ИИ совершит революцию в реферальном маркетинге](https://apni.ru/interview/igor-shalamov-kak-ii-sovershit-revolyucziyu-v-referalnom-marketinge)
 
-APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian.
+APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian. [Summary in English](https://igorshalamov.com/press/apni-interview-ai-referral-marketing/).
 
 [Игорь Шаламов о будущем реферального маркетинга](https://www.pravda.ru/economics/2311498-igor-shalamov-referalnyi-marketing/)
 
@@ -120,7 +96,7 @@ Igor Shalamov (Russian: Игорь Шаламов) is an AI systems architect an
 
 Igor Shalamov is an AI systems architect and entrepreneur working at the intersection of machine learning, product analytics and marketing. In 2021 he launched Shalamov.io, a referral-marketing automation platform that lets businesses build referral funnels, Telegram services and Mini Apps, as well as no-code AI modules for segmentation, analytics and customer conversations. The platform anchors an academy and an implementation agency.
 
-From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on semantic news search, real-time neural news classification, news personalization and neural architectures for referral funnels. He is now building the international Shalamov.io ecosystem.
+From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on news personalization with a hybrid neural model and on AI-driven sales funnels. He is now building the international Shalamov.io ecosystem.
 
 ## Roles and periods
 
@@ -151,7 +127,7 @@ The work with Appvillis covers AI-driven feedback automation and content filteri
 
 ## Research and media
 
-Five research articles, each with its own page, citation data and a link to the journal, are on the [Research](https://igorshalamov.com/research/) page. Interviews and articles about him in the media are on the [Press](https://igorshalamov.com/press/) page.
+Two research articles, each with an English summary, citation data and a link to the journal, are on the [Research](https://igorshalamov.com/research/) page. Interviews and articles about him in the media are on the [Press](https://igorshalamov.com/press/) page.
 
 ## Name
 
@@ -169,7 +145,7 @@ AI growth systems are software systems in which machine-learning models decide h
 
 ### Referral systems
 
-A referral system turns existing users into a channel for new ones: invitations, partner links, attribution of each new user to the person who invited them, and rewards. Neural networks take over the parts that used to be manual: generating messages, analysing the audience, adapting each user's path through the funnel and optimising campaigns. Research: [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/); [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/).
+A referral system turns existing users into a channel for new ones: invitations, partner links, attribution of each new user to the person who invited them, and rewards. Neural networks take over the parts that used to be manual: generating messages, analysing the audience, adapting each user's path through the funnel and optimising campaigns. Research: [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/).
 
 ### Recommendation systems
 
@@ -181,7 +157,7 @@ In a messaging product AI classifies incoming feedback, routes it, drafts replie
 
 ### Semantic search and classification
 
-Semantic search finds content by meaning rather than by keywords; classification assigns topic, language and risk to each item as it arrives. Research: [Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/), which reviews vector databases, hybrid and cascade search and contextual retrieval; [Neural networks for real-time news classification: computational approaches, applications and open problems](https://igorshalamov.com/research/neural-news-classification-real-time/).
+Semantic search finds content by meaning rather than by keywords; classification assigns topic, language and risk to each item as it arrives. Both run in the models layer of the system.
 
 ## How the architecture is built
 
@@ -202,21 +178,9 @@ The four kinds of systems share one structure:
 
 ## Research articles
 
-[Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/)
-
-Aktualnye issledovaniya, No. 20 (202), 2024. In Russian. DOI 10.5281/zenodo.17215118.
-
-[Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/)
-
-Aktualnye issledovaniya, No. 29 (264), 2025. In Russian.
-
 [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/)
 
-Internauka, No. 25 (389), 2025. In Russian.
-
-[Neural networks for real-time news classification: computational approaches, applications and open problems](https://igorshalamov.com/research/neural-news-classification-real-time/)
-
-Internauka, No. 35 (399), 2025. In Russian.
+Internauka, No. 25 (389), 2025. In Russian; English summary on the page.
 
 [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/)
 
@@ -268,7 +232,7 @@ An AI feature is judged by measured results, not by the presence of a model. Typ
 
 ## Connection to growth systems
 
-The same principles apply to referral and recommendation systems: clean event intake, attribution that survives retries and duplicates, anti-fraud checks before rewards, and A/B tests before rollout. Igor Shalamov's research on [neural network architectures for referral funnels](https://igorshalamov.com/research/neural-architectures-referral-funnels/) covers this side. The field as a whole: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
+The same principles apply to referral and recommendation systems: clean event intake, attribution that survives retries and duplicates, anti-fraud checks before rewards, and A/B tests before rollout. His paper on [AI-driven sales funnels](https://igorshalamov.com/research/ai-driven-sales-funnels/) covers the marketing side. The field as a whole: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
 ## Related
 
@@ -282,23 +246,7 @@ Canonical page: https://igorshalamov.com/work/ai-systems-architecture/. Author: 
 
 # Research and Publications
 
-Igor Shalamov, an AI systems architect and founder of Shalamov.io, is the author of research articles on semantic news search, real-time neural news classification, AI-based news personalization and neural network architectures for referral and sales funnels. Together they cover the main parts of [AI growth systems](https://igorshalamov.com/ai-growth-systems/). Each article has its own page with citation data.
-
-[Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы](https://igorshalamov.com/research/semantic-news-search-ai/)
-
-English title: Semantic news search using artificial intelligence: technologies, problems and prospects. Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 20 (202). Published 16 May 2024. ISSN 2713-1513.
-
-[Article on the journal site](https://apni.ru/article/9323-semanticheskij-poisk-novostej-s-ispolzovaniem-iskusstvennogo-intellekta-tehnologii-vyzovy-i-perspektivy). DOI: [10.5281/zenodo.17215118](https://doi.org/10.5281/zenodo.17215118).
-
-[Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге](https://igorshalamov.com/research/neural-architectures-referral-funnels/)
-
-English title: Neural network architectures for automating user funnels in referral marketing. Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 29 (264), part I, pp. 29–38. Published 24 July 2025. ISSN 2713-1513.
-
-[Article on the journal site](https://apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomatizacii-polzovatelskih-voronok-v-referalnom-marketinge).
+Igor Shalamov, an AI systems architect and founder of Shalamov.io, is the author of research articles on AI-based news personalization and on AI-driven sales funnels. Both belong to [AI growth systems](https://igorshalamov.com/ai-growth-systems/): recommendation systems and funnel automation. Each article has its own page with an English summary, key findings and citation data.
 
 [AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах](https://igorshalamov.com/research/ai-driven-sales-funnels/)
 
@@ -307,14 +255,6 @@ English title: AI-driven marketing: the evolution of sales funnels in digital ec
 Internauka (electronic scientific journal), No. 25 (389), section “Information technologies”. Published 2025.
 
 [Article on the journal site](https://www.internauka.org/journal/science/internauka/389). [Author page in the journal](https://www.internauka.org/authors/shalamov-igor).
-
-[Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы](https://igorshalamov.com/research/neural-news-classification-real-time/)
-
-English title: Neural networks for real-time news classification: computational approaches, applications and open problems. Article in Russian.
-
-Internauka (electronic scientific journal), No. 35 (399), section “Information technologies”. Published 2025.
-
-[Article on the journal site](https://www.internauka.org/journal/science/internauka/399). [Author page in the journal](https://www.internauka.org/authors/shalamov-igor-stanislavovich).
 
 [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/)
 
@@ -328,116 +268,11 @@ European Journal of Technical and Natural Sciences, Premier Publishing s.r.o., N
 - [Internauka: author page (Shalamov Igor)](https://www.internauka.org/authors/shalamov-igor)
 - [Internauka: author page (Shalamov Igor Stanislavovich)](https://www.internauka.org/authors/shalamov-igor-stanislavovich)
 
-Four articles are in Russian, one is in English.
+One article is in English; the other is in Russian, with the author's English translation on Zenodo.
 
 ---
 
 Canonical page: https://igorshalamov.com/research/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
-
-# Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы
-
-Research article by Igor Shalamov, an AI systems architect and founder of Shalamov.io.
-
-- **Author:** [Igor Shalamov](https://igorshalamov.com/about/)
-- **English title:** Semantic news search using artificial intelligence: technologies, problems and prospects
-- **Journal:** Aktualnye issledovaniya (Current Research), APNI
-- **Publisher:** APNI
-- **Issue:** No. 20 (202)
-- **Published:** 16 May 2024
-- **ISSN:** 2713-1513
-- **Language:** Russian
-- **DOI:** [10.5281/zenodo.17215118](https://doi.org/10.5281/zenodo.17215118)
-- **Journal page:** [apni.ru/article/9323-semanticheskij-poisk-novostej-s-ispolzo…](https://apni.ru/article/9323-semanticheskij-poisk-novostej-s-ispolzovaniem-iskusstvennogo-intellekta-tehnologii-vyzovy-i-perspektivy)
-
-## Abstract
-
-В эпоху информационного переизбытка семантический поиск на базе искусственного интеллекта (ИИ) радикально трансформирует доступ к новостному контенту, обеспечивая глубокое понимание смысла запросов и текстов, в отличие от традиционных методов, ориентированных на ключевые слова. Настоящее исследование систематически анализирует ключевые технологии: векторные базы данных, гибридные и каскадные подходы, контекстное извлечение. И связанные с ними вызовы, такие как масштабируемость, обработка данных в реальном времени, интеграция с медийными инфраструктурами и безопасность. Особое внимание уделяется перспективам развития, включая агентно-ориентированные интерфейсы, мультимодальный поиск, персонализацию и федеративные системы. Эти инновации оптимизируют поисковые процессы, обогащают пользовательский опыт и подчеркивают стратегическую роль ИИ в трансформации журналистики.
-
-Abstract as published on the journal page, in Russian.
-
-## How to cite
-
-### APA
-
-Shalamov, I. (2024). Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы [Semantic news search using artificial intelligence: technologies, problems and prospects]. Aktualnye issledovaniya, (20 (202)). https://doi.org/10.5281/zenodo.17215118
-
-### BibTeX
-
-```
-@article{shalamov2024semantic,
-  author = {Shalamov, Igor},
-  title = {Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы},
-  journal = {Актуальные исследования (Aktualnye issledovaniya)},
-  year = {2024},
-  number = {20 (202)},
-  issn = {2713-1513},
-  publisher = {APNI},
-  doi = {10.5281/zenodo.17215118},
-  url = {https://apni.ru/article/9323-semanticheskij-poisk-novostej-s-ispolzovaniem-iskusstvennogo-intellekta-tehnologii-vyzovy-i-perspektivy},
-  language = {russian}
-}
-```
-
-## Related
-
-- [All research articles](https://igorshalamov.com/research/)
-- [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
-
----
-
-Canonical page: https://igorshalamov.com/research/semantic-news-search-ai/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
-
-# Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге
-
-Research article by Igor Shalamov, an AI systems architect and founder of Shalamov.io.
-
-- **Author:** [Igor Shalamov](https://igorshalamov.com/about/)
-- **English title:** Neural network architectures for automating user funnels in referral marketing
-- **Journal:** Aktualnye issledovaniya (Current Research), APNI
-- **Publisher:** APNI
-- **Issue:** No. 29 (264), part I, pp. 29–38
-- **Published:** 24 July 2025
-- **ISSN:** 2713-1513
-- **Language:** Russian
-- **Journal page:** [apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomati…](https://apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomatizacii-polzovatelskih-voronok-v-referalnom-marketinge)
-
-## Abstract
-
-Исследование посвящено применению нейронных сетей для автоматизации пользовательских воронок в реферальном маркетинге. Рассматриваются ключевые архитектуры, такие как большие языковые модели, сверточные нейронные сети, генеративные состязательные сети, рекуррентные нейронные сети и модели с обучением с подкреплением, которые используются для генерации контента, анализа аудитории, взаимодействия с пользователями и оптимизации кампаний. Особое внимание уделено кейсу цифровой маркетинговой платформы, предоставляющей комплексные услуги автоматизации реферальных программ, которая продемонстрировала рост аудитории на 117% благодаря внедрению ИИ-технологий. В статье также анализируются этические, конфиденциальные и технические аспекты интеграции нейронных сетей, а также перспективы их развития в маркетинге. Работа подчеркивает важность гибридного подхода, где ИИ усиливает человеческие возможности, позволяя маркетологам сосредоточиться на стратегических задачах.
-
-Abstract as published on the journal page, in Russian.
-
-## How to cite
-
-### APA
-
-Shalamov, I. (2025). Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге [Neural network architectures for automating user funnels in referral marketing]. Aktualnye issledovaniya, (29 (264)), 29–38. https://apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomatizacii-polzovatelskih-voronok-v-referalnom-marketinge
-
-### BibTeX
-
-```
-@article{shalamov2025referral,
-  author = {Shalamov, Igor},
-  title = {Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге},
-  journal = {Актуальные исследования (Aktualnye issledovaniya)},
-  year = {2025},
-  number = {29 (264)},
-  pages = {29--38},
-  issn = {2713-1513},
-  publisher = {APNI},
-  url = {https://apni.ru/article/12704-nejrosetevye-arhitektury-dlya-avtomatizacii-polzovatelskih-voronok-v-referalnom-marketinge},
-  language = {russian}
-}
-```
-
-## Related
-
-- [All research articles](https://igorshalamov.com/research/)
-- [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
-
----
-
-Canonical page: https://igorshalamov.com/research/neural-architectures-referral-funnels/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
 
 # AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах
 
@@ -454,11 +289,32 @@ Research article by Igor Shalamov, an AI systems architect and founder of Shalam
 - **Journal page:** [internauka.org/journal/science/internauka/389](https://www.internauka.org/journal/science/internauka/389)
 - **Author page:** [Internauka](https://www.internauka.org/authors/shalamov-igor)
 
+## Summary
+
+**Problem.** The article asks how artificial intelligence changes the marketing sales funnel. The classic funnel is a linear path from awareness to purchase, with the same message for everyone, manual work at each step and reports that arrive after a campaign ends. The author describes how AI replaces it with funnels that adapt to each user's behaviour.
+
+**Method.** It is a narrative review, not an experiment. The author groups the technologies into four kinds, intelligent segmentation, conversational agents, generative content and predictive models, and then goes through the funnel stage by stage: acquisition, consideration, conversion and post-purchase. A separate section covers how the European Union's AI Act, with its risk tiers, limits marketing uses.
+
+**Data.** There is no original dataset. The text draws on four published sources: an academic review of digital marketing research, the European Commission's description of its approach to AI, an industry blog post and a McKinsey report. Quantitative claims in the article are quoted from those sources or are illustrations, not measurements made by the author.
+
+**Result.** The article gives a structured map of where AI acts at each funnel stage. It sets out a four-step adoption path: assess readiness, build the data foundation, run pilots, then expand. It adds a compliance-by-design checklist covering risk classification, documentation, transparency and human oversight, and it names the main obstacles: data quality, integration with existing systems, missing skills, bias and privacy.
+
+**Limitations.** Because the article is a review, it cannot show how large the effect of AI on conversion is. Its figures come from secondary sources, and some general estimates have no cited source; the translator's note in the English translation lists where each figure comes from. The regulatory section describes the AI Act at the level of risk categories and is not legal advice.
+
+**Who it is for.** Product and marketing-technology teams planning AI in a funnel, engineers who need the EU regulatory context, and students looking for a structured overview.
+
+## Key findings
+
+- Traditional funnels share four limits: one experience for everyone, manual work, thin personalization and analytics that arrive after the campaign.
+- AI funnels differ in three ways: a dynamic path per user, predictive models for purchase, churn and lifetime value, and continuous automatic optimization.
+- As the article summarizes the AI Act, chatbots and AI-generated content need disclosure, manipulative techniques are banned, and high-risk profiling needs transparency and human oversight.
+- The recommended path has four steps: foundation, pilots, expansion, full integration.
+
 ## How to cite
 
 ### APA
 
-Shalamov, I. (2025). AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах [AI-driven marketing: the evolution of sales funnels in digital ecosystems]. Internauka, (25 (389)). https://www.internauka.org/journal/science/internauka/389
+Shalamov, I. (2025). AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах [AI-driven marketing: the evolution of sales funnels in digital ecosystems]. Internauka, (25 (389)), 27–34. https://www.internauka.org/journal/science/internauka/389
 
 ### BibTeX
 
@@ -469,6 +325,7 @@ Shalamov, I. (2025). AI-driven маркетинг: эволюция вороно
   journal = {Интернаука (Internauka)},
   year = {2025},
   number = {25 (389)},
+  pages = {27--34},
   url = {https://www.internauka.org/journal/science/internauka/389},
   language = {russian}
 }
@@ -478,53 +335,13 @@ Shalamov, I. (2025). AI-driven маркетинг: эволюция вороно
 
 - [All research articles](https://igorshalamov.com/research/)
 - [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
+- [English translation by the author, with a translator's note on the sources of figures (Zenodo, CC BY 4.0)](https://doi.org/10.5281/zenodo.24496814)
+- [How to build a referral program that brings users who stay](https://igorshalamov.com/writing/how-to-build-a-referral-program/)
+- [Uplift modeling explained](https://igorshalamov.com/writing/uplift-modeling-explained/)
 
 ---
 
 Canonical page: https://igorshalamov.com/research/ai-driven-sales-funnels/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
-
-# Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы
-
-Research article by Igor Shalamov, an AI systems architect and founder of Shalamov.io.
-
-- **Author:** [Igor Shalamov](https://igorshalamov.com/about/)
-- **English title:** Neural networks for real-time news classification: computational approaches, applications and open problems
-- **Journal:** Internauka (electronic scientific journal)
-- **Issue:** No. 35 (399)
-- **Section:** section “Information technologies”
-- **Published:** 2025
-- **Language:** Russian
-- **Journal page:** [internauka.org/journal/science/internauka/399](https://www.internauka.org/journal/science/internauka/399)
-- **Author page:** [Internauka](https://www.internauka.org/authors/shalamov-igor-stanislavovich)
-
-## How to cite
-
-### APA
-
-Shalamov, I. (2025). Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы [Neural networks for real-time news classification: computational approaches, applications and open problems]. Internauka, (35 (399)). https://www.internauka.org/journal/science/internauka/399
-
-### BibTeX
-
-```
-@article{shalamov2025classification,
-  author = {Shalamov, Igor},
-  title = {Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы},
-  journal = {Интернаука (Internauka)},
-  year = {2025},
-  number = {35 (399)},
-  url = {https://www.internauka.org/journal/science/internauka/399},
-  language = {russian}
-}
-```
-
-## Related
-
-- [All research articles](https://igorshalamov.com/research/)
-- [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
-
----
-
-Canonical page: https://igorshalamov.com/research/neural-news-classification-real-time/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
 
 # Personalization of news content using AI: architecture and efficiency of neural network systems
 
@@ -540,6 +357,28 @@ Research article by Igor Shalamov, an AI systems architect and founder of Shalam
 - **DOI:** [10.29013/EJTNS-25-4.5-18-29](https://doi.org/10.29013/EJTNS-25-4.5-18-29)
 - **Journal page:** [ppublishing.org/archive/publication/1650-personalization-of-…](https://ppublishing.org/archive/publication/1650-personalization-of-news-content-using-ai-arch)
 - **PDF:** [PDF on the publisher site](https://ppublishing.org/media/uploads/journals/article/EJT-4.5-25_p18-29.pdf)
+
+## Summary
+
+**Problem.** News platforms publish far more than any reader can follow, so they must decide which stories each person sees. Matrix factorization, the usual baseline, handles article text and shifting interests poorly. The paper asks which neural architecture personalizes news best and proposes a hybrid that reads the text with BERT and models the reader's recent behaviour with an LSTM.
+
+**Method.** Four models are compared on one task: TextCNN, a bidirectional LSTM, BERT-base and the hybrid, with matrix factorization as the classical baseline. In the hybrid, a BERT encoder turns each article into a vector, an LSTM encoder summarizes the reader's sequence of interactions, and a multilayer perceptron with cross-attention combines the two. Quality is measured with Precision@5, Recall@5, F1 and click-through rate (CTR), using 5-fold cross-validation.
+
+**Data.** The experiments use the MIND news dataset (Microsoft News Dataset), split 80/20 into training and test sets, plus synthetic user profiles that add variety in demographics and interests. The user-satisfaction scores and the comparisons labelled A/B tests were produced in simulation, not with live readers.
+
+**Result.** The hybrid scored best on every metric: Precision@5 0.78, Recall@5 0.75, F1 0.76 and CTR 6.3 percent. Against matrix factorization that is 43 percent more F1 and 66 percent more CTR. BERT-base was the strongest single model. When 10 percent random interactions were added as noise, the hybrid lost 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
+**Limitations.** The data is mostly English, so use on other languages is untested. The hybrid needs more computation than TextCNN (0.12 against 0.08 seconds per recommendation) and more memory. The paper also lists cold start for brand-new articles, drift in reader interests, filter bubbles and privacy as open problems.
+
+**Who it is for.** Engineers and product teams building a news or content feed, and researchers who want a comparison of text-based, sequence-based and hybrid recommenders.
+
+## Key findings
+
+- The BERT and LSTM hybrid beat every baseline on Precision@5, Recall@5, F1 and CTR.
+- Against matrix factorization, F1 rose from 0.53 to 0.76 and CTR from 3.8 to 6.3 percent.
+- BERT-base (F1 0.70) was the strongest single model; TextCNN (F1 0.60) the weakest neural one.
+- Fine-tuning BERT for 10 epochs instead of 3 raised the hybrid's F1 from 0.68 to 0.76.
+- With 10 percent noise added, the hybrid kept most of its precision: a 5 percent drop, against 12 percent for TextCNN and 15 percent for matrix factorization.
 
 ## Abstract
 
@@ -573,6 +412,13 @@ Shalamov, I. (2025). Personalization of news content using AI: architecture and 
 
 - [All research articles](https://igorshalamov.com/research/)
 - [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
+- [Collaborative filtering vs content based filtering](https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/)
+- [How to evaluate recommendation systems: Precision@K, nDCG and A/B tests](https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/)
+- [How to measure personalization](https://igorshalamov.com/writing/how-to-measure-personalization/)
+
+## Video
+
+Episode 008 of the AI growth systems channel covers the same split between content-based and collaborative methods that the hybrid model combines. Watch: [Collaborative Filtering vs Content Based Filtering: When to Use Each](https://youtu.be/M-zMOlCA648).
 
 ---
 
@@ -688,13 +534,13 @@ A feedback loop connects the layers. Every reply and every invitation becomes ne
 
 ## Where this comes from
 
-Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on semantic news search, real-time neural news classification and personalization of news content.
+Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on [personalization of news content](https://igorshalamov.com/research/news-personalization-ai/) and [AI-driven sales funnels](https://igorshalamov.com/research/ai-driven-sales-funnels/).
 
 The field as a whole, with the architecture of each layer and the research behind it, is described on the page [AI growth systems](https://igorshalamov.com/ai-growth-systems/). The next notes go through the layers one at a time.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -728,13 +574,13 @@ Each question is a ranking problem. Treat referrals as a static “invite a frie
 
 Read this way, a referral funnel has the three layers of an [AI growth system](https://igorshalamov.com/writing/what-is-an-ai-growth-system/): invitations are the communication, their outcomes are the behaviour data, and the ranking models close the loop.
 
-## What the research covers
+## Related research
 
-My paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (Aktualnye issledovaniya, 2025) reviews the architectures used for this work: large language models, convolutional, recurrent and generative adversarial networks, and reinforcement learning models. They are applied to content generation, audience analysis, interaction with users and campaign optimisation. The paper also discusses the ethical, privacy and technical sides of putting neural networks into referral funnels.
+My paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels: segmentation, conversational agents, generative content and predictive models, with the EU AI Act as the regulatory context.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -762,15 +608,11 @@ Keyword search finds documents that share words with the query. Semantic search 
 - A story can be found before it has a fixed name.
 - The index must be refreshed as fast as the news itself, which makes freshness an architecture question, not a model question.
 
-## What the research covers
-
-My paper [Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/) (Aktualnye issledovaniya, 2024) reviews the technologies behind this switch: vector databases, hybrid and cascade approaches, contextual retrieval. It looks at the open problems, namely scalability, real-time processing, integration with media infrastructure and security, and at the directions that follow: agent-oriented interfaces, multimodal search, personalization and federated systems.
-
 In an [AI growth system](https://igorshalamov.com/writing/what-is-an-ai-growth-system/), semantic search sits in the models layer: it decides what a reader sees next.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -802,7 +644,7 @@ The fifth step is what turns automation into a [growth system](https://igorshala
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -822,7 +664,7 @@ Canonical page: https://igorshalamov.com/writing/feedback-system-in-a-messenger/
 
 [Igor Shalamov](https://igorshalamov.com/about/), an AI systems architect and founder of Shalamov.io. 21 November 2026, 1 min read.
 
-My 2025 paper looks at [neural networks for real-time news classification](https://igorshalamov.com/research/neural-news-classification-real-time/). The central trade-off is easy to state and hard to tune.
+Real-time news classification has one central trade-off, easy to state and hard to tune.
 
 A larger model classifies better but answers later. A news stream punishes lateness: a perfectly labelled story that arrives ten minutes late is worth less than a good label now.
 
@@ -834,7 +676,7 @@ A larger model classifies better but answers later. A news stream punishes laten
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -868,7 +710,7 @@ Each stage can be measured and improved on its own. That is what makes the syste
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -902,7 +744,7 @@ Retrieval first, ranking second: most production recommenders follow this split.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -933,7 +775,7 @@ A system tuned only for CTR drifts toward clickbait. A system tuned only for pre
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -967,7 +809,7 @@ That makes the Mini App both a storefront and a [referral surface](https://igors
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -999,7 +841,7 @@ The heads still get separate thresholds and separate evaluation, because the cos
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1041,7 +883,7 @@ Watch the episode: [Hybrid Recommendation System: BERT + LSTM News Recommender E
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1102,7 +944,7 @@ Uplift targeting sits in the models layer of an [AI growth system](https://igors
 
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.
 
 ## Video
 
@@ -1110,7 +952,7 @@ Watch the episode: [Uplift Modeling Explained: Who to Target With a Referral Bon
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1166,7 +1008,7 @@ To recap: a referral system is a recommender over a user graph. Retrieve candida
 
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.
 
 ## Video
 
@@ -1174,7 +1016,7 @@ Watch the episode: [How to Build a Referral System That Works Like a Recommender
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1228,17 +1070,13 @@ News adds four requirements. Freshness: relevance is blended with a time decay. 
 
 To recap: encode documents and queries into one vector space. Retrieve with a hybrid of sparse and dense search, then re-rank the short list. Measure recall for retrieval, nDCG for the final order, and latency for the user.
 
-## Related research
-
-The research behind this topic is my paper [Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/) (2024).
-
 ## Video
 
 Watch the episode: [Semantic Search vs Keyword Search: How Embeddings Find Meaning](https://youtu.be/x8RKXt7atjw)
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1294,7 +1132,7 @@ Watch the episode: [How to Evaluate Recommendation Systems: Precision@K, nDCG an
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1354,7 +1192,7 @@ To recap: attribute every invitation, reward the action that matters, and check 
 
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.
 
 ## Video
 
@@ -1362,7 +1200,7 @@ Watch the episode: [How to Build a Referral Program That Brings Users Who Stay](
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1416,11 +1254,9 @@ First, cold start: a new item has no clicks, so its ID embedding is noise. Conte
 
 The pattern appears wherever a catalogue is too large to rank. Video, music and news feeds. Products for a shopper. Documents for a search query. And referral systems: who should a user invite? There, the inviter is the query, and possible invitees are the items. That is the retrieval step of the referral system from our first video. To recap: two towers, one space, items indexed offline, users encoded online, checked with Recall@K.
 
-It covers neural network architectures for referral funnels.
-
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/) (2025) compares neural recommenders on the MIND news dataset.
 
 ## Video
 
@@ -1428,7 +1264,7 @@ Watch the episode: [Two Tower Model Explained: Recommendation Retrieval at Scale
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1515,7 +1351,7 @@ Watch the episode: [Collaborative Filtering vs Content Based Filtering: When to 
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1608,7 +1444,7 @@ The same six steps work for search, ads and referral systems. In a [referral sys
 
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/) (2025) compares neural recommenders on the MIND news dataset.
 
 ## Video
 
@@ -1616,7 +1452,7 @@ Watch the episode: [Recommendation System Design Interview: A Complete Answer in
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 
@@ -1642,7 +1478,7 @@ B-Mag.ru, 12 October 2023. Interview, by Igor Sotnikov. In Russian.
 
 [Игорь Шаламов: как ИИ совершит революцию в реферальном маркетинге](https://apni.ru/interview/igor-shalamov-kak-ii-sovershit-revolyucziyu-v-referalnom-marketinge)
 
-APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian.
+APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian. [Summary in English](https://igorshalamov.com/press/apni-interview-ai-referral-marketing/).
 
 [Игорь Шаламов о будущем реферального маркетинга](https://www.pravda.ru/economics/2311498-igor-shalamov-referalnyi-marketing/)
 
@@ -1651,6 +1487,54 @@ Pravda.ru, 20 December 2024. Article, by Alexander Prikhodko. In Russian.
 ---
 
 Canonical page: https://igorshalamov.com/press/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
+
+# Igor Shalamov: how AI will change referral marketing (summary of the APNI interview)
+
+In January 2024 APNI, a Russian scientific publisher, interviewed Igor Shalamov about artificial intelligence in referral marketing. The interviewer was Kira Danilova. The interview is in Russian; this page summarizes it in English and does not replace the original.
+
+## Summary
+
+**Where the platform stood.** Shalamov.io was then a platform for automating referral programs, aimed at experts and online schools that sell through referral funnels. It worked with basic tools: referral links, landing pages, email and Telegram services. Its focus was long-term communities and incentive systems.
+
+**Why AI.** The case for AI rests on four problems of referral programs: generic messages, manual campaign management, no reliable forecast of user behaviour and low funnel conversion. Rising acquisition costs and consumers' demand for relevant content make these problems harder to ignore.
+
+**The planned architecture.** Shalamov describes a planned set of models that he calls the Neural Marketing Stack. Large language models would write personalized text. Convolutional and generative adversarial networks would produce visuals fitted to audience segments. LSTM networks would model sequences of user behaviour, transformers would handle audience segmentation, and reinforcement learning, such as multi-armed bandits and Deep Q-Networks, would optimize campaigns in real time.
+
+**Rollout and ethics.** The rollout has three stages: a pilot of language models and recurrent networks on a limited volume of data, then scaling with visual generation and reinforcement learning, then full deployment with federated learning so that personal data is not centralized. Against algorithmic bias he names diverse datasets and continuous monitoring, and strategic decisions stay with people.
+
+**Results.** The interview reports no measured results for the planned system. The conversion gains it mentions are forecasts, and the answer on expected results says that forecasting is hard at this early stage.
+
+## Key points
+
+- AI is meant to support human relationships in referral marketing, not replace them.
+- Five model families, each assigned to one job in the funnel: text, visuals, behaviour sequences, segmentation, optimization.
+- Three-stage rollout; federated learning for privacy.
+- No measured results of the planned system are given; the figures are forecasts.
+
+## Quotes
+
+Translated from Russian.
+
+AI should not replace human relationships in referral marketing; it should strengthen them.
+
+The era of mass, universal messages is ending.
+
+AI supplements human expertise, and strategic decisions remain with people.
+
+## Source
+
+- Interview: [Игорь Шаламов: как ИИ совершит революцию в реферальном маркетинге](https://apni.ru/interview/igor-shalamov-kak-ii-sovershit-revolyucziyu-v-referalnom-marketinge). APNI.ru, Interviews section, 25 January 2024. By Kira Danilova. In Russian.
+- The full text belongs to APNI; read it on the publisher's site.
+
+## Related
+
+- [All press coverage](https://igorshalamov.com/press/)
+- [AI growth systems](https://igorshalamov.com/ai-growth-systems/)
+- [Research article: AI-driven marketing, the evolution of sales funnels](https://igorshalamov.com/research/ai-driven-sales-funnels/)
+
+---
+
+Canonical page: https://igorshalamov.com/press/apni-interview-ai-referral-marketing/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
 
 # Products — Shalamov.io, its academy and agency
 
@@ -1704,15 +1588,15 @@ RU: Архитектор ИИ-систем роста: реферальные и
 
 ## Short bio, about 50 words
 
-Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on semantic search and neural news classification.
+Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on news personalization and AI-driven sales funnels.
 
-Игорь Шаламов — архитектор ИИ-систем роста и основатель Shalamov.io, платформы для реферальных воронок и Telegram-сервисов, а также академии и агентства по внедрению ИИ. Проектировал реферальные и рекомендательные системы для образовательных и Web3-платформ, работал над ИИ-автоматизацией в экосистеме мессенджера Nicegram. Автор статей о семантическом поиске и нейросетевой классификации.
+Игорь Шаламов — архитектор ИИ-систем роста и основатель Shalamov.io, платформы для реферальных воронок и Telegram-сервисов, а также академии и агентства по внедрению ИИ. Проектировал реферальные и рекомендательные системы для образовательных и Web3-платформ, работал над ИИ-автоматизацией в экосистеме мессенджера Nicegram. Автор статей о персонализации новостей и AI-driven воронках продаж.
 
 ## Medium bio, about 150 words
 
 Igor Shalamov is an AI systems architect and entrepreneur working at the intersection of machine learning, product analytics and marketing. In 2021 he launched Shalamov.io, a referral-marketing automation platform that lets businesses build referral funnels, Telegram services and Mini Apps, as well as no-code AI modules for segmentation, analytics and customer conversations. The platform anchors an academy and an implementation agency.
 
-From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on semantic news search, real-time neural news classification, news personalization and neural architectures for referral funnels. He is now building the international Shalamov.io ecosystem.
+From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on news personalization with a hybrid neural model and on AI-driven sales funnels. He is now building the international Shalamov.io ecosystem.
 
 Russian version: [press kit in Russian](https://igorshalamov.com/ru/press-kit/).
 
@@ -1767,7 +1651,7 @@ Source: [Biography](https://igorshalamov.com/about/).
 
 ## What are AI growth systems?
 
-AI growth systems are the field Igor Shalamov works in: referral and recommendation systems, AI-driven communication automation, semantic search and classification. The site has a separate page on how such systems are built, with his work and five research articles.
+AI growth systems are the field Igor Shalamov works in: referral and recommendation systems, AI-driven communication automation, semantic search and classification. The site has a separate page on how such systems are built, with his work and two research articles.
 
 Source: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
@@ -1797,7 +1681,7 @@ Source: [Roles and periods](https://igorshalamov.com/about/).
 
 ## What research has he published?
 
-Five articles: on semantic news search (Aktualnye issledovaniya, 2024), neural network architectures for referral funnels (Aktualnye issledovaniya, 2025), AI-driven sales funnels (Internauka, 2025), real-time neural news classification (Internauka, 2025) and AI news personalization (European Journal of Technical and Natural Sciences, 2025). Each entry links to the journal page.
+Two articles, both from 2025: AI news personalization with a hybrid BERT and LSTM model (European Journal of Technical and Natural Sciences, in English) and AI-driven sales funnels (Internauka, in Russian, with an English translation on Zenodo). Each has an English summary and links to the journal page.
 
 Source: [Research](https://igorshalamov.com/research/).
 

@@ -3,7 +3,7 @@ title: "A referral system is a recommender system — Igor Shalamov"
 url: https://igorshalamov.com/writing/referral-system-is-a-recommender-system/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # A referral system is a recommender system
@@ -24,13 +24,13 @@ Each question is a ranking problem. Treat referrals as a static “invite a frie
 
 Read this way, a referral funnel has the three layers of an [AI growth system](https://igorshalamov.com/writing/what-is-an-ai-growth-system/): invitations are the communication, their outcomes are the behaviour data, and the ranking models close the loop.
 
-## What the research covers
+## Related research
 
-My paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (Aktualnye issledovaniya, 2025) reviews the architectures used for this work: large language models, convolutional, recurrent and generative adversarial networks, and reinforcement learning models. They are applied to content generation, audience analysis, interaction with users and campaign optimisation. The paper also discusses the ethical, privacy and technical sides of putting neural networks into referral funnels.
+My paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels: segmentation, conversational agents, generative content and predictive models, with the EU AI Act as the regulatory context.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

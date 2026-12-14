@@ -3,7 +3,7 @@ title: "Content filtering is a pipeline, not a blocklist — Igor Shalamov"
 url: https://igorshalamov.com/writing/content-filtering-is-a-pipeline/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Content filtering is a pipeline, not a blocklist
@@ -24,7 +24,7 @@ Each stage can be measured and improved on its own. That is what makes the syste
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

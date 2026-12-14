@@ -3,7 +3,7 @@ title: "Записи — Игорь Шаламов, архитектор ИИ-с
 url: https://igorshalamov.com/ru/writing/
 language: ru
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Записи

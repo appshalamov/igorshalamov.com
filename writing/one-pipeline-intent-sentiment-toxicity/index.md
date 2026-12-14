@@ -3,7 +3,7 @@ title: "One pipeline for intent, sentiment and toxicity — Igor Shalamov"
 url: https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # One pipeline for intent, sentiment and toxicity
@@ -22,7 +22,7 @@ The heads still get separate thresholds and separate evaluation, because the cos
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

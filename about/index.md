@@ -3,7 +3,7 @@ title: "About Igor Shalamov — Biography, Roles and Timeline"
 url: https://igorshalamov.com/about/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Igor Shalamov
@@ -16,7 +16,7 @@ Igor Shalamov (Russian: Игорь Шаламов) is an AI systems architect an
 
 Igor Shalamov is an AI systems architect and entrepreneur working at the intersection of machine learning, product analytics and marketing. In 2021 he launched Shalamov.io, a referral-marketing automation platform that lets businesses build referral funnels, Telegram services and Mini Apps, as well as no-code AI modules for segmentation, analytics and customer conversations. The platform anchors an academy and an implementation agency.
 
-From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on semantic news search, real-time neural news classification, news personalization and neural architectures for referral funnels. He is now building the international Shalamov.io ecosystem.
+From 2021 to 2023 Igor led referral-systems development at the Like Center education ecosystem; since 2022 he has been responsible for referral marketing and IT development at the Web3 accelerator LaunchHub; and since April 2023 he has worked with Appvillis, the company behind the Nicegram messenger, as AI Software Architect on AI-driven feedback automation and content filtering. He is the author of research articles on news personalization with a hybrid neural model and on AI-driven sales funnels. He is now building the international Shalamov.io ecosystem.
 
 ## Roles and periods
 
@@ -47,7 +47,7 @@ The work with Appvillis covers AI-driven feedback automation and content filteri
 
 ## Research and media
 
-Five research articles, each with its own page, citation data and a link to the journal, are on the [Research](https://igorshalamov.com/research/) page. Interviews and articles about him in the media are on the [Press](https://igorshalamov.com/press/) page.
+Two research articles, each with an English summary, citation data and a link to the journal, are on the [Research](https://igorshalamov.com/research/) page. Interviews and articles about him in the media are on the [Press](https://igorshalamov.com/press/) page.
 
 ## Name
 

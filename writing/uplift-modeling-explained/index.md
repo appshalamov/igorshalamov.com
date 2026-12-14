@@ -3,7 +3,7 @@ title: "Uplift modeling explained: pay the referral bonus only where it changes 
 url: https://igorshalamov.com/writing/uplift-modeling-explained/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Uplift modeling explained: pay the referral bonus only where it changes behaviour
@@ -51,7 +51,7 @@ Uplift targeting sits in the models layer of an [AI growth system](https://igors
 
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/) (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.
 
 ## Video
 
@@ -59,7 +59,7 @@ Watch the episode: [Uplift Modeling Explained: Who to Target With a Referral Bon
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

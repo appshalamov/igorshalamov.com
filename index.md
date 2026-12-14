@@ -3,7 +3,7 @@ title: "Igor Shalamov — AI Systems Architect, Growth Systems"
 url: https://igorshalamov.com/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ![Igor Shalamov, portrait](https://igorshalamov.com/press-kit/igor-shalamov-480.jpg)
@@ -22,7 +22,7 @@ Since April 2023 Igor Shalamov has worked with Appvillis, the company behind the
 
 ## [Research](https://igorshalamov.com/research/)
 
-Five articles, 2024–2025: semantic news search, real-time neural news classification, news personalization and neural network architectures for referral and sales funnels.
+Two articles, 2025: news personalization with a hybrid BERT and LSTM model, and AI-driven sales funnels. Each has an English summary.
 
 ## [Shalamov.io](https://igorshalamov.com/products/)
 
@@ -34,7 +34,7 @@ Every AI growth system has three layers connected by a feedback loop. Without th
 
 ## AI growth systems
 
-Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on semantic search and neural news classification.
+Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on news personalization and AI-driven sales funnels.
 
 Referral and recommendation systems for education and Web3 platforms: lead architect of referral systems at Like Center (2021–2023), head of referral marketing and IT development at the Web3 accelerator LaunchHub (since 2022). What this class of systems is and how it is built: [AI growth systems](https://igorshalamov.com/ai-growth-systems/).
 
@@ -56,22 +56,6 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Research](https://igorshalamov.com/research/)
 
-[Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/)
-
-Семантический поиск новостей с использованием искусственного интеллекта: технологии, вызовы и перспективы
-
-Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 20 (202). Published 16 May 2024. ISSN 2713-1513.
-
-[Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/)
-
-Нейросетевые архитектуры для автоматизации пользовательских воронок в реферальном маркетинге
-
-Article in Russian.
-
-Aktualnye issledovaniya (Current Research), APNI, No. 29 (264), part I, pp. 29–38. Published 24 July 2025. ISSN 2713-1513.
-
 [AI-driven marketing: the evolution of sales funnels in digital ecosystems](https://igorshalamov.com/research/ai-driven-sales-funnels/)
 
 AI-driven маркетинг: эволюция воронок продаж в цифровых экосистемах
@@ -79,14 +63,6 @@ AI-driven маркетинг: эволюция воронок продаж в ц
 Article in Russian.
 
 Internauka (electronic scientific journal), No. 25 (389), section “Information technologies”. Published 2025.
-
-[Neural networks for real-time news classification: computational approaches, applications and open problems](https://igorshalamov.com/research/neural-news-classification-real-time/)
-
-Нейронные сети для классификации новостей в реальном времени: вычислительные подходы, приложения и вызовы
-
-Article in Russian.
-
-Internauka (electronic scientific journal), No. 35 (399), section “Information technologies”. Published 2025.
 
 [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/)
 
@@ -100,7 +76,7 @@ B-Mag.ru, 12 October 2023. Interview, by Igor Sotnikov. In Russian.
 
 [Игорь Шаламов: как ИИ совершит революцию в реферальном маркетинге](https://apni.ru/interview/igor-shalamov-kak-ii-sovershit-revolyucziyu-v-referalnom-marketinge)
 
-APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian.
+APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian. [Summary in English](https://igorshalamov.com/press/apni-interview-ai-referral-marketing/).
 
 [Игорь Шаламов о будущем реферального маркетинга](https://www.pravda.ru/economics/2311498-igor-shalamov-referalnyi-marketing/)
 

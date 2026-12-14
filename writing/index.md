@@ -3,7 +3,7 @@ title: "Writing — Igor Shalamov, AI Systems Architect"
 url: https://igorshalamov.com/writing/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Writing

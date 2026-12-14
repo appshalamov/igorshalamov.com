@@ -3,7 +3,7 @@ title: "Semantic news search: from keywords to embeddings — Igor Shalamov"
 url: https://igorshalamov.com/writing/semantic-news-search-keywords-to-embeddings/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Semantic news search: from keywords to embeddings
@@ -18,15 +18,11 @@ Keyword search finds documents that share words with the query. Semantic search 
 - A story can be found before it has a fixed name.
 - The index must be refreshed as fast as the news itself, which makes freshness an architecture question, not a model question.
 
-## What the research covers
-
-My paper [Semantic news search using artificial intelligence: technologies, problems and prospects](https://igorshalamov.com/research/semantic-news-search-ai/) (Aktualnye issledovaniya, 2024) reviews the technologies behind this switch: vector databases, hybrid and cascade approaches, contextual retrieval. It looks at the open problems, namely scalability, real-time processing, integration with media infrastructure and security, and at the directions that follow: agent-oriented interfaces, multimodal search, personalization and federated systems.
-
 In an [AI growth system](https://igorshalamov.com/writing/what-is-an-ai-growth-system/), semantic search sits in the models layer: it decides what a reader sees next.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

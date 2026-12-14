@@ -6,7 +6,7 @@
   <atom:link href="https://igorshalamov.com/writing/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notes by Igor Shalamov, an AI systems architect, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
    <title>Collaborative Filtering vs Content Based Filtering: When to Use Each</title>
@@ -125,7 +125,7 @@
 <h2>Beyond the interview</h2>
 <p>The same six steps work for search, ads and referral systems. In a <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system</a>, the inviter is the query and possible invitees are the items. I use this structure when I design <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth systems</a>.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>
+<p>Related research: my paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a> (2025) compares neural recommenders on the MIND news dataset.</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/vuTwd5LCDg0">Recommendation System Design Interview: A Complete Answer in 6 Steps</a></p>]]></content:encoded>
   </item>
@@ -163,7 +163,7 @@
 <h2>Where uplift fits</h2>
 <p>Uplift targeting sits in the models layer of an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a>: once a referral system knows who is likely to invite, uplift decides whom to pay.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>
+<p>Related research: my paper <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a> (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/SQy7USs8L9I">Uplift Modeling Explained: Who to Target With a Referral Bonus</a></p>]]></content:encoded>
   </item>
@@ -191,9 +191,8 @@
 <p>First, cold start: a new item has no clicks, so its ID embedding is noise. Content features in the item tower give it a sensible vector from day one. Second, leakage: a feature computed after the click, like a total view count. Offline metrics look great, and production does not. Use point-in-time features. Third, version skew: the user tower is updated, but the index still holds old item vectors. The vectors stop sharing a space. Version both towers and the index together.</p>
 <h2>Uses and recap</h2>
 <p>The pattern appears wherever a catalogue is too large to rank. Video, music and news feeds. Products for a shopper. Documents for a search query. And referral systems: who should a user invite? There, the inviter is the query, and possible invitees are the items. That is the retrieval step of the referral system from our first video. To recap: two towers, one space, items indexed offline, users encoded online, checked with Recall@K.</p>
-<p>It covers neural network architectures for referral funnels.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>
+<p>Related research: my paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a> (2025) compares neural recommenders on the MIND news dataset.</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/ZJXA4Q7RtdQ">Two Tower Model Explained: Recommendation Retrieval at Scale</a></p>]]></content:encoded>
   </item>
@@ -224,7 +223,7 @@
 <h2>Recap</h2>
 <p>To recap: attribute every invitation, reward the action that matters, and check for fraud before paying. Ask the right users after the aha moment, and judge the result against a holdout.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>
+<p>Related research: my paper <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a> (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/PbHN5ZZMan4">How to Build a Referral Program That Brings Users Who Stay</a></p>]]></content:encoded>
   </item>
@@ -278,7 +277,7 @@
 <h2>Recap</h2>
 <p>To recap: a referral system is a recommender over a user graph. Retrieve candidates, rank them, suggest the invitation, and learn from every outcome. Judge it by Precision@K, by retention, and by lift against a holdout.</p>
 <h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (2025).</p>
+<p>Related research: my paper <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a> (Internauka, 2025, in Russian) reviews how AI changes funnels, from segmentation to predictive models.</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/fzfCppUap7Y">How to Build a Referral System That Works Like a Recommender</a></p>]]></content:encoded>
   </item>
@@ -306,8 +305,6 @@
 <p>News adds four requirements. Freshness: relevance is blended with a time decay. Deduplication: many outlets publish near-identical stories, so results are clustered. Streaming: a new story must be searchable within seconds. And entities: names and places must stay exact, one more reason to keep sparse retrieval in the mix.</p>
 <h2>Recap</h2>
 <p>To recap: encode documents and queries into one vector space. Retrieve with a hybrid of sparse and dense search, then re-rank the short list. Measure recall for retrieval, nDCG for the final order, and latency for the user.</p>
-<h2>Related research</h2>
-<p>The research behind this topic is my paper <a href="https://igorshalamov.com/research/semantic-news-search-ai/">Semantic news search using artificial intelligence: technologies, problems and prospects</a> (2024).</p>
 <h2>Video</h2>
 <p>Watch the episode: <a href="https://youtu.be/x8RKXt7atjw">Semantic Search vs Keyword Search: How Embeddings Find Meaning</a></p>]]></content:encoded>
   </item>
@@ -356,7 +353,7 @@
    <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
    <dc:creator>Igor Shalamov</dc:creator>
    <description>A larger model classifies better but answers later. A fast first pass, a heavier model for uncertain cases, thresholds that decide.</description>
-   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>My 2025 paper looks at <a href="https://igorshalamov.com/research/neural-news-classification-real-time/">neural networks for real-time news classification</a>. The central trade-off is easy to state and hard to tune.</p>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Real-time news classification has one central trade-off, easy to state and hard to tune.</p>
 <p>A larger model classifies better but answers later. A news stream punishes lateness: a perfectly labelled story that arrives ten minutes late is worth less than a good label now.</p>
 <h2>Common answers</h2>
 <ul>
@@ -467,7 +464,7 @@
 <h2>The feedback loop</h2>
 <p>A feedback loop connects the layers. Every reply and every invitation becomes new data, and the models retrain on it. Without that loop you have automation. With it you have a growth system.</p>
 <h2>Where this comes from</h2>
-<p>Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on semantic news search, real-time neural news classification and personalization of news content.</p>
+<p>Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on <a href="https://igorshalamov.com/research/news-personalization-ai/">personalization of news content</a> and <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven sales funnels</a>.</p>
 <p>The field as a whole, with the architecture of each layer and the research behind it, is described on the page <a href="https://igorshalamov.com/ai-growth-systems/">AI growth systems</a>. The next notes go through the layers one at a time.</p>]]></content:encoded>
   </item>
   <item>
@@ -487,8 +484,8 @@
 <p>Each question is a ranking problem. Treat referrals as a static “invite a friend” button and you leave all three to chance. Treat them as recommendations and you can learn from every invitation that was sent, opened or ignored.</p>
 <h2>A referral funnel as an AI growth system</h2>
 <p>Read this way, a referral funnel has the three layers of an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a>: invitations are the communication, their outcomes are the behaviour data, and the ranking models close the loop.</p>
-<h2>What the research covers</h2>
-<p>My paper <a href="https://igorshalamov.com/research/neural-architectures-referral-funnels/">Neural network architectures for automating user funnels in referral marketing</a> (Aktualnye issledovaniya, 2025) reviews the architectures used for this work: large language models, convolutional, recurrent and generative adversarial networks, and reinforcement learning models. They are applied to content generation, audience analysis, interaction with users and campaign optimisation. The paper also discusses the ethical, privacy and technical sides of putting neural networks into referral funnels.</p>]]></content:encoded>
+<h2>Related research</h2>
+<p>My paper <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a> (Internauka, 2025, in Russian) reviews how AI changes funnels: segmentation, conversational agents, generative content and predictive models, with the EU AI Act as the regulatory context.</p>]]></content:encoded>
   </item>
   <item>
    <title>Semantic news search: from keywords to embeddings</title>
@@ -504,8 +501,6 @@
 <li>A story can be found before it has a fixed name.</li>
 <li>The index must be refreshed as fast as the news itself, which makes freshness an architecture question, not a model question.</li>
 </ul>
-<h2>What the research covers</h2>
-<p>My paper <a href="https://igorshalamov.com/research/semantic-news-search-ai/">Semantic news search using artificial intelligence: technologies, problems and prospects</a> (Aktualnye issledovaniya, 2024) reviews the technologies behind this switch: vector databases, hybrid and cascade approaches, contextual retrieval. It looks at the open problems, namely scalability, real-time processing, integration with media infrastructure and security, and at the directions that follow: agent-oriented interfaces, multimodal search, personalization and federated systems.</p>
 <p>In an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a>, semantic search sits in the models layer: it decides what a reader sees next.</p>]]></content:encoded>
   </item>
  </channel>

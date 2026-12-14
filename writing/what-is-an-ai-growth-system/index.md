@@ -3,7 +3,7 @@ title: "What is an AI growth system — Igor Shalamov"
 url: https://igorshalamov.com/writing/what-is-an-ai-growth-system/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # What is an AI growth system
@@ -30,13 +30,13 @@ A feedback loop connects the layers. Every reply and every invitation becomes ne
 
 ## Where this comes from
 
-Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on semantic news search, real-time neural news classification and personalization of news content.
+Since April 2023 I have worked with Appvillis UAB, the developer of the Nicegram messenger, as AI Software Architect: AI-driven feedback automation, adaptive bots and content filtering. I also publish research on [personalization of news content](https://igorshalamov.com/research/news-personalization-ai/) and [AI-driven sales funnels](https://igorshalamov.com/research/ai-driven-sales-funnels/).
 
 The field as a whole, with the architecture of each layer and the research behind it, is described on the page [AI growth systems](https://igorshalamov.com/ai-growth-systems/). The next notes go through the layers one at a time.
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

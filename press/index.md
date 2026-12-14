@@ -3,7 +3,7 @@ title: "Igor Shalamov — Press Coverage and Interviews"
 url: https://igorshalamov.com/press/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Igor Shalamov in the Media
@@ -16,7 +16,7 @@ B-Mag.ru, 12 October 2023. Interview, by Igor Sotnikov. In Russian.
 
 [Игорь Шаламов: как ИИ совершит революцию в реферальном маркетинге](https://apni.ru/interview/igor-shalamov-kak-ii-sovershit-revolyucziyu-v-referalnom-marketinge)
 
-APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian.
+APNI.ru, 25 January 2024. Interview, by Kira Danilova. In Russian. [Summary in English](https://igorshalamov.com/press/apni-interview-ai-referral-marketing/).
 
 [Игорь Шаламов о будущем реферального маркетинга](https://www.pravda.ru/economics/2311498-igor-shalamov-referalnyi-marketing/)
 

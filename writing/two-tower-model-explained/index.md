@@ -3,7 +3,7 @@ title: "Two Tower Model Explained: Recommendation Retrieval at Scale — Igor Sh
 url: https://igorshalamov.com/writing/two-tower-model-explained/
 language: en
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Two Tower Model Explained: Recommendation Retrieval at Scale
@@ -44,11 +44,9 @@ First, cold start: a new item has no clicks, so its ID embedding is noise. Conte
 
 The pattern appears wherever a catalogue is too large to rank. Video, music and news feeds. Products for a shopper. Documents for a search query. And referral systems: who should a user invite? There, the inviter is the query, and possible invitees are the items. That is the retrieval step of the referral system from our first video. To recap: two towers, one space, items indexed offline, users encoded online, checked with Recall@K.
 
-It covers neural network architectures for referral funnels.
-
 ## Related research
 
-The research behind this topic is my paper [Neural network architectures for automating user funnels in referral marketing](https://igorshalamov.com/research/neural-architectures-referral-funnels/) (2025).
+Related research: my paper [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/) (2025) compares neural recommenders on the MIND news dataset.
 
 ## Video
 
@@ -56,7 +54,7 @@ Watch the episode: [Two Tower Model Explained: Recommendation Retrieval at Scale
 
 ![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
 
-[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on semantic search and neural classification.
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
 
 ## More notes
 

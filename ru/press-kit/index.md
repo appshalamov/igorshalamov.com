@@ -3,7 +3,7 @@ title: "Игорь Шаламов — пресс-кит: биография и �
 url: https://igorshalamov.com/ru/press-kit/
 language: ru
 author: Igor Shalamov
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 # Игорь Шаламов — пресс-кит и факты
@@ -36,15 +36,15 @@ EN: AI systems architect who designs AI growth systems: referral and recommendat
 
 ## Короткая биография, около 50 слов
 
-Игорь Шаламов — архитектор ИИ-систем роста и основатель Shalamov.io, платформы для реферальных воронок и Telegram-сервисов, а также академии и агентства по внедрению ИИ. Проектировал реферальные и рекомендательные системы для образовательных и Web3-платформ, работал над ИИ-автоматизацией в экосистеме мессенджера Nicegram. Автор статей о семантическом поиске и нейросетевой классификации.
+Игорь Шаламов — архитектор ИИ-систем роста и основатель Shalamov.io, платформы для реферальных воронок и Telegram-сервисов, а также академии и агентства по внедрению ИИ. Проектировал реферальные и рекомендательные системы для образовательных и Web3-платформ, работал над ИИ-автоматизацией в экосистеме мессенджера Nicegram. Автор статей о персонализации новостей и AI-driven воронках продаж.
 
-Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on semantic search and neural news classification.
+Igor Shalamov is an AI systems architect and entrepreneur who designs AI growth systems. He founded Shalamov.io, a platform for referral funnels and Telegram services, plus an academy and an AI implementation agency. He has designed referral and recommendation systems for education and Web3 platforms and worked on AI automation within the Nicegram messaging ecosystem. He writes on news personalization and AI-driven sales funnels.
 
 ## Средняя биография, около 150 слов
 
 Игорь Шаламов — архитектор ИИ-систем роста и предприниматель; работает на стыке машинного обучения, продуктовой аналитики и маркетинга. В 2021 году он создал платформу Shalamov.io — сервис автоматизации реферального маркетинга, который позволяет бизнесу строить реферальные воронки, Telegram-сервисы и мини-приложения, а также ИИ-модули для сегментации, аналитики и общения с клиентами без программирования. На базе платформы работают академия и агентство внедрения.
 
-С 2021 по 2023 год Игорь руководил разработкой реферальных систем в образовательной экосистеме Like Center, с 2022 года отвечал за реферальный маркетинг и IT-разработку в акселераторе Web3-проектов LaunchHub, с апреля 2023 года работает с компанией Appvillis, разработчиком мессенджера Nicegram, как AI Software Architect: ИИ-автоматизация обратной связи и фильтрация контента. Автор научных статей о семантическом поиске новостей, нейросетевой классификации в реальном времени, персонализации новостей и нейросетевых архитектурах реферальных воронок. Сейчас развивает международную экосистему Shalamov.io.
+С 2021 по 2023 год Игорь руководил разработкой реферальных систем в образовательной экосистеме Like Center, с 2022 года отвечал за реферальный маркетинг и IT-разработку в акселераторе Web3-проектов LaunchHub, с апреля 2023 года работает с компанией Appvillis, разработчиком мессенджера Nicegram, как AI Software Architect: ИИ-автоматизация обратной связи и фильтрация контента. Автор научных статей о персонализации новостей гибридной нейросетевой моделью и об AI-driven воронках продаж. Сейчас развивает международную экосистему Shalamov.io.
 
 Английская версия — в [пресс-ките на английском](https://igorshalamov.com/press-kit/).
 

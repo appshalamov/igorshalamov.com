@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[An AI sales funnel needs compliance in its design](https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/)
+
+17 December 2026. From the 2025 review on AI-driven sales funnels: the EU AI Act regulates chatbots, generated content and profiling, so compliance goes into the funnel's architecture; a four-step adoption path.
+
+[MIND: the public dataset that made news recommenders comparable](https://igorshalamov.com/writing/mind-dataset-news-recommendation/)
+
+17 December 2026. Reading note on MIND (Wu et al., ACL 2020): a public news recommendation dataset from Microsoft News with 1 million users and 160k+ English articles; results depend on text understanding and user modeling.
+
 [Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/)
 
 5 December 2026. A six-step answer for a 45-minute interview, with a video feed as the example: agree on the goal, put numbers on scale, draw the pipeline, then data, evaluation and trade-offs.

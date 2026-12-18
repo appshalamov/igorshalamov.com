@@ -9,6 +9,47 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>MIND: the public dataset that made news recommenders comparable</title>
+   <link>https://igorshalamov.com/writing/mind-dataset-news-recommendation/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/mind-dataset-news-recommendation/</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Reading note on MIND (Wu et al., ACL 2020): a public news recommendation dataset from Microsoft News with 1 million users and 160k+ English articles; results depend on text understanding and user modeling.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Before 2020, news recommendation lacked a high-quality public benchmark, and many methods were developed on proprietary datasets that only one company could see. Two papers rarely measured the same thing, so nobody outside could check which architecture was better. MIND changed that. Wu et al. released it at ACL 2020 as a public benchmark built from the click logs of Microsoft News.</p>
+<h2>What is in the dataset</h2>
+<p>As the paper's abstract describes it, MIND contains 1 million users and more than 160k English news articles. Each article has rich text: a title, an abstract and a body. The user side comes from click logs: which stories each reader opened. That pairing matters for news, where articles live for a short time and the text of a new story is often the only signal a model has about it.</p>
+<h2>What the authors found</h2>
+<p>The authors took several news recommendation methods that had been developed on different proprietary datasets and ran them on MIND. Their conclusion is that performance depends most on two parts of a model: how well it understands the content of the news and how well it models the user's interests. Natural language processing techniques, including effective text representations and pre-trained language models, improved the results.</p>
+<h2>How I used it</h2>
+<p>That finding is the design of my 2025 paper <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. The hybrid model gives each of the two parts its own encoder: BERT reads the article, an LSTM reads the reader's sequence of interactions. On MIND it was compared with TextCNN, a bidirectional LSTM, BERT-base and matrix factorization. The paper reports Precision@5 of 0.78 and a CTR of 6.3% for the hybrid. Because the dataset is public, anyone can rerun the same baselines and check the comparison.</p>
+<h2>Where the dataset stops</h2>
+<p>MIND is English-only and comes from one news service, so a model tuned on it still has to be tested on the language and the audience of the product where it will run. Clicks are implicit feedback: a click shows interest in a headline, not that the reader was satisfied with the story. My paper names multilingual data as one of its open limitations for the same reason.</p>
+<h2>Sources</h2>
+<p>Fangzhao Wu, Ying Qiao, Jiun-Hung Chen, Chuhan Wu, Tao Qi, Jianxun Lian, Danyang Liu, Xing Xie, Jianfeng Gao, Winnie Wu, Ming Zhou. <a href="https://doi.org/10.18653/v1/2020.acl-main.331">MIND: A Large-scale Dataset for News Recommendation</a>. Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 2020, pp. 3597&#8211;3606.</p>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. European Journal of Technical and Natural Sciences, 2025.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>An AI sales funnel needs compliance in its design</title>
+   <link>https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/</guid>
+   <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>From the 2025 review on AI-driven sales funnels: the EU AI Act regulates chatbots, generated content and profiling, so compliance goes into the funnel&#x27;s architecture; a four-step adoption path.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>An AI sales funnel runs on chatbots, generated content and profiling, and these are the uses the EU AI Act regulates. So compliance belongs in the design of the funnel, next to the data pipeline, and a review done after launch comes too late to change the architecture. This is one of the points of my 2025 article <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a>, published in Internauka, No. 25 (389).</p>
+<h2>What the article is</h2>
+<p>It is a narrative review, not an experiment. It starts from the classic funnel, a linear path from awareness to purchase with one message for everyone, manual work at each step and reports that arrive after a campaign ends. Then it describes how AI replaces that path with a funnel that adapts to each user's behaviour.</p>
+<h2>Where AI acts</h2>
+<p>The article groups the technologies into four kinds: intelligent segmentation, conversational agents, generative content and predictive models. It goes through the funnel stage by stage, acquisition, consideration, conversion and post-purchase, and shows which kind acts where. Predictive models for purchase, churn and lifetime value make the path different for each user, and the funnel keeps optimizing itself instead of waiting for the next campaign report.</p>
+<h2>The regulatory layer</h2>
+<p>As the article summarizes the AI Act, chatbots and AI-generated content need disclosure, manipulative techniques are banned, and high-risk profiling needs transparency and human oversight. The article turns this into a compliance-by-design checklist: classify the risk of each use, document it, make it transparent to the user, and keep a human in the loop where the law asks for one. This section works at the level of risk categories and is not legal advice.</p>
+<h2>An adoption path</h2>
+<p>The article recommends four steps: assess readiness, build the data foundation, run pilots, then expand to full integration. It names the obstacles a team meets on the way: data quality, integration with existing systems, missing skills, bias and privacy.</p>
+<h2>What a review cannot show</h2>
+<p>A review cannot measure how much AI lifts conversion, and the article does not claim to. Its figures come from secondary sources; the translator's note in the English translation lists where each one comes from.</p>
+<h2>Read the article</h2>
+<p>Summary, citation formats and links: <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a>. English translation by the author on Zenodo: <a href="https://doi.org/10.5281/zenodo.24496814">doi.org/10.5281/zenodo.24496814</a>.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Collaborative Filtering vs Content Based Filtering: When to Use Each</title>
    <link>https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</guid>

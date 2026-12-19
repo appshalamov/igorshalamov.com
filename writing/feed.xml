@@ -9,6 +9,51 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>YouTube split its recommender in two: candidate generation and ranking</title>
+   <link>https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Reading note on Deep Neural Networks for YouTube Recommendations (RecSys 2016): candidate generation narrows millions of videos to hundreds, ranking orders them by expected watch time.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>In 2016 Paul Covington, Jay Adams and Emre Sargin of Google described the YouTube recommender at the ACM Conference on Recommender Systems. The paper calls YouTube one of the largest and most sophisticated industrial recommendation systems in existence, and it is organised around one decision: the system is two separate deep neural networks, one for candidate generation and one for ranking.</p>
+<h2>Two stages, two jobs</h2>
+<p>Candidate generation takes the user's history and context and narrows a corpus of millions of videos to a few hundred. Ranking then scores those few hundred with a much richer set of features and orders them for the screen. The paper presents this as the classic two-stage dichotomy of information retrieval. The reason is cost per item: the first stage looks at every video, so it has to be cheap, and the second sees only hundreds, so it can afford expensive features about the video, the user and their relationship.</p>
+<h2>Watch time instead of clicks</h2>
+<p>The ranking model predicts expected watch time, trained with a weighted logistic regression in which clicked impressions are weighted by the time watched. The paper's argument is direct: ranking by click-through rate promotes videos that users click but do not finish, so a click alone is a weak label.</p>
+<h2>Production lessons</h2>
+<ul>
+<li><strong>Train on more than your own output.</strong> Training examples come from all YouTube watches, including videos embedded on other sites, not only from watches the recommender produced. Otherwise the model only learns to repeat itself.</li>
+<li><strong>Model freshness explicitly.</strong> Users prefer new uploads, but a model trained on past windows averages that away. Feeding the age of the training example as a feature lets the model learn the preference for fresh content.</li>
+<li><strong>Limit heavy users.</strong> A fixed number of training examples per user keeps a small group of very active viewers from dominating the loss.</li>
+<li><strong>Predict the next watch.</strong> Holding out a random watch leaks the future into the input; predicting the next watch from earlier ones matches how the system is used.</li>
+</ul>
+<h2>Why it still matters</h2>
+<p>The split between retrieval and ranking is now the default answer in recommender design, and it is the core of a <a href="https://igorshalamov.com/writing/recommendation-system-design-interview/">recommendation system design interview</a>. Retrieval is often done with a <a href="https://igorshalamov.com/writing/two-tower-models-candidate-retrieval/">two-tower model</a>. I use the same structure when I design <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth systems</a>, including <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral systems</a>, where the inviter plays the user and possible invitees play the videos.</p>
+<h2>Source</h2>
+<p>Paul Covington, Jay Adams, Emre Sargin. <a href="https://doi.org/10.1145/2959100.2959190">Deep Neural Networks for YouTube Recommendations</a>. Proceedings of the 10th ACM Conference on Recommender Systems (RecSys 2016).</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>A recommender learns from what it showed: design the feedback loop</title>
+   <link>https://igorshalamov.com/writing/recommender-feedback-loop-exploration/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/recommender-feedback-loop-exploration/</guid>
+   <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A recommender is trained on clicks it caused. Chaney et al. (RecSys 2018) show this homogenizes behaviour without adding utility; exploration, logged propensities and a random holdout keep the loop honest.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A recommender is trained on clicks, and users can only click what the recommender already showed them. The next model learns from data the previous model chose. Allison Chaney, Brandon Stewart and Barbara Engelhardt call this algorithmic confounding. In their RecSys 2018 paper, simulations show that training on such data homogenizes user behaviour without increasing utility.</p>
+<h2>Why it is an architecture problem</h2>
+<p>No single model causes the loop. It comes from how serving, logging and training are wired together, so it has to be handled in the design of the system. The same loop runs in a <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system</a>: the model picks whom to invite, and next month it learns only from the invitations it chose to send. In an <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth system</a> the feedback loop is one of the layers, next to data, models and actions.</p>
+<h2>Three parts that break the loop</h2>
+<ol>
+<li><strong>Exploration slots.</strong> A small, fixed share of positions goes to items the model is unsure about, chosen at random or by a bandit policy. The data keeps covering the catalogue, and new items get a chance to collect signal.</li>
+<li><strong>Logged propensities.</strong> The serving log stores what was shown, where, and with what probability. Training can then reweight examples by the inverse of that probability, instead of treating exposure as a choice the user made.</li>
+<li><strong>A random holdout.</strong> A small group sees no personalisation. It is the fair baseline for the question of whether the model still helps, and it gives clean data for the next model, the same reason <a href="https://igorshalamov.com/writing/uplift-modeling-explained/">uplift modeling</a> trains only on randomised tests.</li>
+</ol>
+<h2>How to see the loop narrowing</h2>
+<p>Offline accuracy does not show it, because the test set comes from the same loop. Track the share of the catalogue that gets shown, the concentration of impressions on the top items, and how often users see items outside their usual categories, and compare each with the holdout group. If personalised users drift toward fewer items while the holdout does not, the loop is narrowing their choice. More on choosing these measures is in <a href="https://igorshalamov.com/writing/how-to-measure-personalization/">how to measure personalization</a>.</p>
+<h2>Source</h2>
+<p>Allison J. B. Chaney, Brandon M. Stewart, Barbara E. Engelhardt. <a href="https://doi.org/10.1145/3240323.3240370">How algorithmic confounding in recommendation systems increases homogeneity and decreases utility</a>. Proceedings of the 12th ACM Conference on Recommender Systems (RecSys 2018), pp. 224&#8211;232.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>MIND: the public dataset that made news recommenders comparable</title>
    <link>https://igorshalamov.com/writing/mind-dataset-news-recommendation/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/mind-dataset-news-recommendation/</guid>

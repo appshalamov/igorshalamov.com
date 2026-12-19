@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
+
+18 декабря 2026. Рекомендательная система учится на кликах, которые сама вызвала. Chaney et al. (RecSys 2018) показали, что это делает поведение однороднее без роста пользы; исследовательские показы, логирование вероятностей и случайная контрольная группа держат петлю честной.
+
+[YouTube split its recommender in two: candidate generation and ranking](https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/)
+
+18 декабря 2026. Разбор статьи о рекомендациях YouTube (RecSys 2016): отбор кандидатов сужает миллионы роликов до сотен, ранжирование упорядочивает их по ожидаемому времени просмотра.
+
 [An AI sales funnel needs compliance in its design](https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/)
 
 17 декабря 2026. По статье 2025 года об AI-воронках продаж: EU AI Act регулирует чат-ботов, сгенерированный контент и профилирование, поэтому требования закона закладываются в архитектуру воронки.
-
-[MIND: the public dataset that made news recommenders comparable](https://igorshalamov.com/writing/mind-dataset-news-recommendation/)
-
-17 декабря 2026. Разбор датасета MIND (ACL 2020): миллион пользователей и более 160 тысяч новостей Microsoft News; качество рекомендаций держится на понимании текста и интересов читателя.
-
-[Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/)
-
-5 декабря 2026. Ответ в шесть шагов для 45-минутного собеседования на примере видеоленты: цель и метрика, масштаб, схема конвейера, данные, оценка, риски и компромиссы.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

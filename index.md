@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
+
+18 December 2026. A recommender is trained on clicks it caused. Chaney et al. (RecSys 2018) show this homogenizes behaviour without adding utility; exploration, logged propensities and a random holdout keep the loop honest.
+
+[YouTube split its recommender in two: candidate generation and ranking](https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/)
+
+18 December 2026. Reading note on Deep Neural Networks for YouTube Recommendations (RecSys 2016): candidate generation narrows millions of videos to hundreds, ranking orders them by expected watch time.
+
 [An AI sales funnel needs compliance in its design](https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/)
 
 17 December 2026. From the 2025 review on AI-driven sales funnels: the EU AI Act regulates chatbots, generated content and profiling, so compliance goes into the funnel's architecture; a four-step adoption path.
-
-[MIND: the public dataset that made news recommenders comparable](https://igorshalamov.com/writing/mind-dataset-news-recommendation/)
-
-17 December 2026. Reading note on MIND (Wu et al., ACL 2020): a public news recommendation dataset from Microsoft News with 1 million users and 160k+ English articles; results depend on text understanding and user modeling.
-
-[Recommendation System Design Interview: A Complete Answer in 6 Steps](https://igorshalamov.com/writing/recommendation-system-design-interview/)
-
-5 December 2026. A six-step answer for a 45-minute interview, with a video feed as the example: agree on the goal, put numbers on scale, draw the pipeline, then data, evaluation and trade-offs.
 
 [All notes](https://igorshalamov.com/writing/)
 

@@ -267,6 +267,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/recommendation-system-design-interview/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/recommender-feedback-loop-exploration/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/referral-system-is-a-recommender-system/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/"/>
@@ -313,5 +319,11 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/"/>
   </url>
 </urlset>

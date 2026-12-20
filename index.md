@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
+
+19 December 2026. The Qini curve (Radcliffe) checks an uplift model against random targeting. The uplift curve computes a close cousin and can disagree; for a referral bonus, the depth where Qini stops rising is a budget limit.
+
+[Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
+
+19 December 2026. An automated reply system needs a third outcome: hand the message to a person. Chow (1970) gave the optimal reject rule; the threshold is a cost decision set per intent on calibrated scores.
+
 [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 18 December 2026. A recommender is trained on clicks it caused. Chaney et al. (RecSys 2018) show this homogenizes behaviour without adding utility; exploration, logged propensities and a random holdout keep the loop honest.
-
-[YouTube split its recommender in two: candidate generation and ranking](https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/)
-
-18 December 2026. Reading note on Deep Neural Networks for YouTube Recommendations (RecSys 2016): candidate generation narrows millions of videos to hundreds, ranking orders them by expected watch time.
-
-[An AI sales funnel needs compliance in its design](https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/)
-
-17 December 2026. From the 2025 review on AI-driven sales funnels: the EU AI Act regulates chatbots, generated content and profiling, so compliance goes into the funnel's architecture; a four-step adoption path.
 
 [All notes](https://igorshalamov.com/writing/)
 

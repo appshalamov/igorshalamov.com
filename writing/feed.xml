@@ -9,6 +9,53 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Automated replies need a reject option: when the model hands the message to a person</title>
+   <link>https://igorshalamov.com/writing/automated-replies-reject-option/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/automated-replies-reject-option/</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>An automated reply system needs a third outcome: hand the message to a person. Chow (1970) gave the optimal reject rule; the threshold is a cost decision set per intent on calibrated scores.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>An automated reply system has three outcomes, not two: answer, stay silent, or hand the message to a person. The third one decides whether the system can be trusted. C. K. Chow described it for pattern recognition in 1970 as the reject option: a classifier that may decline to decide trades a lower error rate for a share of rejected inputs. Chow derived the optimal rule for that trade. Reject when the top class probability falls below a threshold, and set the threshold from the relative cost of an error and of a rejection.</p>
+<h2>Where the threshold sits</h2>
+<p>In the <a href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/">feedback automation</a> I work on as AI Software Architect at Appvillis UAB, the developer of the Nicegram messenger, the threshold is the routing step. Every message is classified by topic, intent and sentiment, often by <a href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/">one shared encoder with several heads</a>. Messages the model reads with high confidence get an answer at once; the rest go to a person with the classification already attached, so the person starts from context instead of from zero.</p>
+<h2>Design rules that follow</h2>
+<ol>
+<li><strong>The threshold is a cost decision, set per intent.</strong> A wrong answer about a refund costs more than a wrong answer about changing a theme, so the two intents get different thresholds. One global threshold either sends too many easy messages to people or lets too many expensive mistakes through.</li>
+<li><strong>Scores are calibrated first.</strong> A threshold of 0.9 means something only if messages scored 0.9 are right about nine times in ten. Check this on held-out data with a reliability curve and fix it, for example with temperature scaling, before choosing thresholds.</li>
+<li><strong>Two numbers are reported together.</strong> The share of messages answered automatically and the error rate among those answers. Moving the threshold can improve either one on its own, so a report with only one of them says nothing.</li>
+<li><strong>Rejections are training data.</strong> Every message a person answers, and every draft a person edits, is a labelled example in exactly the region where the model is weakest.</li>
+</ol>
+<h2>Source</h2>
+<p>C. K. Chow. <a href="https://doi.org/10.1109/TIT.1970.1054406">On optimum recognition error and reject tradeoff</a>. IEEE Transactions on Information Theory 16(1), 1970, pp. 41&#8211;46.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Qini curve vs uplift curve: checking an uplift model against random targeting</title>
+   <link>https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/</guid>
+   <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>The Qini curve (Radcliffe) checks an uplift model against random targeting. The uplift curve computes a close cousin and can disagree; for a referral bonus, the depth where Qini stops rising is a budget limit.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>An <a href="https://igorshalamov.com/writing/uplift-modeling-explained/">uplift model</a> ranks users by how much a treatment, such as a referral bonus, changes their behaviour. It cannot be checked like a classifier, because no user is seen both with and without the bonus. The standard check is the Qini curve: does the ranking beat random targeting? Nicholas Radcliffe proposed it as the uplift counterpart of the Gini coefficient and the Lorenz curve used for response models; his 2007 paper in the Direct Marketing Analytics Journal is the usual reference.</p>
+<h2>How the Qini curve is built</h2>
+<ol>
+<li>Take a randomised test: a treated group that got the bonus and a control group that did not.</li>
+<li>Score both groups with the model and sort all users by predicted uplift, highest first.</li>
+<li>At each depth of the list, count conversions among treated users and among control users, and scale the control count to the size of the treated group: <code>Q(k) = Y_T(k) - Y_C(k) * N_T(k) / N_C(k)</code>.</li>
+<li>Draw the straight line from zero to the total gain at full depth. That line is random targeting.</li>
+</ol>
+<p>The area between the curve and the line is the Qini coefficient. A model with no signal stays on the line; a good one rises fast and early.</p>
+<h2>How the uplift curve differs</h2>
+<p>The uplift curve, often reported next to it, takes the difference in conversion rates at each depth and multiplies it by the number of users reached: <code>U(k) = (Y_T(k) / N_T(k) - Y_C(k) / N_C(k)) * (N_T(k) + N_C(k))</code>. The two agree when treatment and control are split in the same proportion at every depth of the ranking. When the split drifts, for example because the model ranks treated users higher, the curves disagree. Papers on uplift evaluation note that several definitions of both curves are in use, so a report has to say which one it used.</p>
+<h2>Reading the curve as a budget</h2>
+<p>For a referral bonus, the depth where the Qini curve stops rising is the most users the bonus is ever worth: past it, extra bonuses go to users who would invite anyway or who react badly. Once the cost of the bonus is subtracted from each extra invitation, the best depth comes earlier. The video below walks through the four kinds of users behind this shape.</p>
+<h2>Sources</h2>
+<p>Nicholas Radcliffe. <a href="https://www.research.ed.ac.uk/en/publications/using-control-groups-to-target-on-predicted-lift-building-and-ass">Using control groups to target on predicted lift: Building and assessing uplift models</a>. Direct Marketing Analytics Journal, 2007, pp. 14&#8211;21.</p>
+<p>Nicholas Radcliffe, Patrick Surry. <a href="https://www.stochasticsolutions.com/pdf/kdd2011late.pdf">Quality measures for uplift models</a>. 2011.</p>
+<p><a href="https://www.jmlr.org/papers/volume26/22-1455/22-1455.pdf">Uplift Model Evaluation with Ordinal Dominance Graphs</a>. Journal of Machine Learning Research 26, 2025.</p>
+<h2>Video</h2>
+<p>Watch the episode: <a href="https://youtu.be/A0HNAjo7P6g">Uplift Modeling Explained: Who to Target With a Referral Bonus</a></p>]]></content:encoded>
+  </item>
+  <item>
    <title>YouTube split its recommender in two: candidate generation and ranking</title>
    <link>https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/</guid>

@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
+
+19 December 2026. The Qini curve (Radcliffe) checks an uplift model against random targeting. The uplift curve computes a close cousin and can disagree; for a referral bonus, the depth where Qini stops rising is a budget limit.
+
+[Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
+
+19 December 2026. An automated reply system needs a third outcome: hand the message to a person. Chow (1970) gave the optimal reject rule; the threshold is a cost decision set per intent on calibrated scores.
+
 [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 18 December 2026. A recommender is trained on clicks it caused. Chaney et al. (RecSys 2018) show this homogenizes behaviour without adding utility; exploration, logged propensities and a random holdout keep the loop honest.

@@ -52,6 +52,8 @@ There are other people named Igor Shalamov online, including the president of Op
   - [An AI sales funnel needs compliance in its design](https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/) (2026-12-17)
   - [YouTube split its recommender in two: candidate generation and ranking](https://igorshalamov.com/writing/youtube-two-stage-recommender-covington-2016/) (2026-12-18)
   - [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/) (2026-12-18)
+  - [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/) (2026-12-19)
+  - [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/) (2026-12-19)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

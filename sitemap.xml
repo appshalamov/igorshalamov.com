@@ -195,6 +195,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/ai-sales-funnel-compliance-by-design/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/automated-replies-reject-option/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/automated-replies-reject-option/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/automated-replies-reject-option/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/"/>
@@ -253,6 +259,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/real-time-news-classification-speed-vs-accuracy/</loc>

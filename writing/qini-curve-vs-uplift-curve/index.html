@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qini curve vs uplift curve: checking an uplift model against random targeting — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on evaluating uplift models: how the Qini curve and Qini coefficient are built (Radcliffe), how the uplift curve differs, and how to read the curve as a budget limit for a referral bonus.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/">
+<link rel="alternate" type="text/markdown" href="/writing/qini-curve-vs-uplift-curve/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="Qini curve vs uplift curve: checking an uplift model against random targeting — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on evaluating uplift models: how the Qini curve and Qini coefficient are built (Radcliffe), how the uplift curve differs, and how to read the curve as a budget limit for a referral bonus.">
+<meta property="og:url" content="https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="Qini curve vs uplift curve: checking an uplift model against random targeting — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on evaluating uplift models: how the Qini curve and Qini coefficient are built (Radcliffe), how the uplift curve differs, and how to read the curve as a budget limit for a referral bonus.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Qini curve vs uplift curve: checking an uplift model against random targeting",
+     "item": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#webpage",
+   "url": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/",
+   "name": "Qini curve vs uplift curve: checking an uplift model against random targeting",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#posting"
+   },
+   "datePublished": "2026-12-19"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#posting",
+   "headline": "Qini curve vs uplift curve: checking an uplift model against random targeting",
+   "name": "Qini curve vs uplift curve: checking an uplift model against random targeting",
+   "description": "Igor Shalamov, an AI systems architect, on evaluating uplift models: how the Qini curve and Qini coefficient are built (Radcliffe), how the uplift curve differs, and how to read the curve as a budget limit for a referral bonus.",
+   "url": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-19",
+   "dateModified": "2026-12-19",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 444,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Uplift modeling"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model evaluation"
+    },
+    {
+     "@type": "Thing",
+     "name": "Referral marketing"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">Qini curve vs uplift curve: checking an uplift model against random targeting</span></li></ol></nav>
+
+<h1>Qini curve vs uplift curve: checking an uplift model against random targeting</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-19">19 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>An <a href="/writing/uplift-modeling-explained/">uplift model</a> ranks users by how much a treatment, such as a referral bonus, changes their behaviour. It cannot be checked like a classifier, because no user is seen both with and without the bonus. The standard check is the Qini curve: does the ranking beat random targeting? Nicholas Radcliffe proposed it as the uplift counterpart of the Gini coefficient and the Lorenz curve used for response models; his 2007 paper in the Direct Marketing Analytics Journal is the usual reference.</p>
+<h2 id="how-the-qini-curve-is-built">How the Qini curve is built</h2>
+<ol>
+<li>Take a randomised test: a treated group that got the bonus and a control group that did not.</li>
+<li>Score both groups with the model and sort all users by predicted uplift, highest first.</li>
+<li>At each depth of the list, count conversions among treated users and among control users, and scale the control count to the size of the treated group: <code>Q(k) = Y_T(k) - Y_C(k) * N_T(k) / N_C(k)</code>.</li>
+<li>Draw the straight line from zero to the total gain at full depth. That line is random targeting.</li>
+</ol>
+<p>The area between the curve and the line is the Qini coefficient. A model with no signal stays on the line; a good one rises fast and early.</p>
+<h2 id="how-the-uplift-curve-differs">How the uplift curve differs</h2>
+<p>The uplift curve, often reported next to it, takes the difference in conversion rates at each depth and multiplies it by the number of users reached: <code>U(k) = (Y_T(k) / N_T(k) - Y_C(k) / N_C(k)) * (N_T(k) + N_C(k))</code>. The two agree when treatment and control are split in the same proportion at every depth of the ranking. When the split drifts, for example because the model ranks treated users higher, the curves disagree. Papers on uplift evaluation note that several definitions of both curves are in use, so a report has to say which one it used.</p>
+<h2 id="reading-the-curve-as-a-budget">Reading the curve as a budget</h2>
+<p>For a referral bonus, the depth where the Qini curve stops rising is the most users the bonus is ever worth: past it, extra bonuses go to users who would invite anyway or who react badly. Once the cost of the bonus is subtracted from each extra invitation, the best depth comes earlier. The video below walks through the four kinds of users behind this shape.</p>
+<h2 id="sources">Sources</h2>
+<p>Nicholas Radcliffe. <a href="https://www.research.ed.ac.uk/en/publications/using-control-groups-to-target-on-predicted-lift-building-and-ass">Using control groups to target on predicted lift: Building and assessing uplift models</a>. Direct Marketing Analytics Journal, 2007, pp. 14&#8211;21.</p>
+<p>Nicholas Radcliffe, Patrick Surry. <a href="https://www.stochasticsolutions.com/pdf/kdd2011late.pdf">Quality measures for uplift models</a>. 2011.</p>
+<p><a href="https://www.jmlr.org/papers/volume26/22-1455/22-1455.pdf">Uplift Model Evaluation with Ordinal Dominance Graphs</a>. Journal of Machine Learning Research 26, 2025.</p>
+<h2 id="video">Video</h2>
+<p>Watch the episode: <a href="https://youtu.be/A0HNAjo7P6g">Uplift Modeling Explained: Who to Target With a Referral Bonus</a></p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/automated-replies-reject-option/">Automated replies need a reject option: when the model hands the message to a person</a></li><li><a href="/writing/recommender-feedback-loop-exploration/">A recommender learns from what it showed: design the feedback loop</a></li><li><a href="/writing/youtube-two-stage-recommender-covington-2016/">YouTube split its recommender in two: candidate generation and ranking</a></li><li><a href="/writing/ai-sales-funnel-compliance-by-design/">An AI sales funnel needs compliance in its design</a></li><li><a href="/writing/mind-dataset-news-recommendation/">MIND: the public dataset that made news recommenders comparable</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/qini-curve-vs-uplift-curve/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

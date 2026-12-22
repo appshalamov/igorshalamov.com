@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
+
+21 декабря 2026. Путь внедрения из обзора Игоря Шаламова о воронках на ИИ ставит данные раньше пилотов: модели покупки, оттока и ценности клиента учатся на событиях, и пилот на несвязанных данных меряет данные, а не модель.
+
+[Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
+
+21 декабря 2026. Новый объект и новый пользователь — разные задачи холодного старта. Объект получает вектор из текста, как в кодировщике статьи на BERT; пользователю нужен запасной список и немного исследования, пока не появятся первые клики.
+
 [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
 
 19 декабря 2026. Кривая Qini (Radcliffe) сравнивает модель uplift со случайным выбором. Кривая uplift считает близкую величину и может с ней расходиться; для реферального бонуса глубина, где Qini перестаёт расти, — граница бюджета.
-
-[Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-
-19 декабря 2026. Системе автоответов нужен третий исход: передать сообщение человеку. Chow (1970) вывел оптимальное правило отказа; порог — решение о цене ошибки, его ставят по намерению на откалиброванных оценках.
-
-[A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
-
-18 декабря 2026. Рекомендательная система учится на кликах, которые сама вызвала. Chaney et al. (RecSys 2018) показали, что это делает поведение однороднее без роста пользы; исследовательские показы, логирование вероятностей и случайная контрольная группа держат петлю честной.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

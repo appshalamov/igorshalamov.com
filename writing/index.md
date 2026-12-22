@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
+
+21 December 2026. The adoption path in Igor Shalamov's review of AI-driven sales funnels puts the data foundation before pilots: purchase, churn and lifetime-value models learn from events, so a pilot on unjoined data measures the data rather than the model.
+
+[Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
+
+21 December 2026. A new item and a new user are different cold-start problems. The item side is solved by reading content, as in a BERT article encoder; the user side needs a fallback list and some exploration until the first clicks arrive.
+
 [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
 
 19 December 2026. The Qini curve (Radcliffe) checks an uplift model against random targeting. The uplift curve computes a close cousin and can disagree; for a referral bonus, the depth where Qini stops rising is a budget limit.

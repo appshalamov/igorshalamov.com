@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
+
+21 December 2026. The adoption path in Igor Shalamov's review of AI-driven sales funnels puts the data foundation before pilots: purchase, churn and lifetime-value models learn from events, so a pilot on unjoined data measures the data rather than the model.
+
+[Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
+
+21 December 2026. A new item and a new user are different cold-start problems. The item side is solved by reading content, as in a BERT article encoder; the user side needs a fallback list and some exploration until the first clicks arrive.
+
 [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
 
 19 December 2026. The Qini curve (Radcliffe) checks an uplift model against random targeting. The uplift curve computes a close cousin and can disagree; for a referral bonus, the depth where Qini stops rising is a budget limit.
-
-[Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-
-19 December 2026. An automated reply system needs a third outcome: hand the message to a person. Chow (1970) gave the optimal reject rule; the threshold is a cost decision set per intent on calibrated scores.
-
-[A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
-
-18 December 2026. A recommender is trained on clicks it caused. Chaney et al. (RecSys 2018) show this homogenizes behaviour without adding utility; exploration, logged propensities and a random holdout keep the loop honest.
 
 [All notes](https://igorshalamov.com/writing/)
 

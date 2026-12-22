@@ -9,6 +9,45 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Cold start in recommender systems is two problems: new items and new users</title>
+   <link>https://igorshalamov.com/writing/cold-start-new-items-new-users/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/cold-start-new-items-new-users/</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A new item and a new user are different cold-start problems. The item side is solved by reading content, as in a BERT article encoder; the user side needs a fallback list and some exploration until the first clicks arrive.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A recommender meets two cold-start problems, and they need different fixes: a new item with no clicks yet, and a new user with no history. Schein, Popescul, Ungar and Pennock framed the item side at SIGIR 2002. A model trained only on ratings has nothing to say about an unrated item, so they combined content with collaborative data in one probabilistic model and recommended new items from their descriptions.</p>
+<h2>New items: read the content</h2>
+<p>News makes the item side permanent, because most articles in a feed are hours old. In <a href="https://igorshalamov.com/research/news-personalization-ai/">his paper on news personalization</a>, Igor Shalamov uses a hybrid in which a BERT encoder turns each article into a vector and an LSTM summarizes the reader's recent clicks. The article side needs only text, so a story published a minute ago already has a vector the ranker can score. The same holds for the item tower of a <a href="https://igorshalamov.com/writing/two-tower-model-explained/">two-tower model</a> when it is fed content features instead of an item ID.</p>
+<p>The paper still lists cold start for brand-new articles as an open problem. The vector exists, but the model has not yet seen how readers react to this article, so its score rests on similarity to older ones.</p>
+<h2>New users: fall back, then explore</h2>
+<p>The user side has no text to read. Until the first clicks arrive, the system needs a fallback list, such as recent popular items in the user's language, and a small exploration budget so the first sessions teach the model something. Each new click goes straight into the history encoder, so the user leaves the fallback after a handful of interactions. Exploration also protects against the <a href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/">feedback loop</a> in which new users only ever see what is already popular.</p>
+<h2>Sources</h2>
+<p>Andrew I. Schein, Alexandrin Popescul, Lyle H. Ungar, David M. Pennock. <a href="https://doi.org/10.1145/564376.564421">Methods and metrics for cold-start recommendations</a>. SIGIR 2002, pp. 253&#8211;260.</p>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. European Journal of Technical and Natural Sciences, No. 4&#8211;5 (2025), pp. 18&#8211;29.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>AI in a sales funnel: build the data foundation before the pilot</title>
+   <link>https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/</guid>
+   <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>The adoption path in Igor Shalamov&#x27;s review of AI-driven sales funnels puts the data foundation before pilots: purchase, churn and lifetime-value models learn from events, so a pilot on unjoined data measures the data rather than the model.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Teams that bring AI into a sales funnel usually start with a pilot. <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">Igor Shalamov's review of AI-driven sales funnels</a>, published in Internauka in 2025 and available in English as a <a href="https://doi.org/10.5281/zenodo.24496814">preprint on Zenodo</a>, puts the pilot third. The adoption path it sets out has four steps: assess readiness, build the data foundation, run pilots, then expand.</p>
+<h2>Why data comes before the pilot</h2>
+<p>The review describes an AI funnel as a dynamic path per user, predictive models for purchase, churn and lifetime value, and optimization that runs while the campaign is live. Each of those learns from event data, such as who saw an offer and who bought after it. A pilot started before those events are collected and joined to one user record measures the state of the data more than the model. The review also puts data quality first in its list of obstacles, ahead of integration with existing systems.</p>
+<h2>What the data step contains</h2>
+<p>For an AI systems architect, the practical reading is a checklist for the second step:</p>
+<ul>
+<li>a stable user identifier across channels, so a click in a message and a purchase on the site belong to one person;</li>
+<li>events with timestamps, so models can be trained on the past and tested on the future;</li>
+<li>a control group kept outside the model from day one, so the pilot has something to be compared against, as in <a href="https://igorshalamov.com/writing/uplift-modeling-explained/">uplift modeling</a>.</li>
+</ul>
+<h2>What the paper does not claim</h2>
+<p>The paper is a narrative review. It maps where AI acts at each stage of the funnel and does not measure the effect on conversion; its figures come from secondary sources. The order of the steps is an argument from how the models work, which the pilot then has to confirm on its own data.</p>
+<h2>Sources</h2>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven marketing: the evolution of sales funnels in digital ecosystems</a>. Internauka, No. 25 (389), 2025. English translation: <a href="https://doi.org/10.5281/zenodo.24496814">doi.org/10.5281/zenodo.24496814</a>.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Automated replies need a reject option: when the model hands the message to a person</title>
    <link>https://igorshalamov.com/writing/automated-replies-reject-option/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/automated-replies-reject-option/</guid>

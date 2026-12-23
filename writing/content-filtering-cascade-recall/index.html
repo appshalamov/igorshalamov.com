@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content filtering as a cascade: recall multiplies across stages — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on content filtering as a cascade of cheap and expensive stages: why recall multiplies across stages (Viola and Jones, 2001) and how to measure each stage and the whole path.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/content-filtering-cascade-recall/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/content-filtering-cascade-recall/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/content-filtering-cascade-recall/">
+<link rel="alternate" type="text/markdown" href="/writing/content-filtering-cascade-recall/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="Content filtering as a cascade: recall multiplies across stages — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on content filtering as a cascade of cheap and expensive stages: why recall multiplies across stages (Viola and Jones, 2001) and how to measure each stage and the whole path.">
+<meta property="og:url" content="https://igorshalamov.com/writing/content-filtering-cascade-recall/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="Content filtering as a cascade: recall multiplies across stages — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on content filtering as a cascade of cheap and expensive stages: why recall multiplies across stages (Viola and Jones, 2001) and how to measure each stage and the whole path.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Content filtering as a cascade: recall multiplies across stages",
+     "item": "https://igorshalamov.com/writing/content-filtering-cascade-recall/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#webpage",
+   "url": "https://igorshalamov.com/writing/content-filtering-cascade-recall/",
+   "name": "Content filtering as a cascade: recall multiplies across stages",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#posting"
+   },
+   "datePublished": "2026-12-22"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#posting",
+   "headline": "Content filtering as a cascade: recall multiplies across stages",
+   "name": "Content filtering as a cascade: recall multiplies across stages",
+   "description": "Igor Shalamov, an AI systems architect, on content filtering as a cascade of cheap and expensive stages: why recall multiplies across stages (Viola and Jones, 2001) and how to measure each stage and the whole path.",
+   "url": "https://igorshalamov.com/writing/content-filtering-cascade-recall/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/content-filtering-cascade-recall/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 367,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Content moderation"
+    },
+    {
+     "@type": "Thing",
+     "name": "Cascade classifiers"
+    },
+    {
+     "@type": "Thing",
+     "name": "Recall and evaluation"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">Content filtering as a cascade: recall multiplies across stages</span></li></ol></nav>
+
+<h1>Content filtering as a cascade: recall multiplies across stages</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-22">22 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>A content filter that runs a large model on every message spends most of its compute on messages that were plainly fine from the start. The usual answer is a cascade, the structure Paul Viola and Michael Jones made standard in their 2001 face detection paper: cheap stages first, each one clearing the easy cases, and the expensive classifier only on what is left.</p>
+<h2 id="how-the-cascade-looks-in-a-messenger">How the cascade looks in a messenger</h2>
+<p>I design content filtering for the Nicegram messenger as AI Software Architect at Appvillis UAB, and the cascade is how that work is organised: the <a href="/writing/content-filtering-is-a-pipeline/">filtering pipeline</a> runs its stages in order of cost. A fast first pass clears messages that are plainly fine. A classifier, often <a href="/writing/one-pipeline-intent-sentiment-toxicity/">one shared encoder with several heads</a>, reads the rest. The cases it cannot settle go to a person, the same <a href="/writing/automated-replies-reject-option/">reject option</a> that automated replies use.</p>
+<h2 id="recall-multiplies">Recall multiplies</h2>
+<p>The paper carries the number an AI systems architect has to plan around. The detection rate of a cascade is the product of the detection rates of its stages: Viola and Jones note that a ten-stage cascade with 0.99 at each stage reaches about 0.9, since 0.99<sup>10</sup> is close to 0.9. In a content filter every stage that clears a message can miss a harmful one, so the misses add up along the path: <code>recall_total = recall_1 &#215; recall_2 &#215; &#8230; &#215; recall_n</code>.</p>
+<h2 id="design-rules-that-follow">Design rules that follow</h2>
+<ol>
+<li><strong>Each stage has its own recall target on harmful content</strong>, measured on its own held-out set, drawn from the traffic that actually reaches that stage.</li>
+<li><strong>Cheap stages are tuned to clear less rather than to miss more.</strong> Sending an extra message to the classifier costs compute; clearing a harmful one costs the reason the filter exists.</li>
+<li><strong>End-to-end recall is reported next to the per-stage numbers.</strong> A filter can look good at every step and still lose a tenth of what it was built to catch.</li>
+<li><strong>Human decisions flow back as labels</strong> for the stage that passed the message on, which is where the model is weakest.</li>
+</ol>
+<h2 id="source">Source</h2>
+<p>P. Viola, M. Jones. <a href="https://doi.org/10.1109/CVPR.2001.990517">Rapid object detection using a boosted cascade of simple features</a>. Proceedings of CVPR 2001, vol. 1, pp. I-511&#8211;I-518.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/ai-sales-funnel-data-before-pilots/">AI in a sales funnel: build the data foundation before the pilot</a></li><li><a href="/writing/cold-start-new-items-new-users/">Cold start in recommender systems is two problems: new items and new users</a></li><li><a href="/writing/qini-curve-vs-uplift-curve/">Qini curve vs uplift curve: checking an uplift model against random targeting</a></li><li><a href="/writing/automated-replies-reject-option/">Automated replies need a reject option: when the model hands the message to a person</a></li><li><a href="/writing/recommender-feedback-loop-exploration/">A recommender learns from what it showed: design the feedback loop</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/content-filtering-cascade-recall/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

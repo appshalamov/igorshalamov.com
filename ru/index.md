@@ -42,6 +42,10 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
+
+22 декабря 2026. Фильтр контента устроен как каскад: дешёвые ступени снимают очевидное, классификатор читает остальное, спорное решает человек. Полнота перемножается по ступеням, поэтому меряют каждую ступень и весь путь.
+
 [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 
 21 декабря 2026. Путь внедрения из обзора Игоря Шаламова о воронках на ИИ ставит данные раньше пилотов: модели покупки, оттока и ценности клиента учатся на событиях, и пилот на несвязанных данных меряет данные, а не модель.
@@ -49,10 +53,6 @@ updated: 2026-12-13
 [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
 
 21 декабря 2026. Новый объект и новый пользователь — разные задачи холодного старта. Объект получает вектор из текста, как в кодировщике статьи на BERT; пользователю нужен запасной список и немного исследования, пока не появятся первые клики.
-
-[Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-
-19 декабря 2026. Кривая Qini (Radcliffe) сравнивает модель uplift со случайным выбором. Кривая uplift считает близкую величину и может с ней расходиться; для реферального бонуса глубина, где Qini перестаёт расти, — граница бюджета.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

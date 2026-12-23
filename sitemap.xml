@@ -219,6 +219,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/collaborative-vs-content-based-filtering/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/content-filtering-cascade-recall/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/content-filtering-cascade-recall/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/content-filtering-cascade-recall/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/content-filtering-is-a-pipeline/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/content-filtering-is-a-pipeline/"/>

@@ -9,6 +9,28 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Content filtering as a cascade: recall multiplies across stages</title>
+   <link>https://igorshalamov.com/writing/content-filtering-cascade-recall/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/content-filtering-cascade-recall/</guid>
+   <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A content filter that runs a large model on every message spends most of its compute on messages that were plainly fine from the start. The usual answer is a cascade, the structure Paul Viola and Michael Jones made standard in their 2001 face detection paper: cheap stages first, each one clearing the easy cases, and the expensive classifier only on what is left.</p>
+<h2>How the cascade looks in a messenger</h2>
+<p>I design content filtering for the Nicegram messenger as AI Software Architect at Appvillis UAB, and the cascade is how that work is organised: the <a href="https://igorshalamov.com/writing/content-filtering-is-a-pipeline/">filtering pipeline</a> runs its stages in order of cost. A fast first pass clears messages that are plainly fine. A classifier, often <a href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/">one shared encoder with several heads</a>, reads the rest. The cases it cannot settle go to a person, the same <a href="https://igorshalamov.com/writing/automated-replies-reject-option/">reject option</a> that automated replies use.</p>
+<h2>Recall multiplies</h2>
+<p>The paper carries the number an AI systems architect has to plan around. The detection rate of a cascade is the product of the detection rates of its stages: Viola and Jones note that a ten-stage cascade with 0.99 at each stage reaches about 0.9, since 0.99<sup>10</sup> is close to 0.9. In a content filter every stage that clears a message can miss a harmful one, so the misses add up along the path: <code>recall_total = recall_1 &#215; recall_2 &#215; &#8230; &#215; recall_n</code>.</p>
+<h2>Design rules that follow</h2>
+<ol>
+<li><strong>Each stage has its own recall target on harmful content</strong>, measured on its own held-out set, drawn from the traffic that actually reaches that stage.</li>
+<li><strong>Cheap stages are tuned to clear less rather than to miss more.</strong> Sending an extra message to the classifier costs compute; clearing a harmful one costs the reason the filter exists.</li>
+<li><strong>End-to-end recall is reported next to the per-stage numbers.</strong> A filter can look good at every step and still lose a tenth of what it was built to catch.</li>
+<li><strong>Human decisions flow back as labels</strong> for the stage that passed the message on, which is where the model is weakest.</li>
+</ol>
+<h2>Source</h2>
+<p>P. Viola, M. Jones. <a href="https://doi.org/10.1109/CVPR.2001.990517">Rapid object detection using a boosted cascade of simple features</a>. Proceedings of CVPR 2001, vol. 1, pp. I-511&#8211;I-518.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Cold start in recommender systems is two problems: new items and new users</title>
    <link>https://igorshalamov.com/writing/cold-start-new-items-new-users/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/cold-start-new-items-new-users/</guid>

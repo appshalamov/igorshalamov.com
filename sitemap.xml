@@ -231,6 +231,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/content-filtering-is-a-pipeline/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/feedback-system-in-a-messenger/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/"/>
@@ -301,6 +307,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/recommender-noise-robustness-test/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/recommender-noise-robustness-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/recommender-noise-robustness-test/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/referral-system-is-a-recommender-system/</loc>

@@ -9,6 +9,58 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Test a recommender on noisy clicks, not only on a clean test set</title>
+   <link>https://igorshalamov.com/writing/recommender-noise-robustness-test/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/recommender-noise-robustness-test/</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Click histories contain clicks that say nothing about interest: a mis-tap, a phone handed to a child, a headline opened by accident. A recommender that scores well on a clean test set can still lose quality once that noise is in the input, so the noise belongs in the evaluation.</p>
+<h2>What the experiment showed</h2>
+<p>In <a href="https://igorshalamov.com/research/news-personalization-ai/">my 2025 paper on news personalization</a> I compared several models on the <a href="https://igorshalamov.com/writing/mind-dataset-news-recommendation/">MIND dataset</a>, then added 10 percent random interactions and measured precision again.</p>
+<ul>
+<li>The hybrid of BERT and LSTM lost 5 percent of its precision.</li>
+<li>TextCNN lost 12 percent.</li>
+<li>Matrix factorization lost 15 percent.</li>
+</ul>
+<h2>Why the gap is plausible</h2>
+<p>One reading is that the hybrid has a second source of evidence. Matrix factorization knows a reader only through the clicks, so a random click moves the whole profile. The hybrid also reads the text of the articles, which a stray click does not change. This is an interpretation of the result: the paper measured the drop, not its cause.</p>
+<h2>How to run the test</h2>
+<ol>
+<li><strong>Corrupt a fixed share of the history.</strong> Replace or insert 5, 10 and 20 percent random interactions in the input, with a fixed random seed so every model sees the same damage.</li>
+<li><strong>Keep the test labels clean.</strong> The question is how well the model finds the real interest through the noise.</li>
+<li><strong>Report the relative drop next to the headline metric</strong>, for example <code>drop = 1 &#8722; precision_noisy / precision_clean</code>, for every candidate model.</li>
+<li><strong>Add the noise your product has.</strong> Uniformly random clicks are the simplest kind. Bots and shared accounts leave patterns, and those patterns should be replayed as separate tests.</li>
+</ol>
+<h2>Limits</h2>
+<p>The experiment is offline and uses one noise level. How much a drop in offline precision costs with live readers is a question for an A/B test, as the note on <a href="https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/">evaluating recommendation systems</a> explains.</p>
+<h2>Source</h2>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. European Journal of Technical and Natural Sciences, No. 4&#8211;5, 2025, pp. 18&#8211;29.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>CUPED: use pre-experiment data to shorten an A/B test</title>
+   <link>https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/</guid>
+   <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Much of the noise in an A/B test comes from differences between users that existed before the test began. Heavy users stay heavy and light users stay light, whichever variant they land in. Alex Deng, Ya Xu, Ron Kohavi and Toby Walker showed at WSDM 2013 how to subtract that part, and called the method CUPED.</p>
+<h2>The adjustment</h2>
+<p>For each user, take the metric during the experiment, <code>Y</code>, and the same metric before it, <code>X</code>. The adjusted metric is <code>Y_cv = Y &#8722; &#952; (X &#8722; mean(X))</code>, with <code>&#952; = cov(Y, X) / var(X)</code>. Randomization makes the average of <code>X</code> equal in both groups in expectation, so the estimated effect stays unbiased.</p>
+<p>The variance becomes <code>var(Y) (1 &#8722; &#961;&#178;)</code>, where <code>&#961;</code> is the correlation between the two periods. A correlation of 0.7 removes about half of the variance. On Bing the authors report a reduction of about 50 percent, which gives the same statistical power with half of the users or half of the duration.</p>
+<h2>Practical rules from the paper</h2>
+<ul>
+<li>The same metric from the pre-period is usually the best covariate.</li>
+<li>A pre-period of one to two weeks works well: a shorter one matches too few users, a longer one is less correlated with the experiment.</li>
+<li>The covariate must not be affected by the treatment. Data from before the launch satisfies this by construction.</li>
+</ul>
+<h2>Where it stops in a growth system</h2>
+<p>An AI systems architect who tests growth systems meets the limit quickly. A <a href="https://igorshalamov.com/writing/how-to-build-a-referral-program/">referral program</a> or an onboarding flow is tested on people who have just arrived, and they have no pre-period. The paper names new users as the case without data to work with. For existing users, such as the ones deciding whether to send an invitation, the history is there and the method applies.</p>
+<p>In a mixed population, the authors suggest a second covariate that marks whether the user appeared in the pre-period. Users with history then get the reduction, and the others stay in the test.</p>
+<h2>Source</h2>
+<p>A. Deng, Y. Xu, R. Kohavi, T. Walker. <a href="https://doi.org/10.1145/2433396.2433413">Improving the sensitivity of online controlled experiments by utilizing pre-experiment data</a>. Proceedings of WSDM 2013, pp. 123&#8211;132.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Content filtering as a cascade: recall multiplies across stages</title>
    <link>https://igorshalamov.com/writing/content-filtering-cascade-recall/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/content-filtering-cascade-recall/</guid>

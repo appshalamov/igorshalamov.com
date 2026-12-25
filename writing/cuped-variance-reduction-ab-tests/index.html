@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUPED: use pre-experiment data to shorten an A/B test — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on CUPED (Deng et al., WSDM 2013): how pre-experiment data cuts the variance of an A/B test, why it works, and why it does not help with new users.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/">
+<link rel="alternate" type="text/markdown" href="/writing/cuped-variance-reduction-ab-tests/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="CUPED: use pre-experiment data to shorten an A/B test — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on CUPED (Deng et al., WSDM 2013): how pre-experiment data cuts the variance of an A/B test, why it works, and why it does not help with new users.">
+<meta property="og:url" content="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="CUPED: use pre-experiment data to shorten an A/B test — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on CUPED (Deng et al., WSDM 2013): how pre-experiment data cuts the variance of an A/B test, why it works, and why it does not help with new users.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "CUPED: use pre-experiment data to shorten an A/B test",
+     "item": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#webpage",
+   "url": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/",
+   "name": "CUPED: use pre-experiment data to shorten an A/B test",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#posting"
+   },
+   "datePublished": "2026-12-24"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#posting",
+   "headline": "CUPED: use pre-experiment data to shorten an A/B test",
+   "name": "CUPED: use pre-experiment data to shorten an A/B test",
+   "description": "Igor Shalamov, an AI systems architect, on CUPED (Deng et al., WSDM 2013): how pre-experiment data cuts the variance of an A/B test, why it works, and why it does not help with new users.",
+   "url": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 362,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "A/B testing"
+    },
+    {
+     "@type": "Thing",
+     "name": "Variance reduction"
+    },
+    {
+     "@type": "Thing",
+     "name": "Online experiments"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">CUPED: use pre-experiment data to shorten an A/B test</span></li></ol></nav>
+
+<h1>CUPED: use pre-experiment data to shorten an A/B test</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-24">24 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>Much of the noise in an A/B test comes from differences between users that existed before the test began. Heavy users stay heavy and light users stay light, whichever variant they land in. Alex Deng, Ya Xu, Ron Kohavi and Toby Walker showed at WSDM 2013 how to subtract that part, and called the method CUPED.</p>
+<h2 id="the-adjustment">The adjustment</h2>
+<p>For each user, take the metric during the experiment, <code>Y</code>, and the same metric before it, <code>X</code>. The adjusted metric is <code>Y_cv = Y &#8722; &#952; (X &#8722; mean(X))</code>, with <code>&#952; = cov(Y, X) / var(X)</code>. Randomization makes the average of <code>X</code> equal in both groups in expectation, so the estimated effect stays unbiased.</p>
+<p>The variance becomes <code>var(Y) (1 &#8722; &#961;&#178;)</code>, where <code>&#961;</code> is the correlation between the two periods. A correlation of 0.7 removes about half of the variance. On Bing the authors report a reduction of about 50 percent, which gives the same statistical power with half of the users or half of the duration.</p>
+<h2 id="practical-rules-from-the-paper">Practical rules from the paper</h2>
+<ul>
+<li>The same metric from the pre-period is usually the best covariate.</li>
+<li>A pre-period of one to two weeks works well: a shorter one matches too few users, a longer one is less correlated with the experiment.</li>
+<li>The covariate must not be affected by the treatment. Data from before the launch satisfies this by construction.</li>
+</ul>
+<h2 id="where-it-stops-in-a-growth-system">Where it stops in a growth system</h2>
+<p>An AI systems architect who tests growth systems meets the limit quickly. A <a href="/writing/how-to-build-a-referral-program/">referral program</a> or an onboarding flow is tested on people who have just arrived, and they have no pre-period. The paper names new users as the case without data to work with. For existing users, such as the ones deciding whether to send an invitation, the history is there and the method applies.</p>
+<p>In a mixed population, the authors suggest a second covariate that marks whether the user appeared in the pre-period. Users with history then get the reduction, and the others stay in the test.</p>
+<h2 id="source">Source</h2>
+<p>A. Deng, Y. Xu, R. Kohavi, T. Walker. <a href="https://doi.org/10.1145/2433396.2433413">Improving the sensitivity of online controlled experiments by utilizing pre-experiment data</a>. Proceedings of WSDM 2013, pp. 123&#8211;132.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/recommender-noise-robustness-test/">Test a recommender on noisy clicks, not only on a clean test set</a></li><li><a href="/writing/content-filtering-cascade-recall/">Content filtering as a cascade: recall multiplies across stages</a></li><li><a href="/writing/ai-sales-funnel-data-before-pilots/">AI in a sales funnel: build the data foundation before the pilot</a></li><li><a href="/writing/cold-start-new-items-new-users/">Cold start in recommender systems is two problems: new items and new users</a></li><li><a href="/writing/qini-curve-vs-uplift-curve/">Qini curve vs uplift curve: checking an uplift model against random targeting</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/cuped-variance-reduction-ab-tests/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

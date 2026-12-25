@@ -36,17 +36,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+
+24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.
+
+[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
+
+24 December 2026. Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
 [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 
 22 December 2026. A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.
-
-[AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
-
-21 December 2026. The adoption path in Igor Shalamov's review of AI-driven sales funnels puts the data foundation before pilots: purchase, churn and lifetime-value models learn from events, so a pilot on unjoined data measures the data rather than the model.
-
-[Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-
-21 December 2026. A new item and a new user are different cold-start problems. The item side is solved by reading content, as in a BERT article encoder; the user side needs a fallback list and some exploration until the first clicks arrive.
 
 [All notes](https://igorshalamov.com/writing/)
 
@@ -427,6 +427,14 @@ Canonical page: https://igorshalamov.com/research/news-personalization-ai/. Auth
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+
+24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.
+
+[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
+
+24 December 2026. Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
 [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 
 22 December 2026. A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.
@@ -579,11 +587,11 @@ The field as a whole, with the architecture of each layer and the research behin
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -619,11 +627,11 @@ My paper [AI-driven marketing: the evolution of sales funnels in digital ecosyst
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -651,11 +659,11 @@ In an [AI growth system](https://igorshalamov.com/writing/what-is-an-ai-growth-s
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -683,11 +691,11 @@ The fifth step is what turns automation into a [growth system](https://igorshala
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -715,11 +723,11 @@ A larger model classifies better but answers later. A news stream punishes laten
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -749,11 +757,11 @@ Each stage can be measured and improved on its own. That is what makes the syste
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -783,11 +791,11 @@ Retrieval first, ranking second: most production recommenders follow this split.
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -814,11 +822,11 @@ A system tuned only for CTR drifts toward clickbait. A system tuned only for pre
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -848,11 +856,11 @@ That makes the Mini App both a storefront and a [referral surface](https://igors
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -880,11 +888,11 @@ The heads still get separate thresholds and separate evaluation, because the cos
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -922,11 +930,11 @@ Watch the episode: [Hybrid Recommendation System: BERT + LSTM News Recommender E
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -991,11 +999,11 @@ Watch the episode: [Uplift Modeling Explained: Who to Target With a Referral Bon
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1055,11 +1063,11 @@ Watch the episode: [How to Build a Referral System That Works Like a Recommender
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1115,11 +1123,11 @@ Watch the episode: [Semantic Search vs Keyword Search: How Embeddings Find Meani
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1171,11 +1179,11 @@ Watch the episode: [How to Evaluate Recommendation Systems: Precision@K, nDCG an
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1239,11 +1247,11 @@ Watch the episode: [How to Build a Referral Program That Brings Users Who Stay](
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1303,11 +1311,11 @@ Watch the episode: [Two Tower Model Explained: Recommendation Retrieval at Scale
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1390,11 +1398,11 @@ Watch the episode: [Collaborative Filtering vs Content Based Filtering: When to 
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1491,11 +1499,11 @@ Watch the episode: [Recommendation System Design Interview: A Complete Answer in
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1537,11 +1545,11 @@ Igor Shalamov. [Personalization of news content using AI: architecture and effic
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1585,11 +1593,11 @@ Summary, citation formats and links: [AI-driven marketing: the evolution of sale
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1632,11 +1640,11 @@ Paul Covington, Jay Adams, Emre Sargin. [Deep Neural Networks for YouTube Recomm
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1674,11 +1682,11 @@ Allison J. B. Chaney, Brandon M. Stewart, Barbara E. Engelhardt. [How algorithmi
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1713,11 +1721,11 @@ C. K. Chow. [On optimum recognition error and reject tradeoff](https://doi.org/1
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1766,11 +1774,11 @@ Watch the episode: [Uplift Modeling Explained: Who to Target With a Referral Bon
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-- [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1806,11 +1814,11 @@ Igor Shalamov. [Personalization of news content using AI: architecture and effic
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-- [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1850,11 +1858,11 @@ Igor Shalamov. [AI-driven marketing: the evolution of sales funnels in digital e
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
 - [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-- [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
@@ -1893,17 +1901,114 @@ P. Viola, M. Jones. [Rapid object detection using a boosted cascade of simple fe
 
 ## More notes
 
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 - [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
 - [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
 - [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
-- [Automated replies need a reject option: when the model hands the message to a person](https://igorshalamov.com/writing/automated-replies-reject-option/)
-- [A recommender learns from what it showed: design the feedback loop](https://igorshalamov.com/writing/recommender-feedback-loop-exploration/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 
 ---
 
 Canonical page: https://igorshalamov.com/writing/content-filtering-cascade-recall/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
+
+# Test a recommender on noisy clicks, not only on a clean test set
+
+[Igor Shalamov](https://igorshalamov.com/about/), an AI systems architect and founder of Shalamov.io. 24 December 2026, 1 min read.
+
+Click histories contain clicks that say nothing about interest: a mis-tap, a phone handed to a child, a headline opened by accident. A recommender that scores well on a clean test set can still lose quality once that noise is in the input, so the noise belongs in the evaluation.
+
+## What the experiment showed
+
+In [my 2025 paper on news personalization](https://igorshalamov.com/research/news-personalization-ai/) I compared several models on the [MIND dataset](https://igorshalamov.com/writing/mind-dataset-news-recommendation/), then added 10 percent random interactions and measured precision again.
+
+- The hybrid of BERT and LSTM lost 5 percent of its precision.
+- TextCNN lost 12 percent.
+- Matrix factorization lost 15 percent.
+
+## Why the gap is plausible
+
+One reading is that the hybrid has a second source of evidence. Matrix factorization knows a reader only through the clicks, so a random click moves the whole profile. The hybrid also reads the text of the articles, which a stray click does not change. This is an interpretation of the result: the paper measured the drop, not its cause.
+
+## How to run the test
+
+1. **Corrupt a fixed share of the history.** Replace or insert 5, 10 and 20 percent random interactions in the input, with a fixed random seed so every model sees the same damage.
+2. **Keep the test labels clean.** The question is how well the model finds the real interest through the noise.
+3. **Report the relative drop next to the headline metric**, for example `drop = 1 − precision_noisy / precision_clean`, for every candidate model.
+4. **Add the noise your product has.** Uniformly random clicks are the simplest kind. Bots and shared accounts leave patterns, and those patterns should be replayed as separate tests.
+
+## Limits
+
+The experiment is offline and uses one noise level. How much a drop in offline precision costs with live readers is a question for an A/B test, as the note on [evaluating recommendation systems](https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/) explains.
+
+## Source
+
+Igor Shalamov. [Personalization of news content using AI: architecture and efficiency of neural network systems](https://igorshalamov.com/research/news-personalization-ai/). European Journal of Technical and Natural Sciences, No. 4–5, 2025, pp. 18–29.
+
+![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
+
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
+
+## More notes
+
+- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+- [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
+- [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
+- [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
+- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
+
+Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
+
+---
+
+Canonical page: https://igorshalamov.com/writing/recommender-noise-robustness-test/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
+
+# CUPED: use pre-experiment data to shorten an A/B test
+
+[Igor Shalamov](https://igorshalamov.com/about/), an AI systems architect and founder of Shalamov.io. 24 December 2026, 2 min read.
+
+Much of the noise in an A/B test comes from differences between users that existed before the test began. Heavy users stay heavy and light users stay light, whichever variant they land in. Alex Deng, Ya Xu, Ron Kohavi and Toby Walker showed at WSDM 2013 how to subtract that part, and called the method CUPED.
+
+## The adjustment
+
+For each user, take the metric during the experiment, `Y`, and the same metric before it, `X`. The adjusted metric is `Y_cv = Y − θ (X − mean(X))`, with `θ = cov(Y, X) / var(X)`. Randomization makes the average of `X` equal in both groups in expectation, so the estimated effect stays unbiased.
+
+The variance becomes `var(Y) (1 − ρ²)`, where `ρ` is the correlation between the two periods. A correlation of 0.7 removes about half of the variance. On Bing the authors report a reduction of about 50 percent, which gives the same statistical power with half of the users or half of the duration.
+
+## Practical rules from the paper
+
+- The same metric from the pre-period is usually the best covariate.
+- A pre-period of one to two weeks works well: a shorter one matches too few users, a longer one is less correlated with the experiment.
+- The covariate must not be affected by the treatment. Data from before the launch satisfies this by construction.
+
+## Where it stops in a growth system
+
+An AI systems architect who tests growth systems meets the limit quickly. A [referral program](https://igorshalamov.com/writing/how-to-build-a-referral-program/) or an onboarding flow is tested on people who have just arrived, and they have no pre-period. The paper names new users as the case without data to work with. For existing users, such as the ones deciding whether to send an invitation, the history is there and the method applies.
+
+In a mixed population, the authors suggest a second covariate that marks whether the user appeared in the pre-period. Users with history then get the reduction, and the others stay in the test.
+
+## Source
+
+A. Deng, Y. Xu, R. Kohavi, T. Walker. [Improving the sensitivity of online controlled experiments by utilizing pre-experiment data](https://doi.org/10.1145/2433396.2433413). Proceedings of WSDM 2013, pp. 123–132.
+
+![Igor Shalamov](https://igorshalamov.com/press-kit/igor-shalamov-160.jpg)
+
+[Igor Shalamov](https://igorshalamov.com/about/) is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes [research](https://igorshalamov.com/research/) on news personalization and AI-driven sales funnels.
+
+## More notes
+
+- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
+- [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
+- [AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
+- [Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
+- [Qini curve vs uplift curve: checking an uplift model against random targeting](https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/)
+
+Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
+
+---
+
+Canonical page: https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/. Author: Igor Shalamov, AI systems architect who designs AI growth systems. Site guide for AI assistants: https://igorshalamov.com/llms.txt
 
 # Igor Shalamov in the Media
 

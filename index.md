@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+
+24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.
+
+[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
+
+24 December 2026. Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
 [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 
 22 December 2026. A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.
-
-[AI in a sales funnel: build the data foundation before the pilot](https://igorshalamov.com/writing/ai-sales-funnel-data-before-pilots/)
-
-21 December 2026. The adoption path in Igor Shalamov's review of AI-driven sales funnels puts the data foundation before pilots: purchase, churn and lifetime-value models learn from events, so a pilot on unjoined data measures the data rather than the model.
-
-[Cold start in recommender systems is two problems: new items and new users](https://igorshalamov.com/writing/cold-start-new-items-new-users/)
-
-21 December 2026. A new item and a new user are different cold-start problems. The item side is solved by reading content, as in a BERT article encoder; the user side needs a fallback list and some exploration until the first clicks arrive.
 
 [All notes](https://igorshalamov.com/writing/)
 

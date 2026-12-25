@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
+
+24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.
+
+[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
+
+24 December 2026. Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
+
 [Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
 
 22 December 2026. A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.

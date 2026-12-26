@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
+
+25 December 2026. A training set joined from today's tables contains values the model never had when it decided. Logging the features at serving time removes that gap; the cost is storage and a wait for new features.
+
+[Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
+
+25 December 2026. In the Wide & Deep paper a deep model scored a lower offline AUC than the baseline and still won the A/B test by 2.9 percent. An offline score decides what to test; the live test picks the winner.
+
 [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
 
 24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.

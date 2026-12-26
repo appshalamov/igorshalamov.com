@@ -9,6 +9,61 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Wide &amp; Deep: the model that lost offline and won the A/B test</title>
+   <link>https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>In the Wide &amp; Deep paper a deep model scored a lower offline AUC than the baseline and still won the A/B test by 2.9 percent. An offline score decides what to test; the live test picks the winner.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>In the Wide &amp; Deep paper from Google, the deep model lost to the baseline offline and beat it with live users. Heng-Tze Cheng and co-authors ranked apps on Google Play in 2016 and reported both numbers in one table, which makes it a useful reference for anyone choosing a recommender by its offline score.</p>
+<h2>The two halves of the model</h2>
+<p>The wide half is a linear model over hand-made feature crosses. It memorizes: which combinations of installed app and shown app led to an install. The deep half is a neural network over embeddings. It generalizes to combinations that were rare or absent in the logs. The paper trains both halves together and adds their outputs into one prediction.</p>
+<h2>The numbers</h2>
+<ul>
+<li><strong>Wide only (control):</strong> offline AUC 0.726.</li>
+<li><strong>Deep only:</strong> offline AUC 0.722, online app acquisitions +2.9 percent against the control.</li>
+<li><strong>Wide &amp; Deep:</strong> offline AUC 0.728, online app acquisitions +3.9 percent against the control.</li>
+</ul>
+<p>The A/B test ran for three weeks with 1 percent of users in each group. Ranked by AUC, the deep model comes last. Ranked by what users did, the control comes last.</p>
+<h2>Why offline and online disagree</h2>
+<p>The authors give one possible reason. Offline, the impressions and labels are fixed, so a model is graded on what an older system chose to show. Online, it can put new items in front of people and learn from the response. This is the same mechanism as the <a href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/">recommender feedback loop</a>: the log describes the old system as much as it describes the users.</p>
+<h2>What it changes in practice</h2>
+<p>I design <a href="https://igorshalamov.com/writing/what-is-an-ai-growth-system/">AI growth systems</a> as an AI systems architect, and the ranked item there may be an app, an article or an invitation. The same rule applies: an offline score decides which models earn a live test, and the live test picks the winner. A small offline loss is a weak reason to drop a model that ranks in a different way from the current one. A large loss is still a good reason, because live traffic is limited. The note on <a href="https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/">evaluating recommendation systems</a> covers which offline metrics to use at each stage.</p>
+<h2>Limits</h2>
+<p>This is one product and one experiment, with a baseline the authors describe as highly optimized. It shows that the two rankings can disagree; it does not say how often they do.</p>
+<h2>Source</h2>
+<p>H.-T. Cheng et al. <a href="https://doi.org/10.1145/2988450.2988454">Wide &amp; Deep Learning for Recommender Systems</a>. Proceedings of the 1st Workshop on Deep Learning for Recommender Systems, 2016, pp. 7&#8211;10. Open version: <a href="https://arxiv.org/abs/1606.07792">arXiv:1606.07792</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Log features at serving time, and train on the log</title>
+   <link>https://igorshalamov.com/writing/log-features-at-serving-time/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/log-features-at-serving-time/</guid>
+   <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A training set joined from today&#x27;s tables contains values the model never had when it decided. Logging the features at serving time removes that gap; the cost is storage and a wait for new features.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A referral model can learn from the future without anyone noticing. Suppose one of its features is the number of invitations a user has sent. The model decided on Monday, and the training set is built on Friday by joining Monday's decisions to the current user table. The count now includes invitations sent because of that decision. Offline the feature looks excellent. In production it is never available in that form.</p>
+<h2>Training-serving skew</h2>
+<p>Martin Zinkevich's <a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Rules of Machine Learning</a>, Google's guide for engineers, calls the wider problem training-serving skew: a difference between performance during training and performance during serving. It lists three causes: the two pipelines handle data differently, the data changes between training and serving, or the model feeds back into its own input.</p>
+<p>Rule 31 describes the case above: a table joined at training and at serving time may change in between, so the same item gets two different predictions. Rule 29 gives the fix. Save the features used at serving time to a log, and train on that log. The guide says the YouTube home page made this switch with significant quality improvements and a reduction in code complexity.</p>
+<h2>What one record contains</h2>
+<p>In an AI growth system I would put this log in the first version of the design. Each decision gets one record:</p>
+<ul>
+<li>a decision ID, the user and the time;</li>
+<li>the candidates that were scored and the one that was shown;</li>
+<li>the feature values exactly as the model received them;</li>
+<li>the model version and its scores.</li>
+</ul>
+<p>The outcome, such as an invitation or a purchase, arrives later and joins by decision ID. The same record serves evaluation: an <a href="https://igorshalamov.com/writing/uplift-modeling-explained/">uplift model</a> also needs to know who was in the control group at the moment of the decision.</p>
+<h2>What it costs</h2>
+<ul>
+<li><strong>Storage.</strong> Where logging everything is too expensive, the guide suggests a small fraction of examples, enough to check that training and serving agree.</li>
+<li><strong>Waiting.</strong> A new feature has no history until it has been logged for a while. For a table that changes slowly, an hourly or daily snapshot gets reasonably close, although the guide notes that it does not fully resolve the problem.</li>
+<li><strong>Privacy.</strong> The log holds user data, so it needs a retention period and a way to delete one person's records.</li>
+</ul>
+<h2>Source</h2>
+<p>Martin Zinkevich. <a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Rules of Machine Learning: Best Practices for ML Engineering</a>. Google for Developers, rules 29, 31, 32 and 37.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Test a recommender on noisy clicks, not only on a clean test set</title>
    <link>https://igorshalamov.com/writing/recommender-noise-robustness-test/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/recommender-noise-robustness-test/</guid>

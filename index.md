@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
+
+25 December 2026. A training set joined from today's tables contains values the model never had when it decided. Logging the features at serving time removes that gap; the cost is storage and a wait for new features.
+
+[Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
+
+25 December 2026. In the Wide & Deep paper a deep model scored a lower offline AUC than the baseline and still won the A/B test by 2.9 percent. An offline score decides what to test; the live test picks the winner.
+
 [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
 
 24 December 2026. CUPED subtracts what was known about each user before an A/B test. On Bing it cut variance by about 50 percent. New users have no history, so tests of referral and onboarding flows need another plan.
-
-[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
-
-24 December 2026. Click histories contain accidental clicks. In a 2025 paper, 10 percent random interactions cost the BERT and LSTM hybrid 5 percent of its precision, TextCNN 12 percent and matrix factorization 15 percent.
-
-[Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
-
-22 December 2026. A content filter works as a cascade: cheap stages clear the easy messages, a classifier reads the rest, a person settles the hard cases. Recall multiplies across stages, so each stage and the whole path are measured.
 
 [All notes](https://igorshalamov.com/writing/)
 

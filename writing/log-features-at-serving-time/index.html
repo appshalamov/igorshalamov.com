@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log features at serving time, and train on the log — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on training-serving skew: why a training set joined from current tables leaks the future, and why features should be logged when the model decides.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/log-features-at-serving-time/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/log-features-at-serving-time/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/log-features-at-serving-time/">
+<link rel="alternate" type="text/markdown" href="/writing/log-features-at-serving-time/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="Log features at serving time, and train on the log — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on training-serving skew: why a training set joined from current tables leaks the future, and why features should be logged when the model decides.">
+<meta property="og:url" content="https://igorshalamov.com/writing/log-features-at-serving-time/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="Log features at serving time, and train on the log — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on training-serving skew: why a training set joined from current tables leaks the future, and why features should be logged when the model decides.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Log features at serving time, and train on the log",
+     "item": "https://igorshalamov.com/writing/log-features-at-serving-time/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#webpage",
+   "url": "https://igorshalamov.com/writing/log-features-at-serving-time/",
+   "name": "Log features at serving time, and train on the log",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#posting"
+   },
+   "datePublished": "2026-12-25"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#posting",
+   "headline": "Log features at serving time, and train on the log",
+   "name": "Log features at serving time, and train on the log",
+   "description": "Igor Shalamov, an AI systems architect, on training-serving skew: why a training set joined from current tables leaks the future, and why features should be logged when the model decides.",
+   "url": "https://igorshalamov.com/writing/log-features-at-serving-time/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/log-features-at-serving-time/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 402,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Training-serving skew"
+    },
+    {
+     "@type": "Thing",
+     "name": "Machine learning architecture"
+    },
+    {
+     "@type": "Thing",
+     "name": "Referral systems"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">Log features at serving time, and train on the log</span></li></ol></nav>
+
+<h1>Log features at serving time, and train on the log</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-25">25 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>A referral model can learn from the future without anyone noticing. Suppose one of its features is the number of invitations a user has sent. The model decided on Monday, and the training set is built on Friday by joining Monday's decisions to the current user table. The count now includes invitations sent because of that decision. Offline the feature looks excellent. In production it is never available in that form.</p>
+<h2 id="training-serving-skew">Training-serving skew</h2>
+<p>Martin Zinkevich's <a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Rules of Machine Learning</a>, Google's guide for engineers, calls the wider problem training-serving skew: a difference between performance during training and performance during serving. It lists three causes: the two pipelines handle data differently, the data changes between training and serving, or the model feeds back into its own input.</p>
+<p>Rule 31 describes the case above: a table joined at training and at serving time may change in between, so the same item gets two different predictions. Rule 29 gives the fix. Save the features used at serving time to a log, and train on that log. The guide says the YouTube home page made this switch with significant quality improvements and a reduction in code complexity.</p>
+<h2 id="what-one-record-contains">What one record contains</h2>
+<p>In an AI growth system I would put this log in the first version of the design. Each decision gets one record:</p>
+<ul>
+<li>a decision ID, the user and the time;</li>
+<li>the candidates that were scored and the one that was shown;</li>
+<li>the feature values exactly as the model received them;</li>
+<li>the model version and its scores.</li>
+</ul>
+<p>The outcome, such as an invitation or a purchase, arrives later and joins by decision ID. The same record serves evaluation: an <a href="/writing/uplift-modeling-explained/">uplift model</a> also needs to know who was in the control group at the moment of the decision.</p>
+<h2 id="what-it-costs">What it costs</h2>
+<ul>
+<li><strong>Storage.</strong> Where logging everything is too expensive, the guide suggests a small fraction of examples, enough to check that training and serving agree.</li>
+<li><strong>Waiting.</strong> A new feature has no history until it has been logged for a while. For a table that changes slowly, an hourly or daily snapshot gets reasonably close, although the guide notes that it does not fully resolve the problem.</li>
+<li><strong>Privacy.</strong> The log holds user data, so it needs a retention period and a way to delete one person's records.</li>
+</ul>
+<h2 id="source">Source</h2>
+<p>Martin Zinkevich. <a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Rules of Machine Learning: Best Practices for ML Engineering</a>. Google for Developers, rules 29, 31, 32 and 37.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/wide-and-deep-offline-auc-vs-online/">Wide &amp; Deep: the model that lost offline and won the A/B test</a></li><li><a href="/writing/cuped-variance-reduction-ab-tests/">CUPED: use pre-experiment data to shorten an A/B test</a></li><li><a href="/writing/recommender-noise-robustness-test/">Test a recommender on noisy clicks, not only on a clean test set</a></li><li><a href="/writing/content-filtering-cascade-recall/">Content filtering as a cascade: recall multiplies across stages</a></li><li><a href="/writing/ai-sales-funnel-data-before-pilots/">AI in a sales funnel: build the data foundation before the pilot</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/log-features-at-serving-time/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

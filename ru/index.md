@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
+
+25 декабря 2026. Обучающая выборка из сегодняшних таблиц содержит значения, которых у модели в момент решения не было. Запись признаков в момент ответа убирает этот разрыв; цена — хранение и ожидание истории для новых признаков.
+
+[Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
+
+25 декабря 2026. В статье Wide & Deep глубокая модель проиграла базовой по офлайн-AUC и выиграла A/B-тест на 2,9%. Офлайн-метрика решает, что тестировать, а победителя выбирает живой тест.
+
 [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
 
 24 декабря 2026. CUPED вычитает из результата A/B-теста то, что было известно о пользователе до него. На Bing дисперсия упала примерно на 50%. У новых пользователей истории нет, и метод им не помогает.
-
-[Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
-
-24 декабря 2026. В истории кликов есть случайные. В статье 2025 года 10% случайных взаимодействий стоили гибриду BERT и LSTM 5% точности, TextCNN 12%, матричной факторизации 15%.
-
-[Content filtering as a cascade: recall multiplies across stages](https://igorshalamov.com/writing/content-filtering-cascade-recall/)
-
-22 декабря 2026. Фильтр контента устроен как каскад: дешёвые ступени снимают очевидное, классификатор читает остальное, спорное решает человек. Полнота перемножается по ступеням, поэтому меряют каждую ступень и весь путь.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

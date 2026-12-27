@@ -9,6 +9,65 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Out-of-scope intent detection: the number missing next to accuracy</title>
+   <link>https://igorshalamov.com/writing/out-of-scope-intent-detection/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/out-of-scope-intent-detection/</guid>
+   <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A classifier can be accurate on the intents it knows and miss most questions outside them. Larson et al. (2019) measured the gap; an automated reply system should report out-of-scope recall as its own number.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>An intent classifier can be right on 96.9 percent of the questions it was built for and still miss most of the questions it was not built for. Stefan Larson and co-authors measured both in 2019. Their dataset has 150 intents in 10 domains, with 22,500 queries that match an intent and 1,200 that match none.</p>
+<h2>What the paper measured</h2>
+<p>Three of the BERT results from Table 2 show the gap. Accuracy covers the 150 supported intents; recall is the share of out-of-scope queries that the system recognised as such.</p>
+<ul>
+<li><strong>An extra "out of scope" class</strong>, trained on 100 examples: accuracy 96.9, recall 40.3.</li>
+<li><strong>A threshold on the model's probability</strong>: accuracy 96.2, recall 52.3.</li>
+<li><strong>The extra class with 150 more out-of-scope examples</strong>: accuracy 96.7, recall 59.2.</li>
+</ul>
+<p>Accuracy barely moves between the three rows. A team that reports only accuracy would not see that they behave differently on unsupported questions.</p>
+<h2>Why it matters for automated replies</h2>
+<p>I work on <a href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/">feedback automation</a> as AI Software Architect at Appvillis UAB, the developer of the Nicegram messenger. Users write whatever is on their mind, and the list of intents is finite. A message outside the list should reach a person instead of being pushed into the nearest category. The authors choose recall for the same reason: a missed out-of-scope query gives the user a completely wrong response, while a false alarm only produces a fallback.</p>
+<p>This is a different failure from low confidence. A <a href="https://igorshalamov.com/writing/automated-replies-reject-option/">reject option</a> handles messages where the model hesitates between known intents. An out-of-scope message can receive a high score for the wrong intent, so a threshold alone catches only part of them.</p>
+<h2>What I would build in</h2>
+<ol>
+<li><strong>A separate line in the evaluation report.</strong> Out-of-scope recall next to accuracy, on a test set that contains real unsupported questions.</li>
+<li><strong>Collection from the first week.</strong> Messages people had to answer by hand are the source of out-of-scope examples. The paper notes that such data is hard to collect on purpose: only about 69 percent of the queries written for it turned out to be out of scope.</li>
+<li><strong>A review of the list of intents.</strong> When many out-of-scope messages share a topic, that topic is a candidate for a new intent.</li>
+</ol>
+<h2>Source</h2>
+<p>S. Larson, A. Mahendran, J. J. Peper et al. <a href="https://arxiv.org/abs/1909.02027">An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction</a>. EMNLP-IJCNLP 2019.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Delayed conversions: a user who has not converted yet is not a negative</title>
+   <link>https://igorshalamov.com/writing/delayed-conversions-not-negatives/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/delayed-conversions-not-negatives/</guid>
+   <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Labelling every unconverted user as a negative makes a model underpredict; waiting for complete data makes it stale. Chapelle (KDD 2014) models the delay itself, and a referral system needs the same distinction in its data.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A user who has not converted yet is not a negative example. Olivier Chapelle showed what that confusion costs in a KDD 2014 paper on display advertising at Criteo, where a conversion can follow a click by up to 30 days.</p>
+<h2>How late conversions arrive</h2>
+<ul>
+<li>35 percent of conversions came within one hour of the click;</li>
+<li>about 50 percent came after 24 hours;</li>
+<li>13 percent came after two weeks.</li>
+</ul>
+<p>These figures belong to one ad network. The paper cites another exchange where 95.5 percent of conversions came within an hour, so the delay has to be measured in each system.</p>
+<h2>Two simple answers, two costs</h2>
+<p><strong>Label every unconverted click as zero.</strong> Recent clicks are then marked negative before their conversions arrive. In the paper this naive model underpredicted the conversion rate by 21 percent on average.</p>
+<p><strong>Wait for the full window.</strong> The labels are complete, and the model is a month old. After 26 days, 11.3 percent of the traffic came from campaigns that did not exist on the first day.</p>
+<h2>Modelling the delay</h2>
+<p>Chapelle trains two models together. One predicts whether the user will convert, the other predicts how long the conversion takes if it happens. A click from an hour ago with no conversion counts as weak evidence. A click from three weeks ago with no conversion counts as strong evidence. The idea comes from survival analysis, where some outcomes are not yet observed when the study is read.</p>
+<h2>The same shape in a referral system</h2>
+<p>An invited friend may register days after the invitation, so a model that <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">ranks whom to invite</a> meets the same problem. I would settle it in the data layer before choosing a model:</p>
+<ol>
+<li>Store the time of the decision and the time of the outcome, next to the <a href="https://igorshalamov.com/writing/log-features-at-serving-time/">features logged at serving time</a>.</li>
+<li>Keep "not yet" as a label separate from "no". A row becomes a "no" only when its window has closed.</li>
+<li>Plot the delay curve first. It shows how long a fair window has to be and whether a delay model is worth its complexity.</li>
+</ol>
+<p>If nearly all outcomes arrive within a day, a short window is enough. If half arrive later, as at Criteo, the delay belongs in the model. The same check applies to any <a href="https://igorshalamov.com/research/ai-driven-sales-funnels/">AI-driven sales funnel</a> that predicts purchases.</p>
+<h2>Source</h2>
+<p>O. Chapelle. <a href="https://doi.org/10.1145/2623330.2623634">Modeling Delayed Feedback in Display Advertising</a>. KDD 2014, pp. 1097&#8211;1105.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Wide &amp; Deep: the model that lost offline and won the A/B test</title>
    <link>https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/</guid>

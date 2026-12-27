@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delayed conversions: a user who has not converted yet is not a negative — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on delayed feedback in conversion models: what Chapelle measured at Criteo (KDD 2014), why a zero label is wrong for a recent click, and how to store outcomes in a referral system.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/delayed-conversions-not-negatives/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/delayed-conversions-not-negatives/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/delayed-conversions-not-negatives/">
+<link rel="alternate" type="text/markdown" href="/writing/delayed-conversions-not-negatives/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="Delayed conversions: a user who has not converted yet is not a negative — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on delayed feedback in conversion models: what Chapelle measured at Criteo (KDD 2014), why a zero label is wrong for a recent click, and how to store outcomes in a referral system.">
+<meta property="og:url" content="https://igorshalamov.com/writing/delayed-conversions-not-negatives/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="Delayed conversions: a user who has not converted yet is not a negative — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on delayed feedback in conversion models: what Chapelle measured at Criteo (KDD 2014), why a zero label is wrong for a recent click, and how to store outcomes in a referral system.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Delayed conversions: a user who has not converted yet is not a negative",
+     "item": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#webpage",
+   "url": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/",
+   "name": "Delayed conversions: a user who has not converted yet is not a negative",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#posting"
+   },
+   "datePublished": "2026-12-26"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#posting",
+   "headline": "Delayed conversions: a user who has not converted yet is not a negative",
+   "name": "Delayed conversions: a user who has not converted yet is not a negative",
+   "description": "Igor Shalamov, an AI systems architect, on delayed feedback in conversion models: what Chapelle measured at Criteo (KDD 2014), why a zero label is wrong for a recent click, and how to store outcomes in a referral system.",
+   "url": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/delayed-conversions-not-negatives/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 398,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Conversion prediction"
+    },
+    {
+     "@type": "Thing",
+     "name": "Delayed feedback"
+    },
+    {
+     "@type": "Thing",
+     "name": "Referral systems"
+    }
+   ],
+   "citation": [
+    {
+     "@id": "https://igorshalamov.com/research/ai-driven-sales-funnels/#article"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">Delayed conversions: a user who has not converted yet is not a negative</span></li></ol></nav>
+
+<h1>Delayed conversions: a user who has not converted yet is not a negative</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-26">26 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>A user who has not converted yet is not a negative example. Olivier Chapelle showed what that confusion costs in a KDD 2014 paper on display advertising at Criteo, where a conversion can follow a click by up to 30 days.</p>
+<h2 id="how-late-conversions-arrive">How late conversions arrive</h2>
+<ul>
+<li>35 percent of conversions came within one hour of the click;</li>
+<li>about 50 percent came after 24 hours;</li>
+<li>13 percent came after two weeks.</li>
+</ul>
+<p>These figures belong to one ad network. The paper cites another exchange where 95.5 percent of conversions came within an hour, so the delay has to be measured in each system.</p>
+<h2 id="two-simple-answers-two-costs">Two simple answers, two costs</h2>
+<p><strong>Label every unconverted click as zero.</strong> Recent clicks are then marked negative before their conversions arrive. In the paper this naive model underpredicted the conversion rate by 21 percent on average.</p>
+<p><strong>Wait for the full window.</strong> The labels are complete, and the model is a month old. After 26 days, 11.3 percent of the traffic came from campaigns that did not exist on the first day.</p>
+<h2 id="modelling-the-delay">Modelling the delay</h2>
+<p>Chapelle trains two models together. One predicts whether the user will convert, the other predicts how long the conversion takes if it happens. A click from an hour ago with no conversion counts as weak evidence. A click from three weeks ago with no conversion counts as strong evidence. The idea comes from survival analysis, where some outcomes are not yet observed when the study is read.</p>
+<h2 id="the-same-shape-in-a-referral-system">The same shape in a referral system</h2>
+<p>An invited friend may register days after the invitation, so a model that <a href="/writing/referral-system-is-a-recommender-system/">ranks whom to invite</a> meets the same problem. I would settle it in the data layer before choosing a model:</p>
+<ol>
+<li>Store the time of the decision and the time of the outcome, next to the <a href="/writing/log-features-at-serving-time/">features logged at serving time</a>.</li>
+<li>Keep "not yet" as a label separate from "no". A row becomes a "no" only when its window has closed.</li>
+<li>Plot the delay curve first. It shows how long a fair window has to be and whether a delay model is worth its complexity.</li>
+</ol>
+<p>If nearly all outcomes arrive within a day, a short window is enough. If half arrive later, as at Criteo, the delay belongs in the model. The same check applies to any <a href="/research/ai-driven-sales-funnels/">AI-driven sales funnel</a> that predicts purchases.</p>
+<h2 id="source">Source</h2>
+<p>O. Chapelle. <a href="https://doi.org/10.1145/2623330.2623634">Modeling Delayed Feedback in Display Advertising</a>. KDD 2014, pp. 1097&#8211;1105.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/out-of-scope-intent-detection/">Out-of-scope intent detection: the number missing next to accuracy</a></li><li><a href="/writing/log-features-at-serving-time/">Log features at serving time, and train on the log</a></li><li><a href="/writing/wide-and-deep-offline-auc-vs-online/">Wide &amp; Deep: the model that lost offline and won the A/B test</a></li><li><a href="/writing/cuped-variance-reduction-ab-tests/">CUPED: use pre-experiment data to shorten an A/B test</a></li><li><a href="/writing/recommender-noise-robustness-test/">Test a recommender on noisy clicks, not only on a clean test set</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/delayed-conversions-not-negatives/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

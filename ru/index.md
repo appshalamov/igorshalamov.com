@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
+
+26 декабря 2026. Если считать каждого ещё не сконвертировавшегося пользователя отрицательным примером, модель занижает прогноз; если ждать полных данных, она устаревает. Chapelle (KDD 2014) моделирует саму задержку, и реферальной системе нужно то же различие в данных.
+
+[Out-of-scope intent detection: the number missing next to accuracy](https://igorshalamov.com/writing/out-of-scope-intent-detection/)
+
+26 декабря 2026. Классификатор может точно узнавать знакомые намерения и пропускать большинство чужих вопросов. Larson et al. (2019) измерили этот разрыв; системе автоответов нужна отдельная метрика: полнота по вопросам вне области.
+
 [Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
 
 25 декабря 2026. Обучающая выборка из сегодняшних таблиц содержит значения, которых у модели в момент решения не было. Запись признаков в момент ответа убирает этот разрыв; цена — хранение и ожидание истории для новых признаков.
-
-[Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
-
-25 декабря 2026. В статье Wide & Deep глубокая модель проиграла базовой по офлайн-AUC и выиграла A/B-тест на 2,9%. Офлайн-метрика решает, что тестировать, а победителя выбирает живой тест.
-
-[CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
-
-24 декабря 2026. CUPED вычитает из результата A/B-теста то, что было известно о пользователе до него. На Bing дисперсия упала примерно на 50%. У новых пользователей истории нет, и метод им не помогает.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

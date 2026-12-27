@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
+
+26 December 2026. Labelling every unconverted user as a negative makes a model underpredict; waiting for complete data makes it stale. Chapelle (KDD 2014) models the delay itself, and a referral system needs the same distinction in its data.
+
+[Out-of-scope intent detection: the number missing next to accuracy](https://igorshalamov.com/writing/out-of-scope-intent-detection/)
+
+26 December 2026. A classifier can be accurate on the intents it knows and miss most questions outside them. Larson et al. (2019) measured the gap; an automated reply system should report out-of-scope recall as its own number.
+
 [Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
 
 25 December 2026. A training set joined from today's tables contains values the model never had when it decided. Logging the features at serving time removes that gap; the cost is storage and a wait for new features.

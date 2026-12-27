@@ -61,6 +61,8 @@ There are other people named Igor Shalamov online, including the president of Op
   - [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/) (2026-12-24)
   - [Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/) (2026-12-25)
   - [Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/) (2026-12-25)
+  - [Out-of-scope intent detection: the number missing next to accuracy](https://igorshalamov.com/writing/out-of-scope-intent-detection/) (2026-12-26)
+  - [Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/) (2026-12-26)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

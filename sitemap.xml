@@ -237,6 +237,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/delayed-conversions-not-negatives/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/delayed-conversions-not-negatives/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/delayed-conversions-not-negatives/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/feedback-system-in-a-messenger/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/"/>
@@ -289,6 +295,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/one-pipeline-intent-sentiment-toxicity/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/out-of-scope-intent-detection/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/out-of-scope-intent-detection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/out-of-scope-intent-detection/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/</loc>

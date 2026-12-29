@@ -50,11 +50,11 @@ O. Chapelle. [Modeling Delayed Feedback in Display Advertising](https://doi.org/
 
 ## More notes
 
+- [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
+- [Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/)
 - [Out-of-scope intent detection: the number missing next to accuracy](https://igorshalamov.com/writing/out-of-scope-intent-detection/)
 - [Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
 - [Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
-- [CUPED: use pre-experiment data to shorten an A/B test](https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/)
-- [Test a recommender on noisy clicks, not only on a clean test set](https://igorshalamov.com/writing/recommender-noise-robustness-test/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 

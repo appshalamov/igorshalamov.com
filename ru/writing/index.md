@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Заметки: Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, об архитектуре ИИ-систем роста: реферальные и рекомендательные системы, ИИ-автоматизация коммуникаций, семантический поиск и классификация. Записи публикуются на английском языке.
 
+[Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
+
+28 декабря 2026. При 3 эпохах дообучения BERT гибридная модель получила F1 0,68, при 10 эпохах 0,76, а BERT-base отдельно 0,70. Бюджет обучения нужно указывать в отчёте рядом с метрикой.
+
+[Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/)
+
+28 декабря 2026. Клик зависит и от объекта, и от его места в списке. YouTube учит влияние места отдельной маленькой башней и убирает его при выдаче; в живом тесте это оказалось лучше, чем позиция обычным признаком.
+
 [Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
 
 26 декабря 2026. Если считать каждого ещё не сконвертировавшегося пользователя отрицательным примером, модель занижает прогноз; если ждать полных данных, она устаревает. Chapelle (KDD 2014) моделирует саму задержку, и реферальной системе нужно то же различие в данных.

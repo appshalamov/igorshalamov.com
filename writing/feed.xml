@@ -9,6 +9,65 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Position bias: give the slot its own tower and drop it at serving</title>
+   <link>https://igorshalamov.com/writing/position-bias-shallow-tower/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/position-bias-shallow-tower/</guid>
+   <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A click depends on the item and on its place in the list. YouTube learns the place in a small side tower and removes it at serving, which beat using position as a plain feature in a live test.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A click in a recommendation log mixes two causes: the user liked the item, and the item stood at the top of the list. A ranking model trained on such clicks learns to repeat the order of the previous model. Zhe Zhao and co-authors at Google described how they separate the two causes in the YouTube ranker at RecSys 2019.</p>
+<h2>The side tower</h2>
+<p>The main model predicts how useful the video is to the user. Next to it sits a shallow tower that receives only features tied to selection bias, such as the position of the item, crossed with the device, because different devices show different position effects. The output of the tower is added to the final logit of the main model:</p>
+<p><code>training: logit = main(user, video) + bias(position, device)</code></p>
+<p><code>serving: position is treated as missing</code></p>
+<p>During training, position is dropped from 10 percent of the examples, so that the model does not rely on it too heavily. The approach needs no random reshuffling of live results to estimate the bias.</p>
+<h2>What the live test showed</h2>
+<p>The paper compares three ways to handle position by the change in an engagement metric on YouTube:</p>
+<ul>
+<li>position as an ordinary input feature: -0.07 percent;</li>
+<li>an adversarial loss that discourages the model from encoding position: +0.01 percent;</li>
+<li>the shallow tower: +0.24 percent.</li>
+</ul>
+<p>These figures belong to one very large product. A smaller system should expect its own numbers and needs its own <a href="https://igorshalamov.com/writing/how-to-evaluate-recommendation-systems/">A/B test</a>.</p>
+<h2>The same problem on a referral screen</h2>
+<p>A list of friends to invite has a first row too, and the first row collects taps because it is first. When I design a <a href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/">referral system as a recommender</a>, I would handle it in this order:</p>
+<ol>
+<li>Write the position and the device to the log with every impression, next to the <a href="https://igorshalamov.com/writing/log-features-at-serving-time/">features logged at serving time</a>. They cannot be restored later.</li>
+<li>Plot the tap rate by position. The drop combines relevance and bias, so the plot shows that a question exists and does not answer it.</li>
+<li>Add the bias tower to the ranker and compare it with the current model on live users.</li>
+</ol>
+<p>Position bias is also one of the ways a recommender ends up <a href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/">learning from its own output</a>.</p>
+<h2>Source</h2>
+<p>Z. Zhao, L. Hong, L. Wei, J. Chen, A. Nath, S. Andrews, A. Kumthekar, M. Sathiamoorthy, X. Yi, E. Chi. <a href="https://doi.org/10.1145/3298689.3346997">Recommending What Video to Watch Next: A Multitask Ranking System</a>. RecSys 2019.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Fine-tuning epochs can decide which model wins the comparison</title>
+   <link>https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/</guid>
+   <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>With 3 epochs of BERT fine-tuning the hybrid recommender scored F1 0.68, with 10 epochs 0.76, while BERT-base alone scored 0.70. The training budget belongs in the report next to the metric.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Three epochs of fine-tuning or ten: in a news recommender that choice decided whether the more complex model looked worth building. The result comes from <a href="https://igorshalamov.com/research/news-personalization-ai/">my 2025 paper on news personalization</a>, tested on the public <a href="https://igorshalamov.com/writing/mind-dataset-news-recommendation/">MIND dataset</a>.</p>
+<h2>The numbers</h2>
+<p>The hybrid model reads each article with BERT and the reader's history with an LSTM. The F1 scores were:</p>
+<ul>
+<li>hybrid, BERT fine-tuned for 3 epochs: 0.68;</li>
+<li>hybrid, BERT fine-tuned for 10 epochs: 0.76;</li>
+<li>BERT-base alone, as reported in the results table: 0.70.</li>
+</ul>
+<p>Stopped at 3 epochs, the hybrid would have ranked below the simpler model, and a team could have dropped the architecture. The design was the same in both runs. What changed was how far the text encoder had adapted to the language of news.</p>
+<h2>What to do with this in a comparison</h2>
+<ol>
+<li><strong>Tune every candidate.</strong> Each model gets its own search over epochs. A baseline tuned less than the new model makes the new model look better than it is, and the reverse holds too.</li>
+<li><strong>Report the budget next to the metric.</strong> A table with F1 and no training settings cannot be checked.</li>
+<li><strong>Look at the edge of the search.</strong> If the best value is the largest one tried, the search has not found the optimum yet.</li>
+</ol>
+<h2>What the paper leaves open</h2>
+<p>The search covered 3, 5 and 10 epochs, so 10 is the edge, and the paper does not show where the gain stops. It also does not state which number of epochs stands behind the BERT-base row, so the comparison with 0.70 is a reading of the table and not a separate experiment. All of these are offline scores; how they relate to live behaviour is a question for an <a href="https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/">online test</a>.</p>
+<h2>Source</h2>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. European Journal of Technical and Natural Sciences, No. 4&#8211;5, 2025, pp. 18&#8211;29.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Out-of-scope intent detection: the number missing next to accuracy</title>
    <link>https://igorshalamov.com/writing/out-of-scope-intent-detection/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/out-of-scope-intent-detection/</guid>

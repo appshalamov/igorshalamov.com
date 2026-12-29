@@ -249,6 +249,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/how-to-build-a-referral-program/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/how-to-build-a-referral-program/"/>
@@ -301,6 +307,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/out-of-scope-intent-detection/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/out-of-scope-intent-detection/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/position-bias-shallow-tower/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/position-bias-shallow-tower/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/position-bias-shallow-tower/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/qini-curve-vs-uplift-curve/</loc>

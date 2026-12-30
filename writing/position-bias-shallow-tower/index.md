@@ -52,11 +52,11 @@ Z. Zhao, L. Hong, L. Wei, J. Chen, A. Nath, S. Andrews, A. Kumthekar, M. Sathiam
 
 ## More notes
 
+- [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
 - [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
 - [Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
 - [Out-of-scope intent detection: the number missing next to accuracy](https://igorshalamov.com/writing/out-of-scope-intent-detection/)
 - [Log features at serving time, and train on the log](https://igorshalamov.com/writing/log-features-at-serving-time/)
-- [Wide & Deep: the model that lost offline and won the A/B test](https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/)
 
 Subscribe: [RSS feed](https://igorshalamov.com/writing/feed.xml). All notes: [Writing](https://igorshalamov.com/writing/).
 

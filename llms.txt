@@ -65,6 +65,7 @@ There are other people named Igor Shalamov online, including the president of Op
   - [Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/) (2026-12-26)
   - [Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/) (2026-12-28)
   - [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/) (2026-12-28)
+  - [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/) (2026-12-29)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

@@ -40,6 +40,10 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
+
+29 December 2026. A reply threshold reads the model score as a probability. In Guo et al. (ICML 2017) one fitted number cut the calibration error of a sentiment model from 6.63 to 1.84 percent without changing accuracy; on Reuters no correction was needed.
+
 [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
 
 28 December 2026. With 3 epochs of BERT fine-tuning the hybrid recommender scored F1 0.68, with 10 epochs 0.76, while BERT-base alone scored 0.70. The training budget belongs in the report next to the metric.
@@ -47,10 +51,6 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 [Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/)
 
 28 December 2026. A click depends on the item and on its place in the list. YouTube learns the place in a small side tower and removes it at serving, which beat using position as a plain feature in a live test.
-
-[Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
-
-26 December 2026. Labelling every unconverted user as a negative makes a model underpredict; waiting for complete data makes it stale. Chapelle (KDD 2014) models the delay itself, and a referral system needs the same distinction in its data.
 
 [All notes](https://igorshalamov.com/writing/)
 

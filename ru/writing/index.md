@@ -10,6 +10,10 @@ updated: 2026-12-13
 
 Заметки: Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, об архитектуре ИИ-систем роста: реферальные и рекомендательные системы, ИИ-автоматизация коммуникаций, семантический поиск и классификация. Записи публикуются на английском языке.
 
+[Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
+
+29 декабря 2026. Порог автоответа читает оценку модели как вероятность. В работе Guo и соавторов (ICML 2017) один подобранный параметр снизил ошибку калибровки модели тональности с 6,63 до 1,84 процента без изменения точности; на Reuters поправка не понадобилась.
+
 [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
 
 28 декабря 2026. При 3 эпохах дообучения BERT гибридная модель получила F1 0,68, при 10 эпохах 0,76, а BERT-base отдельно 0,70. Бюджет обучения нужно указывать в отчёте рядом с метрикой.

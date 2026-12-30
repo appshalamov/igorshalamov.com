@@ -9,6 +9,36 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Calibrate the score before setting a threshold for automatic replies</title>
+   <link>https://igorshalamov.com/writing/temperature-scaling-reply-threshold/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/temperature-scaling-reply-threshold/</guid>
+   <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A reply threshold reads the model score as a probability. In Guo et al. (ICML 2017) one fitted number cut the calibration error of a sentiment model from 6.63 to 1.84 percent without changing accuracy; on Reuters no correction was needed.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A sentiment model that reports 0.95 confidence may be right less often than that. If an automatic reply goes out on the strength of the 0.95, it inherits the gap. The gap can be measured, and in many cases one fitted number closes most of it.</p>
+<h2>What was measured</h2>
+<p>Chuan Guo and co-authors compared the confidence of neural classifiers with their accuracy on held-out data (ICML 2017). They grouped predictions into 15 bins by confidence and averaged the difference between confidence and accuracy, a measure called expected calibration error. On three text datasets, before and after temperature scaling:</p>
+<ul>
+<li>movie review sentiment, two classes: 6.63 percent before, 1.84 after;</li>
+<li>20 News, topic classification: 8.02 before, 4.11 after;</li>
+<li>Reuters, topic classification: 0.85 before, 0.91 after.</li>
+</ul>
+<h2>What temperature scaling does</h2>
+<p>The classifier's raw outputs, the logits, are divided by one number T before the softmax: <code>softmax(z / T)</code>. T is fitted on a validation set by minimising the negative log-likelihood. With T above 1 the probabilities become less extreme. The largest logit stays the largest, so the predicted class does not change and neither does accuracy. For the sentiment dataset the validation set held 872 reviews.</p>
+<h2>Where this sits in a reply system</h2>
+<p>I work on <a href="https://igorshalamov.com/writing/feedback-system-in-a-messenger/">feedback automation</a> as AI Software Architect at Appvillis UAB, the developer of the Nicegram messenger. In a system of this kind the score decides who answers: above a threshold the reply goes out at once, below it <a href="https://igorshalamov.com/writing/automated-replies-reject-option/">a person reads the message</a>. The threshold is a promise about the error rate, and it holds only while the scores mean what they say. The order I would keep:</p>
+<ol>
+<li><strong>Measure first.</strong> The Reuters row shows a model that needed no correction. A reliability curve on recent labelled messages tells which case you have.</li>
+<li><strong>Fit T on data the model has not trained on.</strong> Scores on training examples are too confident to learn from.</li>
+<li><strong>Choose thresholds after the correction.</strong> A threshold picked on the old scores points to a different error rate once T is applied.</li>
+<li><strong>Repeat after each retraining.</strong> T belongs to one version of the model and is stored with it.</li>
+</ol>
+<h2>What it does not fix</h2>
+<p>Temperature scaling is fitted on messages that look like the validation set. It says nothing about <a href="https://igorshalamov.com/writing/out-of-scope-intent-detection/">questions outside the supported intents</a>, which need their own test. An average over bins can also hide a badly calibrated region near the threshold, so I would read the bin around the threshold separately.</p>
+<h2>Source</h2>
+<p>C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. <a href="https://arxiv.org/abs/1706.04599">On Calibration of Modern Neural Networks</a>. ICML 2017.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Position bias: give the slot its own tower and drop it at serving</title>
    <link>https://igorshalamov.com/writing/position-bias-shallow-tower/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/position-bias-shallow-tower/</guid>

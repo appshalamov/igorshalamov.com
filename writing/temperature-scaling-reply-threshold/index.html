@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibrate the score before setting a threshold for automatic replies — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on temperature scaling for automated replies: what Guo et al. measured at ICML 2017, why accuracy does not change, and when the correction is not needed.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/temperature-scaling-reply-threshold/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/temperature-scaling-reply-threshold/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/temperature-scaling-reply-threshold/">
+<link rel="alternate" type="text/markdown" href="/writing/temperature-scaling-reply-threshold/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="Calibrate the score before setting a threshold for automatic replies — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on temperature scaling for automated replies: what Guo et al. measured at ICML 2017, why accuracy does not change, and when the correction is not needed.">
+<meta property="og:url" content="https://igorshalamov.com/writing/temperature-scaling-reply-threshold/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="Calibrate the score before setting a threshold for automatic replies — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on temperature scaling for automated replies: what Guo et al. measured at ICML 2017, why accuracy does not change, and when the correction is not needed.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Calibrate the score before setting a threshold for automatic replies",
+     "item": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#webpage",
+   "url": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/",
+   "name": "Calibrate the score before setting a threshold for automatic replies",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#posting"
+   },
+   "datePublished": "2026-12-29"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#posting",
+   "headline": "Calibrate the score before setting a threshold for automatic replies",
+   "name": "Calibrate the score before setting a threshold for automatic replies",
+   "description": "Igor Shalamov, an AI systems architect, on temperature scaling for automated replies: what Guo et al. measured at ICML 2017, why accuracy does not change, and when the correction is not needed.",
+   "url": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/temperature-scaling-reply-threshold/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 430,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Model calibration"
+    },
+    {
+     "@type": "Thing",
+     "name": "Temperature scaling"
+    },
+    {
+     "@type": "Thing",
+     "name": "Automated customer support"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">Calibrate the score before setting a threshold for automatic replies</span></li></ol></nav>
+
+<h1>Calibrate the score before setting a threshold for automatic replies</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-29">29 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>A sentiment model that reports 0.95 confidence may be right less often than that. If an automatic reply goes out on the strength of the 0.95, it inherits the gap. The gap can be measured, and in many cases one fitted number closes most of it.</p>
+<h2 id="what-was-measured">What was measured</h2>
+<p>Chuan Guo and co-authors compared the confidence of neural classifiers with their accuracy on held-out data (ICML 2017). They grouped predictions into 15 bins by confidence and averaged the difference between confidence and accuracy, a measure called expected calibration error. On three text datasets, before and after temperature scaling:</p>
+<ul>
+<li>movie review sentiment, two classes: 6.63 percent before, 1.84 after;</li>
+<li>20 News, topic classification: 8.02 before, 4.11 after;</li>
+<li>Reuters, topic classification: 0.85 before, 0.91 after.</li>
+</ul>
+<h2 id="what-temperature-scaling-does">What temperature scaling does</h2>
+<p>The classifier's raw outputs, the logits, are divided by one number T before the softmax: <code>softmax(z / T)</code>. T is fitted on a validation set by minimising the negative log-likelihood. With T above 1 the probabilities become less extreme. The largest logit stays the largest, so the predicted class does not change and neither does accuracy. For the sentiment dataset the validation set held 872 reviews.</p>
+<h2 id="where-this-sits-in-a-reply-system">Where this sits in a reply system</h2>
+<p>I work on <a href="/writing/feedback-system-in-a-messenger/">feedback automation</a> as AI Software Architect at Appvillis UAB, the developer of the Nicegram messenger. In a system of this kind the score decides who answers: above a threshold the reply goes out at once, below it <a href="/writing/automated-replies-reject-option/">a person reads the message</a>. The threshold is a promise about the error rate, and it holds only while the scores mean what they say. The order I would keep:</p>
+<ol>
+<li><strong>Measure first.</strong> The Reuters row shows a model that needed no correction. A reliability curve on recent labelled messages tells which case you have.</li>
+<li><strong>Fit T on data the model has not trained on.</strong> Scores on training examples are too confident to learn from.</li>
+<li><strong>Choose thresholds after the correction.</strong> A threshold picked on the old scores points to a different error rate once T is applied.</li>
+<li><strong>Repeat after each retraining.</strong> T belongs to one version of the model and is stored with it.</li>
+</ol>
+<h2 id="what-it-does-not-fix">What it does not fix</h2>
+<p>Temperature scaling is fitted on messages that look like the validation set. It says nothing about <a href="/writing/out-of-scope-intent-detection/">questions outside the supported intents</a>, which need their own test. An average over bins can also hide a badly calibrated region near the threshold, so I would read the bin around the threshold separately.</p>
+<h2 id="source">Source</h2>
+<p>C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger. <a href="https://arxiv.org/abs/1706.04599">On Calibration of Modern Neural Networks</a>. ICML 2017.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/fine-tuning-epochs-model-comparison/">Fine-tuning epochs can decide which model wins the comparison</a></li><li><a href="/writing/position-bias-shallow-tower/">Position bias: give the slot its own tower and drop it at serving</a></li><li><a href="/writing/delayed-conversions-not-negatives/">Delayed conversions: a user who has not converted yet is not a negative</a></li><li><a href="/writing/out-of-scope-intent-detection/">Out-of-scope intent detection: the number missing next to accuracy</a></li><li><a href="/writing/log-features-at-serving-time/">Log features at serving time, and train on the log</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/temperature-scaling-reply-threshold/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

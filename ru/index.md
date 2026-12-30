@@ -42,6 +42,10 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
+
+29 декабря 2026. Порог автоответа читает оценку модели как вероятность. В работе Guo и соавторов (ICML 2017) один подобранный параметр снизил ошибку калибровки модели тональности с 6,63 до 1,84 процента без изменения точности; на Reuters поправка не понадобилась.
+
 [Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
 
 28 декабря 2026. При 3 эпохах дообучения BERT гибридная модель получила F1 0,68, при 10 эпохах 0,76, а BERT-base отдельно 0,70. Бюджет обучения нужно указывать в отчёте рядом с метрикой.
@@ -49,10 +53,6 @@ updated: 2026-12-13
 [Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/)
 
 28 декабря 2026. Клик зависит и от объекта, и от его места в списке. YouTube учит влияние места отдельной маленькой башней и убирает его при выдаче; в живом тесте это оказалось лучше, чем позиция обычным признаком.
-
-[Delayed conversions: a user who has not converted yet is not a negative](https://igorshalamov.com/writing/delayed-conversions-not-negatives/)
-
-26 декабря 2026. Если считать каждого ещё не сконвертировавшегося пользователя отрицательным примером, модель занижает прогноз; если ждать полных данных, она устаревает. Chapelle (KDD 2014) моделирует саму задержку, и реферальной системе нужно то же различие в данных.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

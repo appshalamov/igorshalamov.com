@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/)
+
+30 декабря 2026. Несовпадение заданного и фактического деления пользователей может перевернуть вывод A/B-теста. Такое было примерно в 6 процентах экспериментов Microsoft (Fabijan и соавторы, KDD 2019). В тесте реферального бонуса первым стоит проверить антифрод-фильтр.
+
+[In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/)
+
+30 декабря 2026. Двухбашенная модель с отрицательными примерами из пакета занижает популярные объекты. Вычитание логарифма вероятности попадания в пакет подняло Recall@50 с 0,459 до 0,532 на корпусе из 10 миллионов видео YouTube (Yi и соавторы, RecSys 2019).
+
 [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
 
 29 декабря 2026. Порог автоответа читает оценку модели как вероятность. В работе Guo и соавторов (ICML 2017) один подобранный параметр снизил ошибку калибровки модели тональности с 6,63 до 1,84 процента без изменения точности; на Reuters поправка не понадобилась.
-
-[Fine-tuning epochs can decide which model wins the comparison](https://igorshalamov.com/writing/fine-tuning-epochs-model-comparison/)
-
-28 декабря 2026. При 3 эпохах дообучения BERT гибридная модель получила F1 0,68, при 10 эпохах 0,76, а BERT-base отдельно 0,70. Бюджет обучения нужно указывать в отчёте рядом с метрикой.
-
-[Position bias: give the slot its own tower and drop it at serving](https://igorshalamov.com/writing/position-bias-shallow-tower/)
-
-28 декабря 2026. Клик зависит и от объекта, и от его места в списке. YouTube учит влияние места отдельной маленькой башней и убирает его при выдаче; в живом тесте это оказалось лучше, чем позиция обычным признаком.
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

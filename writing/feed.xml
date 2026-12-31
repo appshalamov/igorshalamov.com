@@ -9,6 +9,61 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>In-batch negatives punish popular items, and one subtraction corrects it</title>
+   <link>https://igorshalamov.com/writing/two-tower-sampling-bias-correction/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/two-tower-sampling-bias-correction/</guid>
+   <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A two-tower model trained with in-batch negatives scores popular items too low. Subtracting the log of the sampling probability raised Recall@50 from 0.459 to 0.532 on a corpus of 10 million YouTube videos (Yi et al., RecSys 2019).</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>A two-tower recommender trained on clicks learns to hold popular items down. The cause is the way its negative examples are chosen, and the correction is one subtraction during training.</p>
+<h2>Where the bias comes from</h2>
+<p>A <a href="https://igorshalamov.com/writing/two-tower-model-explained/">two-tower model</a> learns from pairs of a user and a clicked item. It also needs items the user did not click. Scoring the whole catalogue at every step is too expensive, so the usual source is the same batch: the clicks of other users serve as negatives. Clicks follow a power law. A popular item lands in many batches and is used as a negative far more often than a rare one, so its score falls for a reason that has nothing to do with the user's taste.</p>
+<h2>The correction</h2>
+<p>Xinyang Yi and co-authors at Google (RecSys 2019) replace the score in the training loss:</p>
+<p><code>s_c(x, y) = s(x, y) - log(p_y)</code></p>
+<p>Here <code>s(x, y)</code> is the inner product of the user and item vectors, and <code>p_y</code> is the probability that item y appears in a random batch. The correction belongs to the loss. At serving time retrieval still uses the plain inner product, so the nearest neighbour index does not change.</p>
+<h2>What it gave</h2>
+<p>On a YouTube corpus of 10 million videos, at the best temperature setting (0.05) for both models:</p>
+<ul>
+<li>Recall@50 was 0.4586 without the correction and 0.5322 with it;</li>
+<li>Recall@5 was 0.2069 without it and 0.2150 with it;</li>
+<li>in a live A/B test the uncorrected model improved the engagement metric by 0.20 percent over production, the corrected one by 0.37 percent.</li>
+</ul>
+<p>The gain is small at the top of the list and larger further down. For a retrieval stage that hands candidates to a ranker, the deeper cut-offs matter more.</p>
+<h2>Estimating the probability in a stream</h2>
+<p>A fixed table of counts goes stale when new items arrive all the time. The authors track the average number of training steps between two appearances of the same item. An item seen once every 50 steps has a probability of about 1/50 per batch. The estimate lives in hashed arrays, so it needs no fixed vocabulary, and a learning rate decides how quickly old behaviour is forgotten.</p>
+<h2>What I would watch</h2>
+<p>The estimator is a component of the retrieval system and deserves its own monitoring. If it drifts, training continues, the loss looks normal and the error reaches the model with no failure in any log. Two checks are cheap: compare the estimated frequencies with exact counts over a recent window, and read recall separately for popular and rare items. The second one also shows whether the correction has gone too far. It does not remove the <a href="https://igorshalamov.com/writing/recommender-feedback-loop-exploration/">feedback loop</a>: the clicks still come from what the previous model chose to show.</p>
+<h2>Source</h2>
+<p>X. Yi, J. Yang, L. Hong, D. Z. Cheng, L. Heldt, A. Kumthekar, Z. Zhao, L. Wei, E. Chi. <a href="https://doi.org/10.1145/3298689.3346996">Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations</a>. RecSys 2019.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Check the group sizes before reading an A/B test</title>
+   <link>https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/</guid>
+   <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>A mismatch between the planned and the observed split can reverse the conclusion of an A/B test. About 6 percent of experiments at Microsoft had one (Fabijan et al., KDD 2019). In a referral test the fraud filter is the place to look first.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>MSN tested a carousel with 16 cards against the usual 12, and the analysis showed engagement going down. The result was wrong, and the sizes of the two groups gave it away.</p>
+<h2>What happened at MSN</h2>
+<p>The group with 16 cards had fewer users in the analysis than the configured split should have produced. Some people in it clicked so much that they crossed the threshold of the bot filter and were removed from the data. The most engaged users of the new version were missing from its own result. After the bot classification was accounted for, the conclusion flipped and the feature shipped.</p>
+<p>Aleksander Fabijan and co-authors describe the case in a KDD 2019 paper on sample ratio mismatch: the observed split differs from the planned one by more than chance allows. About 6 percent of experiments at Microsoft over a year had it.</p>
+<h2>The test</h2>
+<p>The eye does not catch the problem. The paper gives 821,588 users against 815,482. It looks like an even split, and the probability of getting it by chance is below 1 in 500,000. For a planned 50/50 split the chi-square statistic is</p>
+<p><code>(a - b)^2 / (a + b) = 22.8</code></p>
+<p>with one degree of freedom, a p-value of about 0.000002. The check needs two counts and runs before any metric is opened. If it fails, the metrics wait until the cause is found.</p>
+<h2>Where a referral test can break</h2>
+<p>Take a test of a larger bonus for inviting friends. This part is my reasoning about the design, not a result from the paper.</p>
+<ul>
+<li><strong>The fraud filter.</strong> Rules remove accounts that invite too many people too fast. A larger bonus produces more such accounts, honest ones included. If the rules run before the analysis, they cut the two groups unequally.</li>
+<li><strong>The point of counting.</strong> If users enter the analysis when they open the invite screen, and one version makes that screen easier to reach, the groups differ from the first step. Count from the moment of assignment.</li>
+<li><strong>Lost events.</strong> A new version that redirects or loads more slowly can lose the first event of some users.</li>
+</ul>
+<p>The filter can stay. I would report the result with it and without it, and compare the share of removed accounts in each group. A difference in that share is a finding about the bonus. The same discipline applies to <a href="https://igorshalamov.com/writing/cuped-variance-reduction-ab-tests/">variance reduction</a> and to <a href="https://igorshalamov.com/writing/uplift-modeling-explained/">uplift models</a>: both assume that the groups were comparable at the start.</p>
+<h2>Source</h2>
+<p>A. Fabijan, J. Gupchup, S. Gupta, J. Omhover, W. Qin, L. Vermeer, P. Dmitriev. <a href="https://doi.org/10.1145/3292500.3330722">Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners</a>. KDD 2019.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Calibrate the score before setting a threshold for automatic replies</title>
    <link>https://igorshalamov.com/writing/temperature-scaling-reply-threshold/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/temperature-scaling-reply-threshold/</guid>

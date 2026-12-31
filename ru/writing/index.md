@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Заметки: Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, об архитектуре ИИ-систем роста: реферальные и рекомендательные системы, ИИ-автоматизация коммуникаций, семантический поиск и классификация. Записи публикуются на английском языке.
 
+[Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/)
+
+30 декабря 2026. Несовпадение заданного и фактического деления пользователей может перевернуть вывод A/B-теста. Такое было примерно в 6 процентах экспериментов Microsoft (Fabijan и соавторы, KDD 2019). В тесте реферального бонуса первым стоит проверить антифрод-фильтр.
+
+[In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/)
+
+30 декабря 2026. Двухбашенная модель с отрицательными примерами из пакета занижает популярные объекты. Вычитание логарифма вероятности попадания в пакет подняло Recall@50 с 0,459 до 0,532 на корпусе из 10 миллионов видео YouTube (Yi и соавторы, RecSys 2019).
+
 [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
 
 29 декабря 2026. Порог автоответа читает оценку модели как вероятность. В работе Guo и соавторов (ICML 2017) один подобранный параметр снизил ошибку калибровки модели тональности с 6,63 до 1,84 процента без изменения точности; на Reuters поправка не понадобилась.

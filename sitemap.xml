@@ -351,6 +351,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/referral-system-is-a-recommender-system/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/semantic-news-search-keywords-to-embeddings/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/semantic-news-search-keywords-to-embeddings/"/>
@@ -385,6 +391,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/two-tower-models-candidate-retrieval/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/two-tower-models-candidate-retrieval/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/two-tower-sampling-bias-correction/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/uplift-modeling-explained/</loc>

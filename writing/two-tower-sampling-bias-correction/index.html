@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In-batch negatives punish popular items, and one subtraction corrects it — Igor Shalamov</title>
+<meta name="description" content="Igor Shalamov, an AI systems architect, on sampling bias in two-tower retrieval: why in-batch negatives lower the scores of popular items, the log-probability correction, and what it gave YouTube.">
+<meta name="author" content="Igor Shalamov">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#173152" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11243a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/">
+<link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/">
+<link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/">
+<link rel="alternate" type="text/markdown" href="/writing/two-tower-sampling-bias-correction/index.md" title="Markdown">
+<link rel="alternate" type="application/rss+xml" href="/writing/feed.xml" title="Igor Shalamov — Writing">
+<link rel="author" href="/about/">
+<link rel="me" href="https://www.linkedin.com/in/shalamoov">
+<link rel="me" href="https://orcid.org/0009-0001-2366-4278">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Igor Shalamov">
+<meta property="og:title" content="In-batch negatives punish popular items, and one subtraction corrects it — Igor Shalamov">
+<meta property="og:description" content="Igor Shalamov, an AI systems architect, on sampling bias in two-tower retrieval: why in-batch negatives lower the scores of popular items, the log-probability correction, and what it gave YouTube.">
+<meta property="og:url" content="https://igorshalamov.com/writing/two-tower-sampling-bias-correction/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Igor Shalamov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shalamoov">
+<meta name="twitter:creator" content="@shalamoov">
+<meta name="twitter:title" content="In-batch negatives punish popular items, and one subtraction corrects it — Igor Shalamov">
+<meta name="twitter:description" content="Igor Shalamov, an AI systems architect, on sampling bias in two-tower retrieval: why in-batch negatives lower the scores of popular items, the log-probability correction, and what it gave YouTube.">
+<meta name="twitter:image" content="https://igorshalamov.com/press-kit/igor-shalamov-og.jpg">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:author" content="https://igorshalamov.com/about/">
+<link rel="preload" href="/fonts/piazzolla-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://igorshalamov.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://igorshalamov.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "In-batch negatives punish popular items, and one subtraction corrects it",
+     "item": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#webpage",
+   "url": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/",
+   "name": "In-batch negatives punish popular items, and one subtraction corrects it",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/#website"
+   },
+   "about": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "breadcrumb": {
+    "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#breadcrumb"
+   },
+   "dateModified": "2026-12-13",
+   "mainEntity": {
+    "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#posting"
+   },
+   "datePublished": "2026-12-30"
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#posting",
+   "headline": "In-batch negatives punish popular items, and one subtraction corrects it",
+   "name": "In-batch negatives punish popular items, and one subtraction corrects it",
+   "description": "Igor Shalamov, an AI systems architect, on sampling bias in two-tower retrieval: why in-batch negatives lower the scores of popular items, the log-probability correction, and what it gave YouTube.",
+   "url": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/",
+   "inLanguage": "en",
+   "datePublished": "2026-12-30",
+   "dateModified": "2026-12-30",
+   "author": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "publisher": {
+    "@id": "https://igorshalamov.com/#person"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://igorshalamov.com/writing/two-tower-sampling-bias-correction/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://igorshalamov.com/writing/#blog"
+   },
+   "image": "https://igorshalamov.com/press-kit/igor-shalamov-og.jpg",
+   "wordCount": 489,
+   "timeRequired": "PT2M",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Two-tower model"
+    },
+    {
+     "@type": "Thing",
+     "name": "Sampling bias correction"
+    },
+    {
+     "@type": "Thing",
+     "name": "Candidate retrieval"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="/">Igor Shalamov</a>
+<nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/ai-growth-systems/">AI growth systems</a></li><li><a href="/research/">Research</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="lang"><a href="/ru/writing/" hreflang="ru" lang="ru">Русский</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<article>
+<div class="pagehead">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li><li><span aria-current="page">In-batch negatives punish popular items, and one subtraction corrects it</span></li></ol></nav>
+
+<h1>In-batch negatives punish popular items, and one subtraction corrects it</h1>
+<p class="byline"><a href="/about/" rel="author">Igor Shalamov</a>, an AI systems architect and founder of Shalamov.io. <time datetime="2026-12-30">30 December 2026</time>, 2 min read.</p>
+</div>
+<div class="prose">
+<p>A two-tower recommender trained on clicks learns to hold popular items down. The cause is the way its negative examples are chosen, and the correction is one subtraction during training.</p>
+<h2 id="where-the-bias-comes-from">Where the bias comes from</h2>
+<p>A <a href="/writing/two-tower-model-explained/">two-tower model</a> learns from pairs of a user and a clicked item. It also needs items the user did not click. Scoring the whole catalogue at every step is too expensive, so the usual source is the same batch: the clicks of other users serve as negatives. Clicks follow a power law. A popular item lands in many batches and is used as a negative far more often than a rare one, so its score falls for a reason that has nothing to do with the user's taste.</p>
+<h2 id="the-correction">The correction</h2>
+<p>Xinyang Yi and co-authors at Google (RecSys 2019) replace the score in the training loss:</p>
+<p><code>s_c(x, y) = s(x, y) - log(p_y)</code></p>
+<p>Here <code>s(x, y)</code> is the inner product of the user and item vectors, and <code>p_y</code> is the probability that item y appears in a random batch. The correction belongs to the loss. At serving time retrieval still uses the plain inner product, so the nearest neighbour index does not change.</p>
+<h2 id="what-it-gave">What it gave</h2>
+<p>On a YouTube corpus of 10 million videos, at the best temperature setting (0.05) for both models:</p>
+<ul>
+<li>Recall@50 was 0.4586 without the correction and 0.5322 with it;</li>
+<li>Recall@5 was 0.2069 without it and 0.2150 with it;</li>
+<li>in a live A/B test the uncorrected model improved the engagement metric by 0.20 percent over production, the corrected one by 0.37 percent.</li>
+</ul>
+<p>The gain is small at the top of the list and larger further down. For a retrieval stage that hands candidates to a ranker, the deeper cut-offs matter more.</p>
+<h2 id="estimating-the-probability-in-a-stream">Estimating the probability in a stream</h2>
+<p>A fixed table of counts goes stale when new items arrive all the time. The authors track the average number of training steps between two appearances of the same item. An item seen once every 50 steps has a probability of about 1/50 per batch. The estimate lives in hashed arrays, so it needs no fixed vocabulary, and a learning rate decides how quickly old behaviour is forgotten.</p>
+<h2 id="what-i-would-watch">What I would watch</h2>
+<p>The estimator is a component of the retrieval system and deserves its own monitoring. If it drifts, training continues, the loss looks normal and the error reaches the model with no failure in any log. Two checks are cheap: compare the estimated frequencies with exact counts over a recent window, and read recall separately for popular and rare items. The second one also shows whether the correction has gone too far. It does not remove the <a href="/writing/recommender-feedback-loop-exploration/">feedback loop</a>: the clicks still come from what the previous model chose to show.</p>
+<h2 id="source">Source</h2>
+<p>X. Yi, J. Yang, L. Hong, D. Z. Cheng, L. Heldt, A. Kumthekar, Z. Zhao, L. Wei, E. Chi. <a href="https://doi.org/10.1145/3298689.3346996">Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations</a>. RecSys 2019.</p>
+</div>
+<aside class="author" aria-label="About the author"><img src="/press-kit/igor-shalamov-160.jpg" alt="Igor Shalamov" width="80" height="120" loading="lazy"><p><a href="/about/">Igor Shalamov</a> is an AI systems architect who designs AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification. He founded Shalamov.io and publishes <a href="/research/">research</a> on news personalization and AI-driven sales funnels.</p></aside>
+<footer class="post"><h2 id="more-notes">More notes</h2><ul><li><a href="/writing/sample-ratio-mismatch-referral-tests/">Check the group sizes before reading an A/B test</a></li><li><a href="/writing/temperature-scaling-reply-threshold/">Calibrate the score before setting a threshold for automatic replies</a></li><li><a href="/writing/fine-tuning-epochs-model-comparison/">Fine-tuning epochs can decide which model wins the comparison</a></li><li><a href="/writing/position-bias-shallow-tower/">Position bias: give the slot its own tower and drop it at serving</a></li><li><a href="/writing/delayed-conversions-not-negatives/">Delayed conversions: a user who has not converted yet is not a negative</a></li></ul><p class="src">Subscribe: <a href="/writing/feed.xml">RSS feed</a>. All notes: <a href="/writing/">Writing</a>.</p></footer>
+</article>
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="sig">Igor Shalamov — AI systems architect who designs AI growth systems.</p>
+<div class="cols">
+<nav aria-label="More pages"><h2>More</h2><ul><li><a href="/work/ai-systems-architecture/">AI systems architecture</a></li><li><a href="/products/">Products</a></li><li><a href="/press-kit/">Press kit</a></li><li><a href="/faq/">FAQ</a></li></ul></nav>
+<div><h2>Official profiles</h2><ul><li><a href="https://www.linkedin.com/in/shalamoov" rel="me noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/shalamoov/" rel="me noopener">Instagram</a></li><li><a href="https://www.youtube.com/@shalamoov" rel="me noopener">YouTube</a></li><li><a href="https://t.me/shalamovtg" rel="me noopener">Telegram</a></li><li><a href="https://www.crunchbase.com/person/igor-shalamov" rel="me noopener">Crunchbase</a></li><li><a href="https://scholar.google.com/citations?user=HuXnpkUAAAAJ" rel="me noopener">Google Scholar</a></li><li><a href="https://orcid.org/0009-0001-2366-4278" rel="me noopener">ORCID</a></li></ul></div>
+<div><h2>Author pages</h2><ul><li><a href="https://www.internauka.org/authors/shalamov-igor" rel="noopener">Internauka (Igor Shalamov)</a></li><li><a href="https://www.internauka.org/authors/shalamov-igor-stanislavovich" rel="noopener">Internauka (Igor Stanislavovich Shalamov)</a></li></ul></div>
+</div>
+<p class="meta">© 2026 Igor Shalamov. Updated: <time datetime="2026-12-13">2026-12-13</time>. Contact: Telegram <a href="https://t.me/shalamovtg" rel="noopener">t.me/shalamovtg</a> or LinkedIn <a href="https://www.linkedin.com/in/shalamoov" rel="noopener">linkedin.com/in/shalamoov</a>.</p>
+<p class="meta">Machine-readable versions: <a href="/writing/two-tower-sampling-bias-correction/index.md">Markdown</a>, <a href="/llms.txt">llms.txt</a>, <a href="/llms-full.txt">llms-full.txt</a>, <a href="/writing/feed.xml">RSS</a>.</p>
+</div>
+</footer>
+</body>
+</html>

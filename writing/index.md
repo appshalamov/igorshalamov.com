@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/)
+
+30 December 2026. A mismatch between the planned and the observed split can reverse the conclusion of an A/B test. About 6 percent of experiments at Microsoft had one (Fabijan et al., KDD 2019). In a referral test the fraud filter is the place to look first.
+
+[In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/)
+
+30 December 2026. A two-tower model trained with in-batch negatives scores popular items too low. Subtracting the log of the sampling probability raised Recall@50 from 0.459 to 0.532 on a corpus of 10 million YouTube videos (Yi et al., RecSys 2019).
+
 [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/)
 
 29 December 2026. A reply threshold reads the model score as a probability. In Guo et al. (ICML 2017) one fitted number cut the calibration error of a sentiment model from 6.63 to 1.84 percent without changing accuracy; on Reuters no correction was needed.

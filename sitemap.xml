@@ -279,6 +279,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/how-to-measure-personalization/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/hybrid-recommender-inference-time/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/hybrid-recommender-inference-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/hybrid-recommender-inference-time/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/log-features-at-serving-time/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/log-features-at-serving-time/"/>

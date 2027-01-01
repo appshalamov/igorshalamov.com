@@ -9,6 +9,33 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Compute article vectors once: where a hybrid recommender can save time</title>
+   <link>https://igorshalamov.com/writing/hybrid-recommender-inference-time/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/hybrid-recommender-inference-time/</guid>
+   <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>The BERT and LSTM hybrid took 0.12 seconds per recommendation, TextCNN 0.08. The text encoder does not depend on the reader, so article vectors can be computed at publication; the price is storage and a full recompute after retraining.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>In <a href="https://igorshalamov.com/research/news-personalization-ai/">my 2025 paper on news personalization</a> the most accurate model was also slower than the simplest neural one: 0.12 seconds per recommendation against 0.08. Part of that time can be moved out of the request.</p>
+<h2>The numbers</h2>
+<ul>
+<li>Hybrid of BERT and LSTM: F1 0.76, 0.12 seconds per recommendation.</li>
+<li>TextCNN: F1 0.60, 0.08 seconds per recommendation.</li>
+</ul>
+<p>Both were tested on the public <a href="https://igorshalamov.com/writing/mind-dataset-news-recommendation/">MIND dataset</a>. The paper calls 0.12 seconds acceptable for most systems and names it as a constraint where requests are very frequent.</p>
+<h2>What depends on the reader</h2>
+<p>The hybrid has two encoders. An LSTM reads the sequence of the reader's interactions, so its output changes with each click. BERT reads the text of the article, and its output is the same for each person who opens the feed. The article side can therefore be computed once, at publication, and stored. At request time the system runs the LSTM and the network that combines the two sides. <a href="https://igorshalamov.com/writing/two-tower-model-explained/">Two-tower models</a> are built around the same separation.</p>
+<h2>The price</h2>
+<ul>
+<li><strong>Storage.</strong> One BERT-base vector has 768 numbers, about 3 KB in 32-bit floats. A million articles take about 3 GB. If the combining network attends to every token of the article and not to one vector, the volume grows with the length of the text.</li>
+<li><strong>Retraining.</strong> A new version of the text encoder produces vectors that cannot be mixed with the old ones, so the whole archive has to be computed again before the switch.</li>
+<li><strong>New articles.</strong> An article cannot be recommended by this model until its vector is ready, which makes encoding a step of the publishing pipeline.</li>
+</ul>
+<h2>What the paper leaves open</h2>
+<p>The paper reports total inference time and does not split it by component. Precomputing the article vectors is an engineering conclusion from the architecture, and the gain has to be measured on the system where it is applied.</p>
+<h2>Source</h2>
+<p>Igor Shalamov. <a href="https://igorshalamov.com/research/news-personalization-ai/">Personalization of news content using AI: architecture and efficiency of neural network systems</a>. European Journal of Technical and Natural Sciences, No. 4&#8211;5, 2025, pp. 18&#8211;29.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>In-batch negatives punish popular items, and one subtraction corrects it</title>
    <link>https://igorshalamov.com/writing/two-tower-sampling-bias-correction/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/two-tower-sampling-bias-correction/</guid>

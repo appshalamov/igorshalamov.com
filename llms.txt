@@ -68,6 +68,7 @@ There are other people named Igor Shalamov online, including the president of Op
   - [Calibrate the score before setting a threshold for automatic replies](https://igorshalamov.com/writing/temperature-scaling-reply-threshold/) (2026-12-29)
   - [In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/) (2026-12-30)
   - [Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/) (2026-12-30)
+  - [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/) (2026-12-31)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

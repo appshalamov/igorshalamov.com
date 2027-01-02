@@ -42,17 +42,17 @@ updated: 2026-12-13
 
 Заметки об архитектуре ИИ-систем роста; пишутся на английском языке.
 
+[Reciprocal rank fusion favours agreement, and an exact match can lose](https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/)
+
+1 января 2027. Reciprocal rank fusion объединяет поиск по словам и по векторам по местам в списках, общая шкала оценок не нужна. При k = 60 документ на 61-м месте в обоих списках обходит документ, первый только в одном; это важно для имён и кодов.
+
+[Tune a nearest-neighbour baseline before trusting a neural recommender](https://igorshalamov.com/writing/simple-baselines-neural-recommenders/)
+
+1 января 2027. Из 18 нейросетевых алгоритмов рекомендаций с ведущих конференций 7 удалось воспроизвести разумными усилиями, и 6 из них часто уступали простым эвристикам (Ferrari Dacrema и соавторы, RecSys 2019). Настроенный простой метод нужен в проекте с самого начала.
+
 [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/)
 
 31 декабря 2026. Гибрид BERT и LSTM тратил 0,12 секунды на рекомендацию, TextCNN 0,08. Текстовый кодировщик не зависит от читателя, поэтому векторы статей можно считать при публикации; цена — хранение и полный пересчёт после переобучения.
-
-[Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/)
-
-30 декабря 2026. Несовпадение заданного и фактического деления пользователей может перевернуть вывод A/B-теста. Такое было примерно в 6 процентах экспериментов Microsoft (Fabijan и соавторы, KDD 2019). В тесте реферального бонуса первым стоит проверить антифрод-фильтр.
-
-[In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/)
-
-30 декабря 2026. Двухбашенная модель с отрицательными примерами из пакета занижает популярные объекты. Вычитание логарифма вероятности попадания в пакет подняло Recall@50 с 0,459 до 0,532 на корпусе из 10 миллионов видео YouTube (Yi и соавторы, RecSys 2019).
 
 [Все записи](https://igorshalamov.com/ru/writing/)
 

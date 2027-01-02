@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Заметки: Игорь Шаламов, архитектор ИИ-систем, основатель Shalamov.io, об архитектуре ИИ-систем роста: реферальные и рекомендательные системы, ИИ-автоматизация коммуникаций, семантический поиск и классификация. Записи публикуются на английском языке.
 
+[Reciprocal rank fusion favours agreement, and an exact match can lose](https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/)
+
+1 января 2027. Reciprocal rank fusion объединяет поиск по словам и по векторам по местам в списках, общая шкала оценок не нужна. При k = 60 документ на 61-м месте в обоих списках обходит документ, первый только в одном; это важно для имён и кодов.
+
+[Tune a nearest-neighbour baseline before trusting a neural recommender](https://igorshalamov.com/writing/simple-baselines-neural-recommenders/)
+
+1 января 2027. Из 18 нейросетевых алгоритмов рекомендаций с ведущих конференций 7 удалось воспроизвести разумными усилиями, и 6 из них часто уступали простым эвристикам (Ferrari Dacrema и соавторы, RecSys 2019). Настроенный простой метод нужен в проекте с самого начала.
+
 [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/)
 
 31 декабря 2026. Гибрид BERT и LSTM тратил 0,12 секунды на рекомендацию, TextCNN 0,08. Текстовый кодировщик не зависит от читателя, поэтому векторы статей можно считать при публикации; цена — хранение и полный пересчёт после переобучения.

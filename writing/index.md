@@ -10,6 +10,14 @@ updated: 2026-12-13
 
 Notes by Igor Shalamov, an AI systems architect and founder of Shalamov.io, on the architecture of AI growth systems: referral and recommendation systems, AI-driven communication automation, semantic search and classification.
 
+[Reciprocal rank fusion favours agreement, and an exact match can lose](https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/)
+
+1 January 2027. Reciprocal rank fusion merges keyword and vector results by position, so their scores need no common scale. With k = 60 a document at rank 61 in both lists beats one that is first in a single list, which matters for names and codes.
+
+[Tune a nearest-neighbour baseline before trusting a neural recommender](https://igorshalamov.com/writing/simple-baselines-neural-recommenders/)
+
+1 January 2027. Of 18 neural recommendation algorithms from top conferences, 7 could be reproduced with reasonable effort, and 6 of those were often outperformed by simple heuristics (Ferrari Dacrema et al., RecSys 2019). A tuned simple baseline belongs in the design from the start.
+
 [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/)
 
 31 December 2026. The BERT and LSTM hybrid took 0.12 seconds per recommendation, TextCNN 0.08. The text encoder does not depend on the reader, so article vectors can be computed at publication; the price is storage and a full recompute after retraining.

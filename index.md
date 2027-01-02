@@ -40,17 +40,17 @@ Referral and recommendation systems for education and Web3 platforms: lead archi
 
 ## [Writing](https://igorshalamov.com/writing/)
 
+[Reciprocal rank fusion favours agreement, and an exact match can lose](https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/)
+
+1 January 2027. Reciprocal rank fusion merges keyword and vector results by position, so their scores need no common scale. With k = 60 a document at rank 61 in both lists beats one that is first in a single list, which matters for names and codes.
+
+[Tune a nearest-neighbour baseline before trusting a neural recommender](https://igorshalamov.com/writing/simple-baselines-neural-recommenders/)
+
+1 January 2027. Of 18 neural recommendation algorithms from top conferences, 7 could be reproduced with reasonable effort, and 6 of those were often outperformed by simple heuristics (Ferrari Dacrema et al., RecSys 2019). A tuned simple baseline belongs in the design from the start.
+
 [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/)
 
 31 December 2026. The BERT and LSTM hybrid took 0.12 seconds per recommendation, TextCNN 0.08. The text encoder does not depend on the reader, so article vectors can be computed at publication; the price is storage and a full recompute after retraining.
-
-[Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/)
-
-30 December 2026. A mismatch between the planned and the observed split can reverse the conclusion of an A/B test. About 6 percent of experiments at Microsoft had one (Fabijan et al., KDD 2019). In a referral test the fraud filter is the place to look first.
-
-[In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/)
-
-30 December 2026. A two-tower model trained with in-batch negatives scores popular items too low. Subtracting the log of the sampling probability raised Recall@50 from 0.459 to 0.532 on a corpus of 10 million YouTube videos (Yi et al., RecSys 2019).
 
 [All notes](https://igorshalamov.com/writing/)
 

@@ -333,6 +333,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/real-time-news-classification-speed-vs-accuracy/"/>
   </url>
   <url>
+    <loc>https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/"/>
+  </url>
+  <url>
     <loc>https://igorshalamov.com/writing/recommendation-system-design-interview/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/recommendation-system-design-interview/"/>
@@ -373,6 +379,12 @@
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/semantic-search-vs-keyword-search/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/semantic-search-vs-keyword-search/"/>
+  </url>
+  <url>
+    <loc>https://igorshalamov.com/writing/simple-baselines-neural-recommenders/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://igorshalamov.com/writing/simple-baselines-neural-recommenders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://igorshalamov.com/writing/simple-baselines-neural-recommenders/"/>
   </url>
   <url>
     <loc>https://igorshalamov.com/writing/telegram-mini-apps-recommendation-surface/</loc>

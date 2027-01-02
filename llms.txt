@@ -69,6 +69,8 @@ There are other people named Igor Shalamov online, including the president of Op
   - [In-batch negatives punish popular items, and one subtraction corrects it](https://igorshalamov.com/writing/two-tower-sampling-bias-correction/) (2026-12-30)
   - [Check the group sizes before reading an A/B test](https://igorshalamov.com/writing/sample-ratio-mismatch-referral-tests/) (2026-12-30)
   - [Compute article vectors once: where a hybrid recommender can save time](https://igorshalamov.com/writing/hybrid-recommender-inference-time/) (2026-12-31)
+  - [Tune a nearest-neighbour baseline before trusting a neural recommender](https://igorshalamov.com/writing/simple-baselines-neural-recommenders/) (2027-01-01)
+  - [Reciprocal rank fusion favours agreement, and an exact match can lose](https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/) (2027-01-01)
 - Russian version: https://igorshalamov.com/ru/
 
 ## Machine-readable versions

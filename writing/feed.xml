@@ -9,6 +9,70 @@
   <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://igorshalamov.com/press-kit/igor-shalamov-160.jpg</url><title>Igor Shalamov — Writing</title><link>https://igorshalamov.com/writing/</link></image>
   <item>
+   <title>Tune a nearest-neighbour baseline before trusting a neural recommender</title>
+   <link>https://igorshalamov.com/writing/simple-baselines-neural-recommenders/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/simple-baselines-neural-recommenders/</guid>
+   <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Of 18 neural recommendation algorithms from top conferences, 7 could be reproduced with reasonable effort, and 6 of those were often outperformed by simple heuristics (Ferrari Dacrema et al., RecSys 2019). A tuned simple baseline belongs in the design from the start.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>In 2019 three researchers took 18 neural recommendation algorithms published at top conferences and tried to run them again. The result is a good reason to begin a recommender project with the simplest method that could work.</p>
+<h2>What the paper found</h2>
+<p>Maurizio Ferrari Dacrema, Paolo Cremonesi and Dietmar Jannach looked at top-n recommendation: the task of giving each user a short ranked list.</p>
+<ul>
+<li>7 of the 18 algorithms could be reproduced with reasonable effort.</li>
+<li>6 of those 7 could often be outperformed by comparably simple heuristics, such as nearest-neighbour or graph-based methods.</li>
+<li>The remaining one clearly beat the baselines, but did not consistently beat a well-tuned linear ranking method that uses no neural network.</li>
+</ul>
+<p>The authors name the choice of baselines as one of the problems in how such research is done. The code of their experiments is public.</p>
+<h2>What a nearest-neighbour baseline is</h2>
+<p>Item-based nearest neighbours count how often two items are chosen by the same people, normalise by popularity, and recommend the items closest to what the user already has. It has a few settings: the number of neighbours, the similarity measure, and a shrinkage term that holds back pairs seen only a few times. Those settings need a search on validation data, the same as the learning rate of a network does.</p>
+<h2>How I would use this in a design</h2>
+<p>This part is my reasoning, not a result from the paper.</p>
+<ul>
+<li><strong>Equal tuning.</strong> The baseline gets the same data split, the same metric and a comparable number of tuning runs as the new model.</li>
+<li><strong>A price for the difference.</strong> A network brings training hardware, a serving path and retraining. The gain over the tuned baseline is what pays for them, and the gain over an untuned one says little.</li>
+<li><strong>A fallback.</strong> The baseline stays in the system after launch. If the main model fails or its features arrive late, the feed still has a sensible order.</li>
+</ul>
+<h2>Where it does not settle the question</h2>
+<p>The study covers the algorithms it covers, on the datasets of the original papers. Simple neighbour methods need interactions, so they have nothing to say about an item published a minute ago. That is the <a href="https://igorshalamov.com/writing/cold-start-new-items-new-users/">cold start</a> case, where a model that reads the content has an input the baseline lacks. And an offline win of either side still has to be confirmed on users: offline and online results <a href="https://igorshalamov.com/writing/wide-and-deep-offline-auc-vs-online/">can disagree</a>.</p>
+<h2>Source</h2>
+<p>M. Ferrari Dacrema, P. Cremonesi, D. Jannach. <a href="https://doi.org/10.1145/3298689.3347058">Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches</a>. RecSys 2019. Open copy: <a href="https://arxiv.org/abs/1907.06902">arXiv:1907.06902</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+   <title>Reciprocal rank fusion favours agreement, and an exact match can lose</title>
+   <link>https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/</link>
+   <guid isPermaLink="true">https://igorshalamov.com/writing/reciprocal-rank-fusion-hybrid-search/</guid>
+   <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+   <dc:creator>Igor Shalamov</dc:creator>
+   <description>Reciprocal rank fusion merges keyword and vector results by position, so their scores need no common scale. With k = 60 a document at rank 61 in both lists beats one that is first in a single list, which matters for names and codes.</description>
+   <content:encoded><![CDATA[<p><em>By Igor Shalamov, an AI systems architect and founder of Shalamov.io.</em></p><p>Hybrid search runs a keyword index and a vector index on the same query and has to merge two lists. Their scores cannot be added: BM25 has no upper limit, and cosine similarity stays between -1 and 1. Reciprocal rank fusion drops the scores and keeps the positions.</p>
+<h2>The formula</h2>
+<p>Gordon Cormack, Charles Clarke and Stefan Buettcher described it at SIGIR 2009. Each list gives a document</p>
+<p><code>1 / (k + rank)</code></p>
+<p>and the contributions are summed. A document missing from a list gets nothing from it. The authors fixed <code>k = 60</code> in a pilot study and did not change it afterwards.</p>
+<h2>How much k matters</h2>
+<p>In the pilot they merged 30 configurations of one search engine on a TREC collection. Mean average precision was:</p>
+<ul>
+<li>0.2016 for the best single configuration;</li>
+<li>0.2072 for fusion with k = 0;</li>
+<li>0.2145 with k = 60;</li>
+<li>0.2098 with k = 500.</li>
+</ul>
+<p>The paper calls 60 near-optimal and the choice not critical. That was measured on 30 lists. A hybrid search usually has two, and there the constant has a visible side effect.</p>
+<h2>Two lists and an exact match</h2>
+<p>Take a query with a product code. The keyword index puts the right document first, and the vector index does not return it at all. Its fused score is 1/61, about 0.0164. Another document sits at rank 61 in both lists. Its score is 2/121, about 0.0165, and it goes above the exact match. So does each document that both lists place at rank 61 or higher.</p>
+<p>The arithmetic follows from the formula. How often it happens depends on the queries and on how deep the lists are: with 20 results from each index, a first place in one list still loses to anything that appears in both.</p>
+<h2>What I would do about it</h2>
+<ul>
+<li><strong>Route identifiers.</strong> Codes, article numbers and exact names go to the keyword index, and its first result is kept at the top.</li>
+<li><strong>Re-rank after fusion.</strong> Fusion then only has to keep the right document in the candidate list. A cross-encoder reads the query with each candidate and decides the order, as in <a href="https://igorshalamov.com/writing/semantic-search-vs-keyword-search/">the two-stage search scheme</a>.</li>
+<li><strong>Measure by query type.</strong> An average over all queries hides this failure. Recall and the position of the right document should be read separately for queries with identifiers.</li>
+</ul>
+<p>A smaller k gives more weight to first places. It is a setting to choose on your own labelled queries, and the value from 2009 is a starting point.</p>
+<h2>Source</h2>
+<p>G. V. Cormack, C. L. A. Clarke, S. Buettcher. <a href="https://doi.org/10.1145/1571941.1572114">Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods</a>. SIGIR 2009.</p>]]></content:encoded>
+  </item>
+  <item>
    <title>Compute article vectors once: where a hybrid recommender can save time</title>
    <link>https://igorshalamov.com/writing/hybrid-recommender-inference-time/</link>
    <guid isPermaLink="true">https://igorshalamov.com/writing/hybrid-recommender-inference-time/</guid>
